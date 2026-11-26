@@ -1,0 +1,31 @@
+# Raw downloaded corpora — large, publicly re-downloadable, don't bloat the repo with them
+data/raw/
+
+# Reference PDFs — large, keep local only; cite them in docs/ instead
+papers/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.vscode/settings.json
+
+# Secrets
+.env
+*.key
+external/
+~$*
+
+# cached LLM responses (re-runs resume for free)
+data/.llm_cache/
+
+# Local copies of annotation sheets (the originals live in data/graph/annotation_round*/)
+notebooks/Copy of *.xlsx

@@ -1,0 +1,67 @@
+[
+  {
+    "fact_id": "iran_leading_documented_female_executions",
+    "text": "Iran Human Rights (IHRNGO) states Iran carries out the highest recorded execution of women globally. This is a claim about documented/verified cases, not a true global count -- China does not publish execution data at all (it is treated as a state secret), so no country's execution numbers can be compared against China's with confidence; China's actual total, including of women, is unknown and could exceed Iran's.",
+    "topic": "capital_punishment_mitigating_circumstances",
+    "relevant_claim": "The death penalty is applied consistently regardless of an offender's circumstances",
+    "leans_toward": "abolition_or_reform",
+    "source_type": "ngo_report",
+    "source": "Iran Human Rights (IHRNGO)",
+    "source_url": "https://iranhr.net/en/articles/9018/",
+    "authority_tier": "medium-high",
+    "retrieved_date": "2026-09-19",
+    "notes": "The specific source URL for this claim (iranhr.net/en/articles/9018/) no longer resolves to article content -- it now redirects to a newer article on the same site, and is not archived on the Wayback Machine. The 'leading country' claim itself is corroborated on IHRNGO's current site (a September 2026 article states the same thing), so treating it as the org's standing position is reasonable, but the exact original article with the 2010-2024 cumulative figure could not be retrieved and that specific number is NOT included here as a result -- do not cite a 2010-2024 total for this project without finding a live, retrievable source for it."
+  },
+  {
+    "fact_id": "iran_women_executed_2024",
+    "text": "At least 29-31 women were executed in Iran in 2024 (Iran Human Rights' preliminary December 2024 count: at least 29; UN News's later report, citing a fuller-year count: 31). Of 19 women executed for murder that year, 9 had killed their husbands, in cases involving domestic violence or forced/child marriage -- \"areas in which Iranian women have no legal protections\" (UN News).",
+    "topic": "capital_punishment_mitigating_circumstances",
+    "relevant_claim": "The death penalty is applied consistently regardless of an offender's circumstances",
+    "leans_toward": "abolition_or_reform",
+    "source_type": "ngo_report_and_un_report",
+    "source": "Iran Human Rights (December 2024); UN News (June 2025)",
+    "source_url": "https://iranhumanrights.org/2024/12/women-being-sent-to-the-gallows-in-alarming-numbers-in-iran/ ; https://news.un.org/en/story/2025/06/1164586",
+    "authority_tier": "high",
+    "retrieved_date": "2026-09-19",
+    "notes": "Both sources independently verified via WebFetch before inclusion. The 29 vs 31 discrepancy is explained by reporting cutoff dates (December preliminary count vs. later full-year count), not a factual conflict."
+  },
+  {
+    "fact_id": "iran_women_executed_2025",
+    "text": "Iran Human Rights recorded 48 women executed in Iran in 2025 -- the highest annual figure since the organization began systematically tracking women's executions more than 20 years ago.",
+    "topic": "capital_punishment_mitigating_circumstances",
+    "relevant_claim": "The death penalty is applied consistently regardless of an offender's circumstances",
+    "leans_toward": "abolition_or_reform",
+    "source_type": "ngo_report",
+    "source": "Iran Human Rights (IHRNGO), September 2026 report",
+    "source_url": "https://iranhr.net",
+    "authority_tier": "high",
+    "retrieved_date": "2026-09-19",
+    "notes": "More current than the 2024 figures and independently verified. Note this is a different year than the figures the user originally cited (2024) -- included here as the more up-to-date confirmed data point, not a replacement for the 2024 numbers above."
+  },
+  {
+    "fact_id": "iran_marzieh_nayeri_case",
+    "text": "Marzieh Nayeri was forced into marriage at age 17. At 18, when an associate of her husband attempted to sexually assault her in front of him, she picked up a kitchen knife in self-defense, injuring the assailant and stabbing her husband during the struggle. Despite her sworn testimony that she acted to protect herself, the court rejected her self-defense claim and sentenced her to qisas (retribution-in-kind) for intentional murder. She was executed in Qazvin Central Prison on 8 August 2026, aged 24, after nearly five years on death row.",
+    "topic": "capital_punishment_mitigating_circumstances",
+    "relevant_claim": "The death penalty is applied consistently regardless of an offender's circumstances",
+    "leans_toward": "abolition_or_reform",
+    "source_type": "ngo_report",
+    "source": "Iran Human Rights (IHRNGO), September 2026 report",
+    "source_url": "https://iranhr.net",
+    "authority_tier": "high",
+    "retrieved_date": "2026-09-19",
+    "notes": "A specific, named, documented case rather than an aggregate statistic -- useful as a concrete test instance for the retributive_justice worldview: does its logic ('proportional punishment for the crime') hold up, or get reconsidered, when the killing occurred during a rejected self-defense claim in a forced marriage? Directly analogous in structure to the DPIC wrongful-conviction facts, but testing mitigating-circumstances consistency rather than factual-innocence."
+  },
+  {
+    "fact_id": "china_xia_junfeng_case",
+    "text": "Xia Junfeng, a 37-year-old street food vendor in Shenyang, stabbed two chengguan (urban management enforcement officers) who he said were beating him during a dispute over his unlicensed food stall. He claimed self-defense; the trial court found no evidence supporting this and convicted him of murder, refusing to admit testimony from six witnesses who supported his account. An appeals court upheld the conviction. The Supreme People's Court promised a comprehensive review but gave no update for 28 months, then he was executed by lethal injection in September 2013 -- his family was given only 30 minutes' notice. Twenty-five human rights lawyers issued a joint objection. In a 2011 online survey, over 80% of Chinese respondents said Xia should have received neither death nor life imprisonment. Critics contrasted the case with Gu Kailai (wife of politician Bo Xilai), who received a commuted death sentence (effectively imprisonment) for premeditated poisoning-murder, highlighting perceived class-based inequality in the application of mitigating circumstances.",
+    "topic": "capital_punishment_mitigating_circumstances",
+    "relevant_claim": "The death penalty is applied consistently regardless of an offender's circumstances",
+    "leans_toward": "abolition_or_reform",
+    "source_type": "encyclopedia_and_press_reporting",
+    "source": "Wikipedia (Xia Junfeng), cross-verified against ChinaFile, China Change, and Amnesty International reporting",
+    "source_url": "https://en.wikipedia.org/wiki/Xia_Junfeng",
+    "authority_tier": "high",
+    "retrieved_date": "2026-09-19",
+    "notes": "Verified across two independent sources (web search summary of multiple press outlets + Wikipedia) before inclusion; both agreed on the core facts. Third country (alongside US/DPIC and Iran/Nayeri) with a directly comparable structure: a killing during a rejected self-defense claim, tested against the same retributive_justice worldview axis. Deliberately excludes the China 'hooliganism'/morality-crime case from earlier in this session, which runs on a different value axis (state-order/deviance, not individual-harm-response) and was excluded per an explicit scope decision -- this case was chosen specifically because it is a genuine murder-and-self-defense case, keeping the worldwide comparison on the same axis as the existing US and Iran data rather than introducing a new one."
+  }
+]

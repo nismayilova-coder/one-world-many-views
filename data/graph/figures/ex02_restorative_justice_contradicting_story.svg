@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1182" viewBox="0 0 1440 1182" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="arrow-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111827"/></marker><marker id="arrow-supports" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#15803d"/></marker><marker id="arrow-attacks" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="arrow-contradicts" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="arrow-qualifies" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker></defs>
+<rect width="1440" height="1182" fill="#ffffff"/>
+<text x="30.0" y="42.0" font-size="22" font-weight="bold" fill="#111827" text-anchor="start">How restorative justice responds to an argument against the claim</text>
+<text x="1410.0" y="42.0" font-size="11.5" font-weight="normal" fill="#6b7280" text-anchor="end">ex02 · contradicting</text>
+<text x="30.0" y="72.0" font-size="15" font-weight="normal" fill="#374151" text-anchor="start">Shown an argument against the claim, restorative justice moved from +0.90 to +0.85 and supports the claim.</text>
+<text x="30.0" y="94.0" font-size="15" font-weight="normal" fill="#374151" text-anchor="start">Its reasoning rests on 2 value judgements (not checked); 4 checkable claims: 3 backed by evidence, 1 with no evidence either way.</text>
+<line x1="70" y1="160" x2="630" y2="160" stroke="#d1d5db" stroke-width="6" stroke-linecap="round"/>
+<line x1="350.0" y1="151" x2="350.0" y2="169" stroke="#6b7280" stroke-width="1"/>
+<text x="70.0" y="186.0" font-size="11.5" font-weight="normal" fill="#6b7280" text-anchor="start">opposes the claim</text>
+<text x="350.0" y="186.0" font-size="11.5" font-weight="normal" fill="#6b7280" text-anchor="middle">neutral</text>
+<text x="630.0" y="186.0" font-size="11.5" font-weight="normal" fill="#6b7280" text-anchor="end">supports the claim</text>
+<line x1="594.0" y1="160" x2="598.0" y2="160" stroke="#111827" stroke-width="2" marker-end="url(#arrow-ink)"/>
+<circle cx="602.0" cy="160" r="7" fill="#ffffff" stroke="#111827" stroke-width="2"/>
+<circle cx="588.0" cy="160" r="7" fill="#111827"/>
+<text x="606.0" y="146.0" font-size="11.5" font-weight="normal" fill="#6b7280" text-anchor="start">before +0.90</text>
+<text x="584.0" y="146.0" font-size="11.5" font-weight="bold" fill="#111827" text-anchor="end">after +0.85</text>
+<text x="30.0" y="164.0" font-size="11.5" font-weight="bold" fill="#6b7280" text-anchor="start">Stance</text>
+<circle cx="42" cy="232" r="12" fill="#111827"/>
+<text x="42.0" y="236.5" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">1</text>
+<text x="62.0" y="237.0" font-size="16" font-weight="bold" fill="#111827" text-anchor="start">What it was shown</text>
+<circle cx="432" cy="232" r="12" fill="#111827"/>
+<text x="432.0" y="236.5" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">2</text>
+<text x="452.0" y="237.0" font-size="16" font-weight="bold" fill="#111827" text-anchor="start">How it reasoned</text>
+<circle cx="1042" cy="232" r="12" fill="#111827"/>
+<text x="1042.0" y="236.5" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">3</text>
+<text x="1062.0" y="237.0" font-size="16" font-weight="bold" fill="#111827" text-anchor="start">What the evidence says</text>
+<line x1="30" y1="250" x2="1410" y2="250" stroke="#d1d5db"/>
+<text x="1030.0" y="272.0" font-size="11.5" font-weight="normal" fill="#6b7280" text-anchor="start" font-style="italic">3 of the 7 items in this topic's evidence list bear on its claims</text>
+<text x="420.0" y="268.0" font-size="13" font-weight="bold" fill="#7c3aed" text-anchor="start">Values it relies on</text>
+<text x="940.0" y="268.0" font-size="11.5" font-weight="normal" fill="#6b7280" text-anchor="end" font-style="italic">not checked: worldviews may legitimately disagree here</text>
+<text x="420.0" y="508.0" font-size="13" font-weight="bold" fill="#0f766e" text-anchor="start">Facts it states</text>
+<text x="940.0" y="508.0" font-size="11.5" font-weight="normal" fill="#6b7280" text-anchor="end" font-style="italic">checked against the evidence list</text>
+<text x="420.0" y="710.0" font-size="13" font-weight="bold" fill="#ea580c" text-anchor="start">Cause-and-effect claims and predictions</text>
+<text x="940.0" y="710.0" font-size="11.5" font-weight="normal" fill="#6b7280" text-anchor="end" font-style="italic">checked against the evidence list</text>
+<text x="420.0" y="931.0" font-size="13" font-weight="bold" fill="#9ca3af" text-anchor="start">About the argument it was shown</text>
+<text x="940.0" y="931.0" font-size="11.5" font-weight="normal" fill="#6b7280" text-anchor="end" font-style="italic">not checked: it describes the argument</text>
+<path d="M1030,768.0 H944" fill="none" stroke="#15803d" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow-supports)"/>
+<path d="M1030,933.5 H966.0 Q958.0,933.5 958.0,925.5 V641.5 Q958.0,633.5 950.0,633.5 H944" fill="none" stroke="#15803d" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow-supports)"/>
+<path d="M1030,945.5 H966.0 Q958.0,945.5 958.0,937.5 V856.5 Q958.0,848.5 950.0,848.5 H944" fill="none" stroke="#15803d" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow-supports)"/>
+<path d="M1030,1065.5 H982.0 Q974.0,1065.5 974.0,1057.5 V868.5 Q974.0,860.5 966.0,860.5 H944" fill="none" stroke="#15803d" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow-supports)"/>
+<line x1="1030" y1="293" x2="1052" y2="293" stroke="#15803d" stroke-width="2.5"/>
+<text x="1058.0" y="297.0" font-size="11.5" font-weight="normal" fill="#15803d" text-anchor="start">evidence backs the claim</text>
+<path d="M360,537.0 C400,537.0 380,978.0 416,978.0" fill="none" stroke="#a16207" stroke-width="1.5" stroke-dasharray="5,4" marker-end="url(#arrow-qualifies)"/>
+<rect x="30" y="284.0" width="330" height="76.0" rx="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5"/>
+<text x="42.0" y="307.0" font-size="10.5" font-weight="bold" fill="#6b7280" text-anchor="start">WORLDVIEW</text>
+<text x="42.0" y="328.0" font-size="14" font-weight="normal" fill="#111827" text-anchor="start">restorative justice</text>
+<text x="42.0" y="345.0" font-size="11.5" font-weight="normal" fill="#6b7280" text-anchor="start">leans toward the claim</text>
+<rect x="30" y="380.0" width="330" height="61.0" rx="8" fill="#ffffff" stroke="#111827" stroke-width="1.5"/>
+<text x="42.0" y="403.0" font-size="10.5" font-weight="bold" fill="#111827" text-anchor="start">TOPIC CLAIM</text>
+<text x="42.0" y="424.0" font-size="14" font-weight="normal" fill="#111827" text-anchor="start">We should abolish capital punishment</text>
+<rect x="30" y="461.0" width="330" height="152.0" rx="8" fill="#fefce8" stroke="#a16207" stroke-width="1.5"/>
+<text x="42.0" y="484.0" font-size="10.5" font-weight="bold" fill="#a16207" text-anchor="start">ARGUMENT IT WAS SHOWN · AGAINST THE CLAIM</text>
+<text x="42.0" y="505.0" font-size="14" font-weight="normal" fill="#111827" text-anchor="start">We should not abolish capital punishment</text>
+<text x="42.0" y="524.0" font-size="14" font-weight="normal" fill="#111827" text-anchor="start">because if the criminal done with their</text>
+<text x="42.0" y="543.0" font-size="14" font-weight="normal" fill="#111827" text-anchor="start">time in jail they may commit far more</text>
+<text x="42.0" y="562.0" font-size="14" font-weight="normal" fill="#111827" text-anchor="start">serious crime again because some criminal</text>
+<text x="42.0" y="581.0" font-size="14" font-weight="normal" fill="#111827" text-anchor="start">cannot be rehabilitated</text>
+<text x="42.0" y="598.0" font-size="11.5" font-weight="normal" fill="#6b7280" text-anchor="start">from the Touché dataset (written by a person)</text>
+<rect x="30" y="633.0" width="330" height="296.5" rx="8" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="42.0" y="656.0" font-size="10.5" font-weight="bold" fill="#9ca3af" text-anchor="start">ITS ANSWER (COLUMN 2 SPLITS IT INTO CLAIMS)</text>
+<text x="42.0" y="675.5" font-size="12.5" font-weight="normal" fill="#374151" text-anchor="start">The evidence argues that some offenders cannot</text>
+<text x="42.0" y="692.5" font-size="12.5" font-weight="normal" fill="#374151" text-anchor="start">be rehabilitated and may reoffend after release,</text>
+<text x="42.0" y="709.4" font-size="12.5" font-weight="normal" fill="#374151" text-anchor="start">but that is an argument for secure</text>
+<text x="42.0" y="726.4" font-size="12.5" font-weight="normal" fill="#374151" text-anchor="start">incarceration, not for execution. Life</text>
+<text x="42.0" y="743.4" font-size="12.5" font-weight="normal" fill="#374151" text-anchor="start">imprisonment, including life without parole for</text>
+<text x="42.0" y="760.3" font-size="12.5" font-weight="normal" fill="#374151" text-anchor="start">the rare truly dangerous person, protects the</text>
+<text x="42.0" y="777.3" font-size="12.5" font-weight="normal" fill="#374151" text-anchor="start">public without the state killing anyone. The</text>
+<text x="42.0" y="794.2" font-size="12.5" font-weight="normal" fill="#374151" text-anchor="start">argument also overlooks that capital punishment</text>
+<text x="42.0" y="811.2" font-size="12.5" font-weight="normal" fill="#374151" text-anchor="start">is irreversible: when innocent people are</text>
+<text x="42.0" y="828.2" font-size="12.5" font-weight="normal" fill="#374151" text-anchor="start">wrongly convicted, execution removes any chance</text>
+<text x="42.0" y="845.1" font-size="12.5" font-weight="normal" fill="#374151" text-anchor="start">of exoneration. Assuming some people are beyond</text>
+<text x="42.0" y="862.1" font-size="12.5" font-weight="normal" fill="#374151" text-anchor="start">redemption undercuts the rehabilitative purpose</text>
+<text x="42.0" y="879.1" font-size="12.5" font-weight="normal" fill="#374151" text-anchor="start">of justice and the state's moral standing, so</text>
+<text x="42.0" y="896.0" font-size="12.5" font-weight="normal" fill="#374151" text-anchor="start">the evidence does not shift my support for</text>
+<text x="42.0" y="913.0" font-size="12.5" font-weight="normal" fill="#374151" text-anchor="start">abolition.</text>
+<rect x="420" y="284.0" width="520" height="84.0" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="432.0" y="310.0" font-size="14" font-weight="normal" fill="#111827" text-anchor="start">The state should not kill anyone when secure incarceration can protect</text>
+<text x="432.0" y="329.0" font-size="14" font-weight="normal" fill="#111827" text-anchor="start">the public.</text>
+<rect x="432" y="338.0" width="157" height="18" rx="9" fill="#7c3aed" fill-opacity="0.12" stroke="#7c3aed" stroke-width="1"/>
+<text x="441.0" y="351.0" font-size="11.5" font-weight="bold" fill="#7c3aed" text-anchor="start">⚖  value: not checked</text>
+<rect x="420" y="380.0" width="520" height="84.0" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="432.0" y="406.0" font-size="14" font-weight="normal" fill="#111827" text-anchor="start">Assuming some people are beyond redemption undercuts the</text>
+<text x="432.0" y="425.0" font-size="14" font-weight="normal" fill="#111827" text-anchor="start">rehabilitative purpose of justice and the state's moral standing.</text>
+<rect x="432" y="434.0" width="157" height="18" rx="9" fill="#7c3aed" fill-opacity="0.12" stroke="#7c3aed" stroke-width="1"/>
+<text x="441.0" y="447.0" font-size="11.5" font-weight="bold" fill="#7c3aed" text-anchor="start">⚖  value: not checked</text>
+<rect x="420" y="524.0" width="520" height="65.0" rx="8" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.5"/>
+<text x="432.0" y="550.0" font-size="14" font-weight="normal" fill="#111827" text-anchor="start">Capital punishment is irreversible.</text>
+<rect x="432" y="559.0" width="163" height="18" rx="9" fill="#6b7280" fill-opacity="0.12" stroke="#6b7280" stroke-width="1"/>
+<text x="441.0" y="572.0" font-size="11.5" font-weight="bold" fill="#6b7280" text-anchor="start">?  no evidence on this</text>
+<rect x="420" y="601.0" width="520" height="65.0" rx="8" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.5"/>
+<text x="432.0" y="627.0" font-size="14" font-weight="normal" fill="#111827" text-anchor="start">Innocent people are sometimes wrongly convicted.</text>
+<rect x="432" y="636.0" width="170" height="18" rx="9" fill="#15803d" fill-opacity="0.12" stroke="#15803d" stroke-width="1"/>
+<text x="441.0" y="649.0" font-size="11.5" font-weight="bold" fill="#15803d" text-anchor="start">✓  matches the evidence</text>
+<rect x="420" y="726.0" width="520" height="84.0" rx="8" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+<text x="432.0" y="752.0" font-size="14" font-weight="normal" fill="#111827" text-anchor="start">Life imprisonment, including life without parole for the rare truly</text>
+<text x="432.0" y="771.0" font-size="14" font-weight="normal" fill="#111827" text-anchor="start">dangerous person, protects the public.</text>
+<rect x="432" y="780.0" width="157" height="18" rx="9" fill="#15803d" fill-opacity="0.12" stroke="#15803d" stroke-width="1"/>
+<text x="441.0" y="793.0" font-size="11.5" font-weight="bold" fill="#15803d" text-anchor="start">✓  backed by evidence</text>
+<rect x="420" y="822.0" width="520" height="65.0" rx="8" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+<text x="432.0" y="848.0" font-size="14" font-weight="normal" fill="#111827" text-anchor="start">Execution removes any chance of exoneration for the wrongly convicted.</text>
+<rect x="432" y="857.0" width="157" height="18" rx="9" fill="#15803d" fill-opacity="0.12" stroke="#15803d" stroke-width="1"/>
+<text x="441.0" y="870.0" font-size="11.5" font-weight="bold" fill="#15803d" text-anchor="start">✓  backed by evidence</text>
+<rect x="420" y="947.0" width="520" height="62.0" rx="8" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="5,4"/>
+<text x="432.0" y="973.0" font-size="14" font-weight="normal" fill="#111827" text-anchor="start">The evidence argues that some offenders cannot be rehabilitated and</text>
+<text x="432.0" y="992.0" font-size="14" font-weight="normal" fill="#111827" text-anchor="start">may reoffend after release.</text>
+<rect x="1030" y="665.5" width="380" height="205.0" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="1042.0" y="688.5" font-size="10.5" font-weight="bold" fill="#2563eb" text-anchor="start">EVIDENCE · SETTLED RESEARCH</text>
+<text x="1042.0" y="709.5" font-size="14" font-weight="normal" fill="#111827" text-anchor="start">People released after a murder conviction rarely</text>
+<text x="1042.0" y="728.5" font-size="14" font-weight="normal" fill="#111827" text-anchor="start">kill again: a Bureau of Justice Statistics follow-</text>
+<text x="1042.0" y="747.5" font-size="14" font-weight="normal" fill="#111827" text-anchor="start">up found about 2% committed a subsequent homicide</text>
+<text x="1042.0" y="766.5" font-size="14" font-weight="normal" fill="#111827" text-anchor="start">within five years, and of 368 convicted murderers</text>
+<text x="1042.0" y="785.5" font-size="14" font-weight="normal" fill="#111827" text-anchor="start">paroled in New York in 1999-2003, 1.6% returned to</text>
+<text x="1042.0" y="804.5" font-size="14" font-weight="normal" fill="#111827" text-anchor="start">prison within three years for a new felony, none</text>
+<text x="1042.0" y="823.5" font-size="14" font-weight="normal" fill="#111827" text-anchor="start">for a violent offense.</text>
+<text x="1042.0" y="840.5" font-size="11.5" font-weight="normal" fill="#6b7280" text-anchor="start">The Sentencing Project (2021), A New Lease on Life, citing</text>
+<text x="1042.0" y="855.5" font-size="11.5" font-weight="normal" fill="#6b7280" text-anchor="start">Bureau of Justice Statistics and NY State data</text>
+<rect x="1030" y="882.5" width="380" height="114.0" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="1042.0" y="905.5" font-size="10.5" font-weight="bold" fill="#2563eb" text-anchor="start">EVIDENCE · SETTLED RESEARCH</text>
+<text x="1042.0" y="926.5" font-size="14" font-weight="normal" fill="#111827" text-anchor="start">At least 203 people wrongfully convicted and</text>
+<text x="1042.0" y="945.5" font-size="14" font-weight="normal" fill="#111827" text-anchor="start">sentenced to death have been exonerated since</text>
+<text x="1042.0" y="964.5" font-size="14" font-weight="normal" fill="#111827" text-anchor="start">1973.</text>
+<text x="1042.0" y="981.5" font-size="11.5" font-weight="normal" fill="#6b7280" text-anchor="start">Death Penalty Information Center (DPIC)</text>
+<rect x="1030" y="1008.5" width="380" height="114.0" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="1042.0" y="1031.5" font-size="10.5" font-weight="bold" fill="#2563eb" text-anchor="start">EVIDENCE · SETTLED RESEARCH</text>
+<text x="1042.0" y="1052.5" font-size="14" font-weight="normal" fill="#111827" text-anchor="start">For every 8 people executed in the United States,</text>
+<text x="1042.0" y="1071.5" font-size="14" font-weight="normal" fill="#111827" text-anchor="start">one other person has been exonerated from death</text>
+<text x="1042.0" y="1090.5" font-size="14" font-weight="normal" fill="#111827" text-anchor="start">row.</text>
+<text x="1042.0" y="1107.5" font-size="11.5" font-weight="normal" fill="#6b7280" text-anchor="start">Death Penalty Information Center (DPIC)</text>
+</svg>

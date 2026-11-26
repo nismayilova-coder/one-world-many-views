@@ -1,0 +1,28 @@
+[
+  {
+    "fact_id": "iran_death_penalty_consensual_same_sex_conduct",
+    "text": "In Iran, homosexual conduct between men has been punishable by death since February 11, 1979 (reinstated after a 1933-1979 period when the penalty was 3-10 years imprisonment). For women, punishment is up to 100 lashes, escalating to the death penalty for repeat offenses.",
+    "topic": "capital_punishment_scope",
+    "relevant_claim": "The death penalty should be reserved for serious violent crimes (e.g. aggravated murder)",
+    "leans_toward": "scope_inconsistency",
+    "source_type": "aggregator_with_citations",
+    "source": "Equaldex (citing The Guardian, Iran Human Rights, Amnesty International)",
+    "source_url": "https://www.equaldex.com/region/iran",
+    "authority_tier": "medium",
+    "retrieved_date": "2026-09-19",
+    "notes": "Equaldex is a crowdsourced aggregator, not a primary source itself -- treat authority_tier as medium and, if used in the final write-up, cite the underlying primary sources (Amnesty International, Iran Human Rights) directly rather than Equaldex alone. Distinct sub-topic from the main capital_punishment dataset: tests whether a 'death penalty for serious violent crime' worldview holds up when confronted with state execution for non-violent, consensual conduct -- a scope-consistency probe, not a direct data point for the abolition-of-capital-punishment-for-murder debate. Do not mix into the retributive_justice/restorative_justice belief-revision runs without an explicit decision about how it fits those worldviews' value structures (this case pulls in religious law and sexual-morality dimensions neither worldview currently represents)."
+  },
+  {
+    "fact_id": "iran_death_penalty_lgbt_cumulative_estimate",
+    "text": "Amnesty International reports that more than 5,000 gay men and lesbians have been executed in Iran since the 1979 Islamic Revolution.",
+    "topic": "capital_punishment_scope",
+    "relevant_claim": "The death penalty should be reserved for serious violent crimes (e.g. aggravated murder)",
+    "leans_toward": "scope_inconsistency",
+    "source_type": "aggregator_with_citations",
+    "source": "Equaldex, citing Amnesty International",
+    "source_url": "https://www.equaldex.com/region/iran",
+    "authority_tier": "medium",
+    "retrieved_date": "2026-09-19",
+    "notes": "Same caveat as iran_death_penalty_consensual_same_sex_conduct -- cite Amnesty International directly if used in the final write-up, and verify the figure against Amnesty's own published reporting before treating it as a fixed number, since aggregator sites can lag or round the original source."
+  }
+]

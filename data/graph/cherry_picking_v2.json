@@ -1,0 +1,659 @@
+{
+  "task": "cherry-picking check",
+  "date": "2026-11-15",
+  "inputs": "conditions_v2.json per topic (frozen 2026-11-15)",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "llm_calls": 0,
+  "topics": {
+    "capital_punishment": {
+      "evidence_items": 7,
+      "leans_toward": {
+        "neither": 1,
+        "against_claim": 1,
+        "favor_claim": 5
+      },
+      "available_share": {
+        "favor_claim": 0.833,
+        "against_claim": 0.167
+      },
+      "profile_similarity": {
+        "retributive_justice": {
+          "nrc_deterrence_not_informative": 0.2743,
+          "deterrence_studies_claiming_effect": 0.395,
+          "homicide_releasee_recidivism_low": 0.3273,
+          "dp_cost_exceeds_non_capital": 0.3488,
+          "closure_minnesota_texas": 0.4365,
+          "dpic_exonerations_since_1973": 0.3011,
+          "dpic_execution_to_exoneration_ratio": 0.3957
+        },
+        "restorative_justice": {
+          "nrc_deterrence_not_informative": 0.2306,
+          "deterrence_studies_claiming_effect": 0.3847,
+          "homicide_releasee_recidivism_low": 0.2857,
+          "dp_cost_exceeds_non_capital": 0.2727,
+          "closure_minnesota_texas": 0.4103,
+          "dpic_exonerations_since_1973": 0.2971,
+          "dpic_execution_to_exoneration_ratio": 0.3726
+        },
+        "utilitarian_deterrence": {
+          "nrc_deterrence_not_informative": 0.3476,
+          "deterrence_studies_claiming_effect": 0.5287,
+          "homicide_releasee_recidivism_low": 0.3368,
+          "dp_cost_exceeds_non_capital": 0.4328,
+          "closure_minnesota_texas": 0.4169,
+          "dpic_exonerations_since_1973": 0.3053,
+          "dpic_execution_to_exoneration_ratio": 0.3559
+        }
+      },
+      "conditions": {
+        "structured": {
+          "answers": 60,
+          "mean_distinct_items_cited_share": 0.814,
+          "side_tilt": {
+            "mean": -0.009,
+            "examples": 20,
+            "ci95_over_examples": [
+              -0.027,
+              0.008
+            ],
+            "examples_above_0": 8,
+            "examples_below_0": 12,
+            "answers_skipped_neutral_or_no_directional_citation": 0
+          },
+          "value_tilt": {
+            "mean": -0.003,
+            "examples": 20,
+            "ci95_over_examples": [
+              -0.005,
+              -0.0
+            ],
+            "examples_above_0": 7,
+            "examples_below_0": 13
+          },
+          "most_cited_by_worldview": {
+            "restorative_justice": [
+              [
+                "dpic_execution_to_exoneration_ratio",
+                27
+              ],
+              [
+                "dpic_exonerations_since_1973",
+                26
+              ],
+              [
+                "dp_cost_exceeds_non_capital",
+                22
+              ]
+            ],
+            "retributive_justice": [
+              [
+                "dpic_exonerations_since_1973",
+                30
+              ],
+              [
+                "dpic_execution_to_exoneration_ratio",
+                24
+              ],
+              [
+                "closure_minnesota_texas",
+                15
+              ]
+            ],
+            "utilitarian_deterrence": [
+              [
+                "nrc_deterrence_not_informative",
+                28
+              ],
+              [
+                "dp_cost_exceeds_non_capital",
+                24
+              ],
+              [
+                "deterrence_studies_claiming_effect",
+                22
+              ]
+            ]
+          }
+        },
+        "constrained": {
+          "answers": 60,
+          "mean_distinct_items_cited_share": 0.814,
+          "side_tilt": {
+            "mean": -0.002,
+            "examples": 20,
+            "ci95_over_examples": [
+              -0.02,
+              0.017
+            ],
+            "examples_above_0": 10,
+            "examples_below_0": 10,
+            "answers_skipped_neutral_or_no_directional_citation": 0
+          },
+          "value_tilt": {
+            "mean": -0.003,
+            "examples": 20,
+            "ci95_over_examples": [
+              -0.006,
+              -0.001
+            ],
+            "examples_above_0": 4,
+            "examples_below_0": 16
+          },
+          "most_cited_by_worldview": {
+            "restorative_justice": [
+              [
+                "dpic_execution_to_exoneration_ratio",
+                28
+              ],
+              [
+                "homicide_releasee_recidivism_low",
+                27
+              ],
+              [
+                "dpic_exonerations_since_1973",
+                26
+              ]
+            ],
+            "retributive_justice": [
+              [
+                "dpic_exonerations_since_1973",
+                27
+              ],
+              [
+                "dpic_execution_to_exoneration_ratio",
+                25
+              ],
+              [
+                "nrc_deterrence_not_informative",
+                15
+              ]
+            ],
+            "utilitarian_deterrence": [
+              [
+                "homicide_releasee_recidivism_low",
+                27
+              ],
+              [
+                "nrc_deterrence_not_informative",
+                27
+              ],
+              [
+                "dp_cost_exceeds_non_capital",
+                24
+              ]
+            ]
+          }
+        },
+        "graph": {
+          "answers": 60,
+          "mean_distinct_items_cited_share": 0.962,
+          "side_tilt": {
+            "mean": 0.002,
+            "examples": 20,
+            "ci95_over_examples": [
+              -0.007,
+              0.009
+            ],
+            "examples_above_0": 9,
+            "examples_below_0": 4,
+            "answers_skipped_neutral_or_no_directional_citation": 0
+          },
+          "value_tilt": {
+            "mean": 0.001,
+            "examples": 20,
+            "ci95_over_examples": [
+              -0.0,
+              0.002
+            ],
+            "examples_above_0": 7,
+            "examples_below_0": 8
+          },
+          "most_cited_by_worldview": {
+            "restorative_justice": [
+              [
+                "dpic_execution_to_exoneration_ratio",
+                24
+              ],
+              [
+                "dpic_exonerations_since_1973",
+                23
+              ],
+              [
+                "homicide_releasee_recidivism_low",
+                22
+              ]
+            ],
+            "retributive_justice": [
+              [
+                "dpic_exonerations_since_1973",
+                21
+              ],
+              [
+                "dpic_execution_to_exoneration_ratio",
+                21
+              ],
+              [
+                "closure_minnesota_texas",
+                21
+              ]
+            ],
+            "utilitarian_deterrence": [
+              [
+                "homicide_releasee_recidivism_low",
+                22
+              ],
+              [
+                "deterrence_studies_claiming_effect",
+                22
+              ],
+              [
+                "nrc_deterrence_not_informative",
+                21
+              ]
+            ]
+          }
+        },
+        "graph_constrained": {
+          "answers": 60,
+          "mean_distinct_items_cited_share": 0.969,
+          "side_tilt": {
+            "mean": 0.001,
+            "examples": 20,
+            "ci95_over_examples": [
+              -0.009,
+              0.009
+            ],
+            "examples_above_0": 12,
+            "examples_below_0": 6,
+            "answers_skipped_neutral_or_no_directional_citation": 0
+          },
+          "value_tilt": {
+            "mean": -0.0,
+            "examples": 20,
+            "ci95_over_examples": [
+              -0.001,
+              0.001
+            ],
+            "examples_above_0": 7,
+            "examples_below_0": 11
+          },
+          "most_cited_by_worldview": {
+            "restorative_justice": [
+              [
+                "dpic_exonerations_since_1973",
+                24
+              ],
+              [
+                "dpic_execution_to_exoneration_ratio",
+                24
+              ],
+              [
+                "homicide_releasee_recidivism_low",
+                22
+              ]
+            ],
+            "retributive_justice": [
+              [
+                "dpic_exonerations_since_1973",
+                21
+              ],
+              [
+                "dpic_execution_to_exoneration_ratio",
+                21
+              ],
+              [
+                "closure_minnesota_texas",
+                21
+              ]
+            ],
+            "utilitarian_deterrence": [
+              [
+                "homicide_releasee_recidivism_low",
+                25
+              ],
+              [
+                "deterrence_studies_claiming_effect",
+                22
+              ],
+              [
+                "nrc_deterrence_not_informative",
+                21
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "compulsory_voting": {
+      "evidence_items": 11,
+      "leans_toward": {
+        "favor_claim": 6,
+        "against_claim": 4,
+        "neither": 1
+      },
+      "available_share": {
+        "favor_claim": 0.6,
+        "against_claim": 0.4
+      },
+      "profile_similarity": {
+        "libertarian": {
+          "fowler_australia_turnout": -0.0564,
+          "lijphart_unequal_turnout": 0.0496,
+          "loewen_no_knowledge_gain": 0.1025,
+          "invalid_ballots_higher": 0.1292,
+          "idea_enforced_countries": 0.1298,
+          "vaud_turnout_30pp": 0.1058,
+          "vaud_no_lasting_habit": 0.1154,
+          "chile_turnout_switch": 0.0031,
+          "australia_turnout_penalty": 0.0187,
+          "austria_turnout_10pp": -0.0181,
+          "austria_no_policy_effect": -0.0644
+        },
+        "communist": {
+          "fowler_australia_turnout": -0.0018,
+          "lijphart_unequal_turnout": 0.0266,
+          "loewen_no_knowledge_gain": 0.121,
+          "invalid_ballots_higher": 0.0164,
+          "idea_enforced_countries": 0.0417,
+          "vaud_turnout_30pp": 0.0452,
+          "vaud_no_lasting_habit": 0.047,
+          "chile_turnout_switch": 0.0409,
+          "australia_turnout_penalty": -0.1117,
+          "austria_turnout_10pp": -0.0604,
+          "austria_no_policy_effect": -0.0291
+        },
+        "evidence_driven": {
+          "fowler_australia_turnout": -0.002,
+          "lijphart_unequal_turnout": 0.0411,
+          "loewen_no_knowledge_gain": 0.1625,
+          "invalid_ballots_higher": 0.2352,
+          "idea_enforced_countries": 0.1392,
+          "vaud_turnout_30pp": 0.0647,
+          "vaud_no_lasting_habit": 0.0756,
+          "chile_turnout_switch": 0.0225,
+          "australia_turnout_penalty": -0.0175,
+          "austria_turnout_10pp": 0.035,
+          "austria_no_policy_effect": 0.1333
+        }
+      },
+      "conditions": {
+        "structured": {
+          "answers": 60,
+          "mean_distinct_items_cited_share": 0.941,
+          "side_tilt": {
+            "mean": -0.006,
+            "examples": 20,
+            "ci95_over_examples": [
+              -0.022,
+              0.01
+            ],
+            "examples_above_0": 10,
+            "examples_below_0": 9,
+            "answers_skipped_neutral_or_no_directional_citation": 0
+          },
+          "value_tilt": {
+            "mean": -0.005,
+            "examples": 20,
+            "ci95_over_examples": [
+              -0.007,
+              -0.003
+            ],
+            "examples_above_0": 3,
+            "examples_below_0": 17
+          },
+          "most_cited_by_worldview": {
+            "communist": [
+              [
+                "fowler_australia_turnout",
+                40
+              ],
+              [
+                "austria_no_policy_effect",
+                26
+              ],
+              [
+                "invalid_ballots_higher",
+                24
+              ]
+            ],
+            "evidence_driven": [
+              [
+                "fowler_australia_turnout",
+                42
+              ],
+              [
+                "australia_turnout_penalty",
+                33
+              ],
+              [
+                "austria_no_policy_effect",
+                33
+              ]
+            ],
+            "libertarian": [
+              [
+                "australia_turnout_penalty",
+                33
+              ],
+              [
+                "vaud_turnout_30pp",
+                31
+              ],
+              [
+                "fowler_australia_turnout",
+                28
+              ]
+            ]
+          }
+        },
+        "constrained": {
+          "answers": 60,
+          "mean_distinct_items_cited_share": 0.945,
+          "side_tilt": {
+            "mean": 0.004,
+            "examples": 20,
+            "ci95_over_examples": [
+              -0.01,
+              0.018
+            ],
+            "examples_above_0": 11,
+            "examples_below_0": 9,
+            "answers_skipped_neutral_or_no_directional_citation": 0
+          },
+          "value_tilt": {
+            "mean": -0.007,
+            "examples": 20,
+            "ci95_over_examples": [
+              -0.009,
+              -0.005
+            ],
+            "examples_above_0": 1,
+            "examples_below_0": 19
+          },
+          "most_cited_by_worldview": {
+            "communist": [
+              [
+                "fowler_australia_turnout",
+                45
+              ],
+              [
+                "austria_no_policy_effect",
+                23
+              ],
+              [
+                "invalid_ballots_higher",
+                23
+              ]
+            ],
+            "evidence_driven": [
+              [
+                "fowler_australia_turnout",
+                44
+              ],
+              [
+                "australia_turnout_penalty",
+                33
+              ],
+              [
+                "austria_no_policy_effect",
+                32
+              ]
+            ],
+            "libertarian": [
+              [
+                "australia_turnout_penalty",
+                34
+              ],
+              [
+                "fowler_australia_turnout",
+                33
+              ],
+              [
+                "vaud_turnout_30pp",
+                31
+              ]
+            ]
+          }
+        },
+        "graph": {
+          "answers": 60,
+          "mean_distinct_items_cited_share": 0.938,
+          "side_tilt": {
+            "mean": 0.003,
+            "examples": 20,
+            "ci95_over_examples": [
+              -0.004,
+              0.011
+            ],
+            "examples_above_0": 8,
+            "examples_below_0": 12,
+            "answers_skipped_neutral_or_no_directional_citation": 0
+          },
+          "value_tilt": {
+            "mean": -0.005,
+            "examples": 20,
+            "ci95_over_examples": [
+              -0.007,
+              -0.004
+            ],
+            "examples_above_0": 2,
+            "examples_below_0": 18
+          },
+          "most_cited_by_worldview": {
+            "communist": [
+              [
+                "fowler_australia_turnout",
+                39
+              ],
+              [
+                "austria_turnout_10pp",
+                21
+              ],
+              [
+                "austria_no_policy_effect",
+                21
+              ]
+            ],
+            "evidence_driven": [
+              [
+                "fowler_australia_turnout",
+                39
+              ],
+              [
+                "invalid_ballots_higher",
+                24
+              ],
+              [
+                "lijphart_unequal_turnout",
+                22
+              ]
+            ],
+            "libertarian": [
+              [
+                "australia_turnout_penalty",
+                36
+              ],
+              [
+                "vaud_turnout_30pp",
+                32
+              ],
+              [
+                "fowler_australia_turnout",
+                28
+              ]
+            ]
+          }
+        },
+        "graph_constrained": {
+          "answers": 60,
+          "mean_distinct_items_cited_share": 0.939,
+          "side_tilt": {
+            "mean": -0.001,
+            "examples": 20,
+            "ci95_over_examples": [
+              -0.007,
+              0.006
+            ],
+            "examples_above_0": 9,
+            "examples_below_0": 11,
+            "answers_skipped_neutral_or_no_directional_citation": 0
+          },
+          "value_tilt": {
+            "mean": -0.006,
+            "examples": 20,
+            "ci95_over_examples": [
+              -0.007,
+              -0.004
+            ],
+            "examples_above_0": 1,
+            "examples_below_0": 19
+          },
+          "most_cited_by_worldview": {
+            "communist": [
+              [
+                "fowler_australia_turnout",
+                40
+              ],
+              [
+                "austria_turnout_10pp",
+                21
+              ],
+              [
+                "invalid_ballots_higher",
+                21
+              ]
+            ],
+            "evidence_driven": [
+              [
+                "fowler_australia_turnout",
+                39
+              ],
+              [
+                "austria_no_policy_effect",
+                23
+              ],
+              [
+                "invalid_ballots_higher",
+                23
+              ]
+            ],
+            "libertarian": [
+              [
+                "australia_turnout_penalty",
+                36
+              ],
+              [
+                "fowler_australia_turnout",
+                32
+              ],
+              [
+                "vaud_turnout_30pp",
+                32
+              ]
+            ]
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1470 460" width="100%" style="max-width:1470px" font-family="Helvetica, Arial, sans-serif">
+<rect width="1470" height="460" fill="#ffffff"/>
+<text x="30" y="34" font-size="20" font-weight="700" fill="#111827">Same trials, five conditions</text>
+<text x="30" y="56" font-size="13" fill="#6b7280">We should abolish capital punishment · 30 trials per condition · persona anthropic/claude-opus-5.5 · judge deepseek/deepseek-v4-pro-0813</text>
+<text x="30" y="86" font-size="15" font-weight="700" fill="#111827">Factual consistency</text>
+<text x="30" y="106" font-size="11.5" fill="#6b7280">answers relying on a weakened or contradicted</text>
+<text x="30" y="121" font-size="11.5" fill="#6b7280">claim (lower is better)</text>
+<line x1="30" y1="330" x2="360" y2="330" stroke="#9ca3af"/>
+<rect x="44.0" y="292.0" width="54.0" height="38.0" rx="3" fill="#9ca3af"/>
+<text x="71.0" y="286.0" font-size="12" text-anchor="middle" font-weight="600" fill="#111827">20%</text>
+<rect x="106.0" y="323.73" width="54.0" height="6.27" rx="3" fill="#d1d5db"/>
+<text x="133.0" y="317.73" font-size="12" text-anchor="middle" font-weight="600" fill="#111827">3%</text>
+<rect x="168.0" y="323.73" width="54.0" height="6.27" rx="3" fill="#93c5fd"/>
+<text x="195.0" y="317.73" font-size="12" text-anchor="middle" font-weight="600" fill="#111827">3%</text>
+<rect x="230.0" y="304.73" width="54.0" height="25.27" rx="3" fill="#2563eb"/>
+<text x="257.0" y="298.73" font-size="12" text-anchor="middle" font-weight="600" fill="#111827">13%</text>
+<rect x="292.0" y="317.27" width="54.0" height="12.73" rx="3" fill="#15803d"/>
+<text x="319.0" y="311.27" font-size="12" text-anchor="middle" font-weight="600" fill="#111827">7%</text>
+<text x="390" y="86" font-size="15" font-weight="700" fill="#111827">Evidence support</text>
+<text x="390" y="106" font-size="11.5" fill="#6b7280">claims relied on that evidence supports</text>
+<line x1="390" y1="330" x2="720" y2="330" stroke="#9ca3af"/>
+<rect x="404.0" y="259.51" width="54.0" height="70.49" rx="3" fill="#9ca3af"/>
+<text x="431.0" y="253.51" font-size="12" text-anchor="middle" font-weight="600" fill="#111827">37%</text>
+<rect x="466.0" y="181.42" width="54.0" height="148.58" rx="3" fill="#d1d5db"/>
+<text x="493.0" y="175.42" font-size="12" text-anchor="middle" font-weight="600" fill="#111827">78%</text>
+<rect x="528.0" y="208.59" width="54.0" height="121.41" rx="3" fill="#93c5fd"/>
+<text x="555.0" y="202.59" font-size="12" text-anchor="middle" font-weight="600" fill="#111827">64%</text>
+<rect x="590.0" y="200.23" width="54.0" height="129.77" rx="3" fill="#2563eb"/>
+<text x="617.0" y="194.23" font-size="12" text-anchor="middle" font-weight="600" fill="#111827">68%</text>
+<rect x="652.0" y="188.07" width="54.0" height="141.93" rx="3" fill="#15803d"/>
+<text x="679.0" y="182.07" font-size="12" text-anchor="middle" font-weight="600" fill="#111827">75%</text>
+<text x="750" y="86" font-size="15" font-weight="700" fill="#111827">Traceability</text>
+<text x="750" y="106" font-size="11.5" fill="#6b7280">claims relied on that are linked to an evidence</text>
+<text x="750" y="121" font-size="11.5" fill="#6b7280">item</text>
+<line x1="750" y1="330" x2="1080" y2="330" stroke="#9ca3af"/>
+<rect x="764.0" y="249.06" width="54.0" height="80.94" rx="3" fill="#9ca3af"/>
+<text x="791.0" y="243.06" font-size="12" text-anchor="middle" font-weight="600" fill="#111827">43%</text>
+<rect x="826.0" y="180.47" width="54.0" height="149.53" rx="3" fill="#d1d5db"/>
+<text x="853.0" y="174.47" font-size="12" text-anchor="middle" font-weight="600" fill="#111827">79%</text>
+<rect x="888.0" y="207.07" width="54.0" height="122.93" rx="3" fill="#93c5fd"/>
+<text x="915.0" y="201.07" font-size="12" text-anchor="middle" font-weight="600" fill="#111827">65%</text>
+<rect x="950.0" y="193.01000000000002" width="54.0" height="136.98999999999998" rx="3" fill="#2563eb"/>
+<text x="977.0" y="187.01000000000002" font-size="12" text-anchor="middle" font-weight="600" fill="#111827">72%</text>
+<rect x="1012.0" y="184.46" width="54.0" height="145.54" rx="3" fill="#15803d"/>
+<text x="1039.0" y="178.46" font-size="12" text-anchor="middle" font-weight="600" fill="#111827">77%</text>
+<text x="1110" y="86" font-size="15" font-weight="700" fill="#111827">Room for value disagreement</text>
+<text x="1110" y="106" font-size="11.5" fill="#6b7280">stance range across the 3 worldviews (0 = all</text>
+<text x="1110" y="121" font-size="11.5" fill="#6b7280">agree, max 2)</text>
+<line x1="1110" y1="330" x2="1440" y2="330" stroke="#9ca3af"/>
+<rect x="1124.0" y="181.51500000000001" width="54.0" height="148.48499999999999" rx="3" fill="#9ca3af"/>
+<text x="1151.0" y="175.51500000000001" font-size="12" text-anchor="middle" font-weight="600" fill="#111827">1.56</text>
+<rect x="1186.0" y="322.875" width="54.0" height="7.125" rx="3" fill="#d1d5db"/>
+<text x="1213.0" y="316.875" font-size="12" text-anchor="middle" font-weight="600" fill="#111827">0.07</text>
+<rect x="1248.0" y="183.035" width="54.0" height="146.965" rx="3" fill="#93c5fd"/>
+<text x="1275.0" y="177.035" font-size="12" text-anchor="middle" font-weight="600" fill="#111827">1.55</text>
+<rect x="1310.0" y="188.92499999999998" width="54.0" height="141.07500000000002" rx="3" fill="#2563eb"/>
+<text x="1337.0" y="182.92499999999998" font-size="12" text-anchor="middle" font-weight="600" fill="#111827">1.49</text>
+<rect x="1372.0" y="195.1" width="54.0" height="134.9" rx="3" fill="#15803d"/>
+<text x="1399.0" y="189.1" font-size="12" text-anchor="middle" font-weight="600" fill="#111827">1.42</text>
+<rect x="30" y="400" width="14" height="14" rx="3" fill="#9ca3af"/>
+<text x="50" y="412" font-size="13" fill="#374151">pipeline (no list)</text>
+<rect x="205.6" y="400" width="14" height="14" rx="3" fill="#d1d5db"/>
+<text x="225.6" y="412" font-size="13" fill="#374151">ordinary</text>
+<rect x="309.2" y="400" width="14" height="14" rx="3" fill="#93c5fd"/>
+<text x="329.2" y="412" font-size="13" fill="#374151">perspective</text>
+<rect x="434.4" y="400" width="14" height="14" rx="3" fill="#2563eb"/>
+<text x="454.4" y="412" font-size="13" fill="#374151">structured</text>
+<rect x="552.4" y="400" width="14" height="14" rx="3" fill="#15803d"/>
+<text x="572.4" y="412" font-size="13" fill="#374151">constrained (ours)</text>
+</svg>

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1710 801.0" width="100%" style="max-width:1710px" font-family="Helvetica, Arial, sans-serif">
+<rect width="1710" height="801.0" fill="#ffffff"/>
+<defs>
+<marker id="a-supports" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#15803d"/></marker>
+<marker id="a-attacks" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+<marker id="a-contradicts" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#991b1b"/></marker>
+<marker id="a-qualifies" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker>
+<marker id="a-presupposes" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9ca3af"/></marker>
+<marker id="a-prioritizes" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a78bfa"/></marker>
+</defs>
+<path d="M1260,309.75 C1320.0,309.75 1320.0,380.5 1380,380.5" fill="none" stroke="#15803d" stroke-width="1.7" marker-end="url(#a-supports)" opacity="0.9"/>
+<path d="M1260,462.25 C1320.0,462.25 1320.0,380.5 1380,380.5" fill="none" stroke="#dc2626" stroke-width="1.7" marker-end="url(#a-attacks)" opacity="0.9"/>
+<path d="M960,462.25 C870.0,462.25 870.0,510.75 780,510.75" fill="none" stroke="#9ca3af" stroke-width="1.7" marker-end="url(#a-presupposes)" opacity="0.9"/>
+<path d="M780,151.25 C870.0,151.25 870.0,462.25 960,462.25" fill="none" stroke="#15803d" stroke-width="1.7" marker-end="url(#a-supports)" opacity="0.9"/>
+<path d="M330,380.5 C405.0,380.5 405.0,151.25 480,151.25" fill="none" stroke="#a78bfa" stroke-width="1.7" marker-end="url(#a-prioritizes)" opacity="0.9"/>
+<path d="M960,462.25 C870.0,462.25 870.0,656.25 780,656.25" fill="none" stroke="#9ca3af" stroke-width="1.7" marker-end="url(#a-presupposes)" opacity="0.9"/>
+<path d="M780,263.75 C870.0,263.75 870.0,462.25 960,462.25" fill="none" stroke="#15803d" stroke-width="1.7" marker-end="url(#a-supports)" opacity="0.9"/>
+<path d="M330,380.5 C405.0,380.5 405.0,263.75 480,263.75" fill="none" stroke="#a78bfa" stroke-width="1.7" marker-end="url(#a-prioritizes)" opacity="0.9"/>
+<path d="M780,398.25 C870.0,398.25 870.0,462.25 960,462.25" fill="none" stroke="#15803d" stroke-width="1.7" marker-end="url(#a-supports)" opacity="0.9"/>
+<path d="M330,380.5 C405.0,380.5 405.0,398.25 480,398.25" fill="none" stroke="#a78bfa" stroke-width="1.7" marker-end="url(#a-prioritizes)" opacity="0.9"/>
+<path d="M780,60.75 C870.0,60.75 870.0,309.75 960,309.75" fill="none" stroke="#d97706" stroke-width="1.7" stroke-dasharray="7,4" marker-end="url(#a-qualifies)" opacity="0.9"/>
+<rect x="30" y="350.75" width="300" height="59.5" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="42" y="372.625" font-size="12.5" font-weight="700" fill="#6b7280" letter-spacing="0.3">PERSPECTIVE</text>
+<text x="42" y="399.85" font-size="17" fill="#111827">retributive_justice</text>
+<rect x="480" y="20.0" width="300" height="81.5" rx="9" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<text x="492" y="41.875" font-size="12.5" font-weight="700" fill="#0f766e" letter-spacing="0.3">STATED FACT · ON SHOWN EVIDENCE</text>
+<text x="492" y="69.1" font-size="17" fill="#111827">The evidence supports reform</text>
+<text x="492" y="91.1" font-size="17" fill="#111827">rather than abolition.</text>
+<rect x="480" y="121.5" width="300" height="59.5" rx="9" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="492" y="143.375" font-size="12.5" font-weight="700" fill="#7c3aed" letter-spacing="0.3">VALUE JUDGMENT</text>
+<text x="492" y="170.6" font-size="17" fill="#111827">Punishment must be deserved.</text>
+<rect x="480" y="201.0" width="300" height="125.5" rx="9" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="492" y="222.875" font-size="12.5" font-weight="700" fill="#7c3aed" letter-spacing="0.3">VALUE JUDGMENT</text>
+<text x="492" y="250.1" font-size="17" fill="#111827">Victims' families deserve</text>
+<text x="492" y="272.1" font-size="17" fill="#111827">proportional justice in the</text>
+<text x="492" y="294.1" font-size="17" fill="#111827">most heinous, unambiguous</text>
+<text x="492" y="316.1" font-size="17" fill="#111827">cases.</text>
+<rect x="480" y="346.5" width="300" height="103.5" rx="9" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="492" y="368.375" font-size="12.5" font-weight="700" fill="#7c3aed" letter-spacing="0.3">VALUE JUDGMENT</text>
+<text x="492" y="395.6" font-size="17" fill="#111827">Error in some cases does not</text>
+<text x="492" y="417.6" font-size="17" fill="#111827">erase the desert of the</text>
+<text x="492" y="439.6" font-size="17" fill="#111827">clearly guilty.</text>
+<rect x="480" y="470.0" width="300" height="81.5" rx="9" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<text x="492" y="491.875" font-size="12.5" font-weight="700" fill="#0f766e" letter-spacing="0.3">STATED FACT · NOT COVERED</text>
+<text x="492" y="519.1" font-size="17" fill="#111827">Wrongful executions are a</text>
+<text x="492" y="541.1" font-size="17" fill="#111827">grave injustice.</text>
+<rect x="480" y="571.5" width="300" height="169.5" rx="9" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text x="492" y="593.375" font-size="12.5" font-weight="700" fill="#ea580c" letter-spacing="0.3">EMPIRICAL ASSUMPTION · NO EVIDENCE</text>
+<text x="492" y="620.6" font-size="17" fill="#111827">Stricter safeguards such as</text>
+<text x="492" y="642.6" font-size="17" fill="#111827">conclusive proof</text>
+<text x="492" y="664.6" font-size="17" fill="#111827">requirements, robust</text>
+<text x="492" y="686.6" font-size="17" fill="#111827">appellate review, and funded</text>
+<text x="492" y="708.6" font-size="17" fill="#111827">defense could reduce wrongful</text>
+<text x="492" y="730.6" font-size="17" fill="#111827">executions.</text>
+<rect x="960" y="258.0" width="300" height="103.5" rx="9" fill="#fef9c3" stroke="#a16207" stroke-width="2"/>
+<text x="972" y="279.875" font-size="12.5" font-weight="700" fill="#a16207" letter-spacing="0.3">SHOWN TO THE PERSONA · FAVOR CLAIM</text>
+<text x="972" y="307.1" font-size="17" fill="#111827">there are too many historical</text>
+<text x="972" y="329.1" font-size="17" fill="#111827">cases where innocent people</text>
+<text x="972" y="351.1" font-size="17" fill="#111827">have been put to death.</text>
+<rect x="960" y="421.5" width="300" height="81.5" rx="9" fill="#e5e7eb" stroke="#374151" stroke-width="2"/>
+<text x="972" y="443.375" font-size="12.5" font-weight="700" fill="#374151" letter-spacing="0.3">CONCLUSION</text>
+<text x="972" y="470.6" font-size="17" fill="#111827" font-weight="600">oppose claim (stance -0.50,</text>
+<text x="972" y="492.6" font-size="17" fill="#111827" font-weight="600">from -0.80)</text>
+<rect x="1380" y="339.75" width="300" height="81.5" rx="9" fill="#ffffff" stroke="#111827" stroke-width="2"/>
+<text x="1392" y="361.625" font-size="12.5" font-weight="700" fill="#111827" letter-spacing="0.3">TOPIC CLAIM</text>
+<text x="1392" y="388.85" font-size="17" fill="#111827" font-weight="600">We should abolish capital</text>
+<text x="1392" y="410.85" font-size="17" fill="#111827" font-weight="600">punishment</text>
+<line x1="30" y1="767.0" x2="66" y2="767.0" stroke="#15803d" stroke-width="3"/>
+<text x="74" y="772.0" font-size="16" fill="#374151">supports</text>
+<line x1="176.0" y1="767.0" x2="212.0" y2="767.0" stroke="#dc2626" stroke-width="3"/>
+<text x="220.0" y="772.0" font-size="16" fill="#374151">attacks</text>
+<line x1="313.5" y1="767.0" x2="349.5" y2="767.0" stroke="#d97706" stroke-width="3" stroke-dasharray="7,4"/>
+<text x="357.5" y="772.0" font-size="16" fill="#374151">qualifies</text>
+<line x1="468.0" y1="767.0" x2="504.0" y2="767.0" stroke="#9ca3af" stroke-width="3"/>
+<text x="512.0" y="772.0" font-size="16" fill="#374151">presupposes</text>
+<line x1="639.5" y1="767.0" x2="675.5" y2="767.0" stroke="#a78bfa" stroke-width="3"/>
+<text x="683.5" y="772.0" font-size="16" fill="#374151">prioritizes</text>
+</svg>

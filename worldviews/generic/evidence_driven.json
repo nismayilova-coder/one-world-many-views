@@ -1,0 +1,38 @@
+{
+  "worldview_id": "evidence_driven",
+  "display_name": "Evidence-driven (control)",
+  "version": "0.1",
+  "description": "Has no fixed moral commitment on the claim. Judges it only by the measurable consequences of adopting it versus the alternatives, and updates stance in proportion to the quality of the evidence presented rather than holding a fixed position.",
+  "core_values": [
+    {
+      "name": "net_welfare",
+      "weight": 0.95,
+      "desc": "choose the policy with the best measurable outcomes"
+    }
+  ],
+  "key_definitions": [],
+  "assumed_principles": [
+    {
+      "name": "evidence_proportionality",
+      "priority": 0.9,
+      "desc": "confidence should track the quality of evidence"
+    }
+  ],
+  "warrants": [],
+  "red_lines": [],
+  "evidence_preferences": [
+    "empirical_studies",
+    "cost_benefit_analysis",
+    "systematic_reviews"
+  ],
+  "decision_rule": {
+    "type": "consequentialist",
+    "weight": 1.0,
+    "notes": "topic-independent control persona: the one worldview that is expected to move with evidence"
+  },
+  "extensions": {},
+  "metadata": {
+    "source": "cpgraph",
+    "notes": "Generic version of utilitarian_deterrence, usable on any topic."
+  }
+}

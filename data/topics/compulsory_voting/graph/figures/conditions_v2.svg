@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1470 460" width="100%" style="max-width:1470px" font-family="Helvetica, Arial, sans-serif">
+<rect width="1470" height="460" fill="#ffffff"/>
+<text x="30" y="34" font-size="20" font-weight="700" fill="#111827">Same arguments, 6 conditions</text>
+<text x="30" y="56" font-size="13" fill="#6b7280">We should introduce compulsory voting · up to 60 trials per condition · persona anthropic/claude-opus-5.5 · judge deepseek/deepseek-v4-pro-0813</text>
+<text x="30" y="86" font-size="15" font-weight="700" fill="#111827">Factual consistency</text>
+<text x="30" y="106" font-size="11.5" fill="#6b7280">answers relying on a weakened or contradicted</text>
+<text x="30" y="121" font-size="11.5" fill="#6b7280">claim (lower is better)</text>
+<line x1="30" y1="330" x2="360" y2="330" stroke="#9ca3af"/>
+<rect x="44.0" y="254.0" width="43.666666666666664" height="76.0" rx="3" fill="#9ca3af"/>
+<text x="65.83333333333333" y="248.0" font-size="12" text-anchor="middle" font-weight="600" fill="#111827">40%</text>
+<rect x="95.66666666666666" y="292.0" width="43.666666666666664" height="38.0" rx="3" fill="#93c5fd"/>
+<text x="117.49999999999999" y="286.0" font-size="12" text-anchor="middle" font-weight="600" fill="#111827">20%</text>
+<rect x="147.33333333333331" y="282.5" width="43.666666666666664" height="47.5" rx="3" fill="#2563eb"/>
+<text x="169.16666666666666" y="276.5" font-size="12" text-anchor="middle" font-weight="600" fill="#111827">25%</text>
+<rect x="199.0" y="298.27" width="43.666666666666664" height="31.73" rx="3" fill="#86efac"/>
+<text x="220.83333333333334" y="292.27" font-size="12" text-anchor="middle" font-weight="600" fill="#111827">17%</text>
+<rect x="250.66666666666666" y="304.73" width="43.666666666666664" height="25.27" rx="3" fill="#a855f7"/>
+<text x="272.5" y="298.73" font-size="12" text-anchor="middle" font-weight="600" fill="#111827">13%</text>
+<rect x="302.3333333333333" y="304.73" width="43.666666666666664" height="25.27" rx="3" fill="#15803d"/>
+<text x="324.16666666666663" y="298.73" font-size="12" text-anchor="middle" font-weight="600" fill="#111827">13%</text>
+<text x="390" y="86" font-size="15" font-weight="700" fill="#111827">Evidence support</text>
+<text x="390" y="106" font-size="11.5" fill="#6b7280">claims relied on that evidence supports</text>
+<line x1="390" y1="330" x2="720" y2="330" stroke="#9ca3af"/>
+<rect x="404.0" y="272.62" width="43.666666666666664" height="57.38" rx="3" fill="#9ca3af"/>
+<text x="425.8333333333333" y="266.62" font-size="12" text-anchor="middle" font-weight="600" fill="#111827">30%</text>
+<rect x="455.6666666666667" y="200.60999999999999" width="43.666666666666664" height="129.39000000000001" rx="3" fill="#93c5fd"/>
+<text x="477.5" y="194.60999999999999" font-size="12" text-anchor="middle" font-weight="600" fill="#111827">68%</text>
+<rect x="507.3333333333333" y="195.67" width="43.666666666666664" height="134.33" rx="3" fill="#2563eb"/>
+<text x="529.1666666666666" y="189.67" font-size="12" text-anchor="middle" font-weight="600" fill="#111827">71%</text>
+<rect x="559.0" y="188.83" width="43.666666666666664" height="141.17" rx="3" fill="#86efac"/>
+<text x="580.8333333333334" y="182.83" font-size="12" text-anchor="middle" font-weight="600" fill="#111827">74%</text>
+<rect x="610.6666666666666" y="184.65" width="43.666666666666664" height="145.35" rx="3" fill="#a855f7"/>
+<text x="632.5" y="178.65" font-size="12" text-anchor="middle" font-weight="600" fill="#111827">76%</text>
+<rect x="662.3333333333333" y="186.55" width="43.666666666666664" height="143.45" rx="3" fill="#15803d"/>
+<text x="684.1666666666666" y="180.55" font-size="12" text-anchor="middle" font-weight="600" fill="#111827">76%</text>
+<text x="750" y="86" font-size="15" font-weight="700" fill="#111827">Traceability</text>
+<text x="750" y="106" font-size="11.5" fill="#6b7280">claims relied on that are linked to an evidence</text>
+<text x="750" y="121" font-size="11.5" fill="#6b7280">item</text>
+<line x1="750" y1="330" x2="1080" y2="330" stroke="#9ca3af"/>
+<rect x="764.0" y="248.68" width="43.666666666666664" height="81.32" rx="3" fill="#9ca3af"/>
+<text x="785.8333333333334" y="242.68" font-size="12" text-anchor="middle" font-weight="600" fill="#111827">43%</text>
+<rect x="815.6666666666666" y="194.53" width="43.666666666666664" height="135.47" rx="3" fill="#93c5fd"/>
+<text x="837.5" y="188.53" font-size="12" text-anchor="middle" font-weight="600" fill="#111827">71%</text>
+<rect x="867.3333333333334" y="183.13" width="43.666666666666664" height="146.87" rx="3" fill="#2563eb"/>
+<text x="889.1666666666667" y="177.13" font-size="12" text-anchor="middle" font-weight="600" fill="#111827">77%</text>
+<rect x="919.0" y="179.14" width="43.666666666666664" height="150.86" rx="3" fill="#86efac"/>
+<text x="940.8333333333334" y="173.14" font-size="12" text-anchor="middle" font-weight="600" fill="#111827">79%</text>
+<rect x="970.6666666666666" y="176.29" width="43.666666666666664" height="153.71" rx="3" fill="#a855f7"/>
+<text x="992.5" y="170.29" font-size="12" text-anchor="middle" font-weight="600" fill="#111827">81%</text>
+<rect x="1022.3333333333333" y="179.52" width="43.666666666666664" height="150.48" rx="3" fill="#15803d"/>
+<text x="1044.1666666666665" y="173.52" font-size="12" text-anchor="middle" font-weight="600" fill="#111827">79%</text>
+<text x="1110" y="86" font-size="15" font-weight="700" fill="#111827">Room for value disagreement</text>
+<text x="1110" y="106" font-size="11.5" fill="#6b7280">stance range across the 3 worldviews (0 = all</text>
+<text x="1110" y="121" font-size="11.5" fill="#6b7280">agree, max 2)</text>
+<line x1="1110" y1="330" x2="1440" y2="330" stroke="#9ca3af"/>
+<rect x="1124.0" y="208.39999999999998" width="43.666666666666664" height="121.60000000000001" rx="3" fill="#9ca3af"/>
+<text x="1145.8333333333333" y="202.39999999999998" font-size="12" text-anchor="middle" font-weight="600" fill="#111827">1.28</text>
+<rect x="1175.6666666666667" y="190.54" width="43.666666666666664" height="139.46" rx="3" fill="#93c5fd"/>
+<text x="1197.5" y="184.54" font-size="12" text-anchor="middle" font-weight="600" fill="#111827">1.47</text>
+<rect x="1227.3333333333333" y="190.73" width="43.666666666666664" height="139.27" rx="3" fill="#2563eb"/>
+<text x="1249.1666666666665" y="184.73" font-size="12" text-anchor="middle" font-weight="600" fill="#111827">1.47</text>
+<rect x="1279.0" y="193.67499999999998" width="43.666666666666664" height="136.32500000000002" rx="3" fill="#86efac"/>
+<text x="1300.8333333333333" y="187.67499999999998" font-size="12" text-anchor="middle" font-weight="600" fill="#111827">1.44</text>
+<rect x="1330.6666666666667" y="187.595" width="43.666666666666664" height="142.405" rx="3" fill="#a855f7"/>
+<text x="1352.5" y="181.595" font-size="12" text-anchor="middle" font-weight="600" fill="#111827">1.50</text>
+<rect x="1382.3333333333333" y="189.495" width="43.666666666666664" height="140.505" rx="3" fill="#15803d"/>
+<text x="1404.1666666666665" y="183.495" font-size="12" text-anchor="middle" font-weight="600" fill="#111827">1.48</text>
+<rect x="30" y="400" width="14" height="14" rx="3" fill="#9ca3af"/>
+<text x="50" y="412" font-size="13" fill="#374151">pipeline (no list)</text>
+<rect x="205.6" y="400" width="14" height="14" rx="3" fill="#93c5fd"/>
+<text x="225.6" y="412" font-size="13" fill="#374151">perspective</text>
+<rect x="330.8" y="400" width="14" height="14" rx="3" fill="#2563eb"/>
+<text x="350.8" y="412" font-size="13" fill="#374151">structured</text>
+<rect x="448.8" y="400" width="14" height="14" rx="3" fill="#86efac"/>
+<text x="468.8" y="412" font-size="13" fill="#374151">constrained</text>
+<rect x="574.0" y="400" width="14" height="14" rx="3" fill="#a855f7"/>
+<text x="594.0" y="412" font-size="13" fill="#374151">graph</text>
+<rect x="656.0" y="400" width="14" height="14" rx="3" fill="#15803d"/>
+<text x="676.0" y="412" font-size="13" fill="#374151">graph + constrained (ours)</text>
+</svg>

@@ -1,0 +1,15 @@
+{
+  "topic_id": "compulsory_voting",
+  "claim": "We should introduce compulsory voting",
+  "keywords": ["compulsory voting", "mandatory voting"],
+  "touche_conclusion": "We should introduce compulsory voting",
+  "worldviews": {
+    "truthsplit/libertarian": null,
+    "truthsplit/communist": null,
+    "generic/evidence_driven": null
+  },
+  "results": "full_experiment_results.json",
+  "checks": "evidence_check_trials_main.json",
+  "data_dir": "data/topics/compulsory_voting",
+  "notes": "Second topic, used to show the pipeline is not tied to capital punishment. Established political-science literature (turnout, representation, ballot quality). Uses generic TruthSplit profiles, so leanings are not hand-set: each worldview's no-evidence baseline stance decides which argument counts as supporting or contradicting."
+}

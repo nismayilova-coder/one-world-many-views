@@ -1,0 +1,607 @@
+[
+  {
+    "example_id": "ex01",
+    "claim": "We should introduce compulsory voting",
+    "favor_claim": "where compulsory voting exists, in countries like australia, participation rates are the highest in the world. this inevitably leads to more truly representative democracy.",
+    "against_claim": "not everyone has a strong opinion on every topic.  those who choose not to participate should have the freedom not to.",
+    "favor_argument_id": "A03001",
+    "against_argument_id": "A12014",
+    "favor_values": [
+      "Security: societal"
+    ],
+    "against_values": [
+      "Self-direction: action",
+      "Security: personal"
+    ],
+    "selection": "kept"
+  },
+  {
+    "example_id": "ex02",
+    "claim": "We should introduce compulsory voting",
+    "favor_claim": "we should introduce compulsory voting as all citizens need to have their voices heard to make the outcomes of elections more credible and truly representative of the whole population.",
+    "against_claim": "this is a free country and citizens should have the right to vote or not to vote.",
+    "favor_argument_id": "A09038",
+    "against_argument_id": "A17016",
+    "favor_values": [
+      "Security: societal",
+      "Conformity: rules",
+      "Benevolence: caring",
+      "Benevolence: dependability",
+      "Universalism: concern"
+    ],
+    "against_values": [
+      "Self-direction: thought",
+      "Self-direction: action",
+      "Security: societal"
+    ],
+    "selection": "kept"
+  },
+  {
+    "example_id": "ex03",
+    "claim": "We should introduce compulsory voting",
+    "favor_claim": "turn out figures are unacceptably low, we need to motivate people to be active voters for a representative democracy",
+    "against_claim": "people should not be forced to vote if they don't feel compelled to vote for a candidate or issue..",
+    "favor_argument_id": "A12287",
+    "against_argument_id": "A18397",
+    "favor_values": [
+      "Power: dominance",
+      "Benevolence: dependability"
+    ],
+    "against_values": [
+      "Self-direction: action",
+      "Universalism: concern"
+    ],
+    "selection": "kept"
+  },
+  {
+    "example_id": "ex04",
+    "claim": "We should introduce compulsory voting",
+    "favor_claim": "compulsory voting ensures that our leaders reflect the will of all people, not just those who were able/motivated enough to make it to the polls.",
+    "against_claim": "some citizens simply don't have the time to vote, having more important things that can be way more crucial and holding that against them is authoritarian",
+    "favor_argument_id": "A12407",
+    "against_argument_id": "A18498",
+    "favor_values": [
+      "Face",
+      "Universalism: concern",
+      "Universalism: objectivity"
+    ],
+    "against_values": [
+      "Self-direction: thought",
+      "Self-direction: action",
+      "Universalism: tolerance"
+    ],
+    "selection": "kept"
+  },
+  {
+    "example_id": "ex05",
+    "claim": "We should introduce compulsory voting",
+    "favor_claim": "being a citizen of your country requires you to have at least some duty to the nation.",
+    "against_claim": "compulsory voting should not be necessary because people will vote for anyone without researching which could skew outcomes.",
+    "favor_argument_id": "A12444",
+    "against_argument_id": "A19042",
+    "favor_values": [
+      "Conformity: rules",
+      "Benevolence: dependability"
+    ],
+    "against_values": [
+      "Self-direction: thought",
+      "Self-direction: action",
+      "Achievement",
+      "Security: societal",
+      "Conformity: rules"
+    ],
+    "selection": "kept"
+  },
+  {
+    "example_id": "ex06",
+    "claim": "We should introduce compulsory voting",
+    "favor_claim": "compulsory voting will eliminate voter suppression which is a big problem in this country",
+    "against_claim": "we live in a democratic society and people should not be forced to vote if they dont want to",
+    "favor_argument_id": "A12500",
+    "against_argument_id": "A19086",
+    "favor_values": [
+      "Self-direction: action",
+      "Power: dominance",
+      "Security: societal",
+      "Conformity: rules",
+      "Universalism: concern"
+    ],
+    "against_values": [
+      "Self-direction: thought",
+      "Self-direction: action",
+      "Security: societal",
+      "Conformity: rules",
+      "Humility"
+    ],
+    "selection": "kept"
+  },
+  {
+    "example_id": "ex07",
+    "claim": "We should introduce compulsory voting",
+    "favor_claim": "elections are supposed to be won by the opinion of the people.  if only a select few people vote, then the result only reflects their opinions, not that of the whole population.",
+    "against_claim": "compulsory voting will be difficult to enforce on the elderly and others who will have a difficult time voting.",
+    "favor_argument_id": "A18248",
+    "against_argument_id": "A19131",
+    "favor_values": [
+      "Power: dominance",
+      "Face",
+      "Conformity: rules",
+      "Universalism: concern",
+      "Universalism: tolerance",
+      "Universalism: objectivity"
+    ],
+    "against_values": [
+      "Self-direction: action"
+    ],
+    "selection": "kept"
+  },
+  {
+    "example_id": "ex08",
+    "claim": "We should introduce compulsory voting",
+    "favor_claim": "compulsory voting could be used as a way to check population and make sure everyone has current ids.",
+    "against_claim": "we shouldnt because people might just vote for anyone if they have no interest in politics and could sway the vote.",
+    "favor_argument_id": "A18368",
+    "against_argument_id": "A19304",
+    "favor_values": [
+      "Security: societal",
+      "Conformity: rules",
+      "Benevolence: dependability"
+    ],
+    "against_values": [
+      "Self-direction: thought",
+      "Self-direction: action",
+      "Achievement",
+      "Power: dominance",
+      "Security: personal",
+      "Security: societal",
+      "Benevolence: dependability"
+    ],
+    "selection": "kept"
+  },
+  {
+    "example_id": "ex09",
+    "claim": "We should introduce compulsory voting",
+    "favor_claim": "compulsory voting would be beneficial because more people would take an interest in politics, creating a more fair representation in government.",
+    "against_claim": "compulsory voting shouldn't be introduce because it forces undecided people to vote for a random people will ruin the quality of elections",
+    "favor_argument_id": "A18428",
+    "against_argument_id": "A20034",
+    "favor_values": [
+      "Achievement",
+      "Power: dominance",
+      "Security: societal",
+      "Universalism: concern"
+    ],
+    "against_values": [
+      "Self-direction: action",
+      "Achievement"
+    ],
+    "selection": "kept"
+  },
+  {
+    "example_id": "ex10",
+    "claim": "We should introduce compulsory voting",
+    "favor_claim": "compulsory voting will lead to a far more representative system of parliament because everyone's vote will be taken into consideration.",
+    "against_claim": "forcing people to vote or face a penalty is what a dictatorship sounds like.   compulsory voting is a bad idea.   i don't believe it would change the results anyways.",
+    "favor_argument_id": "A18460",
+    "against_argument_id": "A21423",
+    "favor_values": [
+      "Power: dominance",
+      "Security: societal",
+      "Universalism: concern"
+    ],
+    "against_values": [
+      "Self-direction: thought",
+      "Self-direction: action",
+      "Power: dominance",
+      "Security: societal",
+      "Humility"
+    ],
+    "selection": "kept"
+  },
+  {
+    "example_id": "ex11",
+    "claim": "We should introduce compulsory voting",
+    "favor_claim": "compulsory voting could improve peoples knowledge of politics if they knew they had to vote they might learn more about politics",
+    "against_claim": "people who have no clue about the issues and people who are not into politics would be voting for someone they know nothing about.",
+    "favor_argument_id": "A25284",
+    "against_argument_id": "A27330",
+    "favor_values": [
+      "Self-direction: thought",
+      "Achievement",
+      "Benevolence: dependability",
+      "Universalism: objectivity"
+    ],
+    "against_values": [
+      "Achievement",
+      "Benevolence: dependability",
+      "Universalism: objectivity"
+    ],
+    "selection": "v2"
+  },
+  {
+    "example_id": "ex12",
+    "claim": "We should introduce compulsory voting",
+    "favor_claim": "compulsory voting would make sure that each and every person's voice is heard and provide a more accurate system of making sure the person elected is the one the people really want.",
+    "against_claim": "we should not introduce compulsory voting because some people that are unable to read and or write will be voting",
+    "favor_argument_id": "A27345",
+    "against_argument_id": "A24243",
+    "favor_values": [
+      "Self-direction: thought",
+      "Self-direction: action",
+      "Achievement",
+      "Power: dominance",
+      "Universalism: concern"
+    ],
+    "against_values": [
+      "Achievement",
+      "Conformity: rules"
+    ],
+    "selection": "v2"
+  },
+  {
+    "example_id": "ex13",
+    "claim": "We should introduce compulsory voting",
+    "favor_claim": "voting is so important. voter turnout would be much higher if compulsory voting was introduced.",
+    "against_claim": "people who don't want to vote and won't take it seriously should not be forced to vote because they will vote frivolously.",
+    "favor_argument_id": "A23158",
+    "against_argument_id": "A26048",
+    "favor_values": [
+      "Self-direction: action",
+      "Stimulation",
+      "Security: societal",
+      "Conformity: rules",
+      "Benevolence: dependability"
+    ],
+    "against_values": [
+      "Achievement",
+      "Power: dominance",
+      "Security: societal",
+      "Universalism: objectivity"
+    ],
+    "selection": "v2"
+  },
+  {
+    "example_id": "ex14",
+    "claim": "We should introduce compulsory voting",
+    "favor_claim": "compulsory voting would insure that every eligible voting citizen is able to aid in who they want for political offices.",
+    "against_claim": "it is not democratic to force voting. people should have the right to decide if they want to vote.",
+    "favor_argument_id": "A25123",
+    "against_argument_id": "A28173",
+    "favor_values": [
+      "Self-direction: action",
+      "Power: dominance",
+      "Security: societal",
+      "Benevolence: caring",
+      "Benevolence: dependability",
+      "Universalism: objectivity"
+    ],
+    "against_values": [
+      "Self-direction: thought",
+      "Self-direction: action",
+      "Power: dominance",
+      "Tradition",
+      "Universalism: tolerance"
+    ],
+    "selection": "v2"
+  },
+  {
+    "example_id": "ex15",
+    "claim": "We should introduce compulsory voting",
+    "favor_claim": "compulsory voting will cause more people to take an interest in politics which, in turn, will benefit everyone",
+    "against_claim": "some people don't care about voting and if required would just pick random choices, which could have disastrous consequences.",
+    "favor_argument_id": "A25179",
+    "against_argument_id": "A30224",
+    "favor_values": [
+      "Power: dominance",
+      "Security: personal",
+      "Security: societal",
+      "Conformity: rules",
+      "Benevolence: caring",
+      "Benevolence: dependability"
+    ],
+    "against_values": [
+      "Achievement",
+      "Security: societal",
+      "Benevolence: dependability"
+    ],
+    "selection": "v2"
+  },
+  {
+    "example_id": "ex16",
+    "claim": "We should introduce compulsory voting",
+    "favor_claim": "far too few people actually vote, meaning that those in government are not truly representative of the people.",
+    "against_claim": "compulsory voting is not only ridiculous it would also be impossible to enforce.",
+    "favor_argument_id": "A23436",
+    "against_argument_id": "A28424",
+    "favor_values": [
+      "Universalism: concern",
+      "Universalism: objectivity"
+    ],
+    "against_values": [
+      "Self-direction: action",
+      "Achievement",
+      "Tradition",
+      "Universalism: objectivity"
+    ],
+    "selection": "v2"
+  },
+  {
+    "example_id": "ex17",
+    "claim": "We should introduce compulsory voting",
+    "favor_claim": "by requiring all citizens to vote, we would be able to elect politicians who more accurately represent the public's will.",
+    "against_claim": "if it against their will people will choose randomly and it will negate the choices of others",
+    "favor_argument_id": "A19264",
+    "against_argument_id": "A22081",
+    "favor_values": [
+      "Self-direction: thought",
+      "Power: dominance",
+      "Security: societal",
+      "Benevolence: dependability",
+      "Universalism: concern",
+      "Universalism: tolerance"
+    ],
+    "against_values": [
+      "Self-direction: action",
+      "Power: dominance",
+      "Universalism: objectivity"
+    ],
+    "selection": "v2"
+  },
+  {
+    "example_id": "ex18",
+    "claim": "We should introduce compulsory voting",
+    "favor_claim": "by introducing compulsory voting you will assure that each and every citizen's voice is heard.",
+    "against_claim": "people being forced to vote when they don't wish to will distort the results with unresearched and made-up candidates that they begrudgingly vote for.",
+    "favor_argument_id": "A24444",
+    "against_argument_id": "A23056",
+    "favor_values": [
+      "Achievement",
+      "Power: dominance",
+      "Universalism: concern",
+      "Universalism: objectivity"
+    ],
+    "against_values": [
+      "Self-direction: thought",
+      "Self-direction: action",
+      "Security: societal",
+      "Benevolence: caring"
+    ],
+    "selection": "v2"
+  },
+  {
+    "example_id": "ex19",
+    "claim": "We should introduce compulsory voting",
+    "favor_claim": "compulsory voting makes the population more involved in the election process, and would give results that more accurately reflected the will of the electors.",
+    "against_claim": "compulsory voting would only cause uneducated votes to be cast and not be a real benefit to the country.",
+    "favor_argument_id": "A27177",
+    "against_argument_id": "A27096",
+    "favor_values": [
+      "Self-direction: action",
+      "Achievement",
+      "Security: societal",
+      "Benevolence: dependability"
+    ],
+    "against_values": [
+      "Self-direction: action",
+      "Achievement",
+      "Power: dominance",
+      "Universalism: objectivity"
+    ],
+    "selection": "v2"
+  },
+  {
+    "example_id": "ex20",
+    "claim": "We should introduce compulsory voting",
+    "favor_claim": "voter turnout these days are dropping steadily so we need to make everyone vote to show the true representation of the people",
+    "against_claim": "no one should be forced to vote. it goes against the principles of our nation and its freedoms. it is a right, but that doesn't mean anyone has to do it.",
+    "favor_argument_id": "A22133",
+    "against_argument_id": "A22124",
+    "favor_values": [
+      "Power: dominance",
+      "Conformity: rules",
+      "Benevolence: dependability",
+      "Universalism: tolerance"
+    ],
+    "against_values": [
+      "Self-direction: thought",
+      "Self-direction: action",
+      "Tradition"
+    ],
+    "selection": "v2"
+  },
+  {
+    "example_id": "ex21",
+    "claim": "We should introduce compulsory voting",
+    "favor_claim": "ensuring everyone has a voice in our elections is critical to a functioning democracy",
+    "against_claim": "many people are uninformed about the issues and we are better off with them not voting",
+    "favor_argument_id": "A24121",
+    "against_argument_id": "A25375",
+    "favor_values": [
+      "Self-direction: action",
+      "Security: societal",
+      "Conformity: rules",
+      "Universalism: concern",
+      "Universalism: objectivity"
+    ],
+    "against_values": [
+      "Self-direction: action",
+      "Achievement",
+      "Security: societal",
+      "Benevolence: dependability"
+    ],
+    "selection": "v2"
+  },
+  {
+    "example_id": "ex22",
+    "claim": "We should introduce compulsory voting",
+    "favor_claim": "compulsory voting would saturate the polls with new faces, causing more change and better results.",
+    "against_claim": "why should anyone be forced to vote?it is their right to vote or not to vote as they see fit.it is not a democratic system to force people to do this.",
+    "favor_argument_id": "A19265",
+    "against_argument_id": "A27276",
+    "favor_values": [
+      "Power: dominance",
+      "Security: societal",
+      "Universalism: concern",
+      "Universalism: tolerance"
+    ],
+    "against_values": [
+      "Self-direction: thought",
+      "Self-direction: action",
+      "Conformity: rules"
+    ],
+    "selection": "v2"
+  },
+  {
+    "example_id": "ex23",
+    "claim": "We should introduce compulsory voting",
+    "favor_claim": "looking at the current state of politics around the world it is evident that democracy only exists through vigilance. compulsory voting would help to keep democracy alive when under threat.",
+    "against_claim": "people have a right to vote and they also have a right not to vote if they don't like any of the candidates",
+    "favor_argument_id": "A20186",
+    "against_argument_id": "A22149",
+    "favor_values": [
+      "Achievement",
+      "Power: dominance",
+      "Security: societal",
+      "Conformity: rules"
+    ],
+    "against_values": [
+      "Self-direction: thought",
+      "Self-direction: action",
+      "Benevolence: dependability"
+    ],
+    "selection": "v2"
+  },
+  {
+    "example_id": "ex24",
+    "claim": "We should introduce compulsory voting",
+    "favor_claim": "compulsory voting would make the opinions of everyone's opinions be taken into account.",
+    "against_claim": "you can require voting but you can't force people to educate themselves about the candidates and issues",
+    "favor_argument_id": "A28197",
+    "against_argument_id": "A22184",
+    "favor_values": [
+      "Self-direction: action",
+      "Power: dominance",
+      "Conformity: rules",
+      "Universalism: concern"
+    ],
+    "against_values": [
+      "Self-direction: thought",
+      "Self-direction: action",
+      "Achievement",
+      "Universalism: objectivity"
+    ],
+    "selection": "v2"
+  },
+  {
+    "example_id": "ex25",
+    "claim": "We should introduce compulsory voting",
+    "favor_claim": "less and less people are voting which means we do not get a fair representation of who we have as a government so people need to say what they think.",
+    "against_claim": "people would be forced to vote for something even if they didn't believe it was right.",
+    "favor_argument_id": "A27245",
+    "against_argument_id": "A23334",
+    "favor_values": [
+      "Achievement",
+      "Security: societal",
+      "Universalism: concern"
+    ],
+    "against_values": [
+      "Self-direction: thought",
+      "Self-direction: action",
+      "Universalism: objectivity"
+    ],
+    "selection": "v2"
+  },
+  {
+    "example_id": "ex26",
+    "claim": "We should introduce compulsory voting",
+    "favor_claim": "all citizens should be compelled to vote to voice their opinion on who should be our elected leaders. apathy in selecting our political leaders is detrimental to our society.",
+    "against_claim": "forcing people to vote will cause an unwanted outcome in elections. having no vote is as much speech as voting.",
+    "favor_argument_id": "A24321",
+    "against_argument_id": "A27176",
+    "favor_values": [
+      "Achievement",
+      "Power: dominance",
+      "Security: societal",
+      "Conformity: rules",
+      "Benevolence: dependability"
+    ],
+    "against_values": [
+      "Self-direction: thought",
+      "Self-direction: action",
+      "Achievement"
+    ],
+    "selection": "v2"
+  },
+  {
+    "example_id": "ex27",
+    "claim": "We should introduce compulsory voting",
+    "favor_claim": "compulsory voting will represent all of the people not only those who already vote",
+    "against_claim": "it is not right to force people that do not want to participate in voting to do so.",
+    "favor_argument_id": "A24052",
+    "against_argument_id": "A23489",
+    "favor_values": [
+      "Power: dominance",
+      "Universalism: concern",
+      "Universalism: objectivity"
+    ],
+    "against_values": [
+      "Self-direction: thought",
+      "Self-direction: action"
+    ],
+    "selection": "v2"
+  },
+  {
+    "example_id": "ex28",
+    "claim": "We should introduce compulsory voting",
+    "favor_claim": "compulsory voting would ensure that everyone becomes engaged in the political process and it would be the true voice of the people rather than the voice of the minority  who vote.",
+    "against_claim": "compulsory voting shouldn't be introduced because it violates freedom of choice.",
+    "favor_argument_id": "A20468",
+    "against_argument_id": "A24200",
+    "favor_values": [
+      "Power: dominance",
+      "Benevolence: dependability",
+      "Universalism: concern"
+    ],
+    "against_values": [
+      "Self-direction: thought",
+      "Self-direction: action"
+    ],
+    "selection": "v2"
+  },
+  {
+    "example_id": "ex29",
+    "claim": "We should introduce compulsory voting",
+    "favor_claim": "voting is what drives our country and not voting means that the most preferred people do not get elected.",
+    "against_claim": "people should be given a choice whether they would like to vote or not, it would be undemocratic to not give the people a choice.",
+    "favor_argument_id": "A21362",
+    "against_argument_id": "A27494",
+    "favor_values": [
+      "Power: dominance",
+      "Security: societal",
+      "Conformity: rules"
+    ],
+    "against_values": [
+      "Self-direction: thought",
+      "Self-direction: action"
+    ],
+    "selection": "v2"
+  },
+  {
+    "example_id": "ex30",
+    "claim": "We should introduce compulsory voting",
+    "favor_claim": "compulsory voting would require everyone to participate in our democracy and ensure that a candidate is selected by more than just the 10 or 20 percent of the population that gets out to vote.",
+    "against_claim": "the democratic process is all about freedom of choice, and voting should be a voluntary process too.",
+    "favor_argument_id": "A28227",
+    "against_argument_id": "A29431",
+    "favor_values": [
+      "Power: dominance",
+      "Benevolence: dependability",
+      "Universalism: concern"
+    ],
+    "against_values": [
+      "Self-direction: thought",
+      "Self-direction: action"
+    ],
+    "selection": "v2"
+  }
+]

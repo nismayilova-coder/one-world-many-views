@@ -1,0 +1,15 @@
+{
+  "topic_id": "capital_punishment",
+  "claim": "We should abolish capital punishment",
+  "keywords": ["capital punishment", "death penalty"],
+  "touche_conclusion": "We should abolish capital punishment",
+  "worldviews": {
+    "justice/retributive_justice": -1.0,
+    "justice/restorative_justice": 1.0,
+    "justice/utilitarian_deterrence": 0.0
+  },
+  "results": "full_experiment_results_opus55.json",
+  "checks": "evidence_check_trials_opus55_deepseekv4pro.json",
+  "data_dir": "data",
+  "notes": "First topic. Outputs stay in data/processed and data/graph (their original location). Worldview numbers are fixed leanings (-1 against the claim, +1 for); null means 'use the no-evidence baseline stance'."
+}

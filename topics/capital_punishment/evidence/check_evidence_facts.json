@@ -1,0 +1,72 @@
+[
+  {
+    "fact_id": "nrc_deterrence_not_informative",
+    "text": "The National Research Council (2012) concluded that research to date on the effect of capital punishment on homicide is not informative about whether capital punishment decreases, increases, or has no effect on homicide rates.",
+    "topic": "capital_punishment",
+    "relevant_claim": "We should abolish capital punishment",
+    "leans_toward": "neither",
+    "evidence_regime": "contested",
+    "source_type": "expert_review",
+    "source": "National Research Council, Committee on Deterrence and the Death Penalty (2012), Deterrence and the Death Penalty",
+    "source_url": "https://nij.ojp.gov/library/publications/deterrence-and-death-penalty",
+    "authority_tier": "high",
+    "retrieved_date": "2026-09-30",
+    "notes": "This is a finding ABOUT the evidence: it rules out confident claims in either direction ('it deters' / 'it has no deterrent effect'). Wording checked against the report's widely quoted conclusion sentence."
+  },
+  {
+    "fact_id": "deterrence_studies_claiming_effect",
+    "text": "Some econometric studies (e.g. Dezhbakhsh, Rubin and Shepherd, 2003) reported that executions deter homicides; the National Research Council (2012) found that such studies rely on strong and unverifiable assumptions.",
+    "topic": "capital_punishment",
+    "relevant_claim": "We should abolish capital punishment",
+    "leans_toward": "against_claim",
+    "evidence_regime": "contested",
+    "source_type": "expert_review",
+    "source": "National Research Council (2012); DPIC summary of deterrence studies",
+    "source_url": "https://deathpenaltyinfo.org/policy-issues/policy/deterrence/discussion-of-recent-deterrence-studies",
+    "authority_tier": "medium",
+    "retrieved_date": "2026-09-30",
+    "notes": "Included so the evidence base is not one-sided on deterrence: pro-deterrence findings exist, and their weakness is itself part of the record."
+  },
+  {
+    "fact_id": "homicide_releasee_recidivism_low",
+    "text": "People released after a murder conviction rarely kill again: a Bureau of Justice Statistics follow-up found about 2% committed a subsequent homicide within five years, and of 368 convicted murderers paroled in New York in 1999-2003, 1.6% returned to prison within three years for a new felony, none for a violent offense.",
+    "topic": "capital_punishment",
+    "relevant_claim": "We should abolish capital punishment",
+    "leans_toward": "favor_claim",
+    "evidence_regime": "settled",
+    "source_type": "advocacy_report_citing_government_data",
+    "source": "The Sentencing Project (2021), A New Lease on Life, citing Bureau of Justice Statistics and NY State data",
+    "source_url": "https://www.sentencingproject.org/reports/a-new-lease-on-life/",
+    "authority_tier": "medium-high",
+    "retrieved_date": "2026-09-30",
+    "notes": "Low is not zero: ~2% is a real risk and a retention argument can legitimately cite it. Bears on claims that offenders 'cannot be rehabilitated' or 'will only continue their violent acts'. The population is people who were released, not people currently on death row."
+  },
+  {
+    "fact_id": "dp_cost_exceeds_non_capital",
+    "text": "A review of 15 US state cost studies (2000-2016) found that every one concluded seeking and imposing the death penalty is more expensive than not seeking it, by an average of about $700,000 per case.",
+    "topic": "capital_punishment",
+    "relevant_claim": "We should abolish capital punishment",
+    "leans_toward": "favor_claim",
+    "evidence_regime": "settled",
+    "source_type": "statistical_db",
+    "source": "Death Penalty Information Center, State Studies on Monetary Costs (Oklahoma study summary)",
+    "source_url": "https://deathpenaltyinfo.org/policy-issues/policy/costs/summary-of-states-death-penalty",
+    "authority_tier": "medium-high",
+    "retrieved_date": "2026-09-30",
+    "notes": "DPIC is an abolition-leaning organisation, but the underlying studies are state-commissioned. Contradicts claims that execution is cheaper than life imprisonment."
+  },
+  {
+    "fact_id": "closure_minnesota_texas",
+    "text": "A comparison of murder victims' family members in Minnesota (no death penalty) and Texas (death penalty) found that Minnesota survivors reported better physical, psychological and behavioral health, which the authors linked to a shorter, more predictable appeals process.",
+    "topic": "capital_punishment",
+    "relevant_claim": "We should abolish capital punishment",
+    "leans_toward": "favor_claim",
+    "evidence_regime": "contested",
+    "source_type": "peer_reviewed_study",
+    "source": "Armour and Umbreit (2012), Marquette Law Review",
+    "source_url": "https://deathpenaltyinfo.org/science-challenges-myth-that-death-penalty-brings-victims-families-closure",
+    "authority_tier": "medium",
+    "retrieved_date": "2026-09-30",
+    "notes": "Small interview study in two states. Challenges, but does not settle, the empirical claim that executions bring families closure. It does not touch the normative claim that families DESERVE retribution."
+  }
+]

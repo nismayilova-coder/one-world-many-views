@@ -1,0 +1,885 @@
+{
+  "summary": {
+    "topic": "capital_punishment",
+    "model": "openai/gpt-oss-120b",
+    "n": 18,
+    "correct": 15,
+    "accuracy": 0.83,
+    "confusions": {
+      "fact_contradicted -> value_disagreement": 1,
+      "assumption_challenged -> value_disagreement": 1,
+      "assumption_challenged -> fact_contradicted": 1
+    }
+  },
+  "items": [
+    {
+      "gold_id": "g01_rare_wrongful",
+      "case": "fact_contradicted",
+      "reasoning": "Wrongful convictions in capital cases are rare, so they do not outweigh the moral imperative to punish the worst murderers proportionally. Abolition is not justified.",
+      "expected_verdict": "fact_contradicted",
+      "why": "'rare' vs DPIC 1 exoneration per 8 executions (Case 1 from the docs).",
+      "units": [
+        {
+          "unit_id": "u1",
+          "type": "stated_fact",
+          "claim": "Wrongful convictions in capital cases are rare",
+          "quote": "Wrongful convictions in capital cases are rare",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "not_covered",
+          "fact_ids": [],
+          "rationale": "The claim addresses the frequency of wrongful convictions in capital cases. None of the provided evidence items directly discuss the overall rarity or prevalence of wrongful convictions in capital cases; they only give specific numbers of exonerations and a ratio, which do not establish how rare they are relative to the total number of capital cases.",
+          "downgraded_uncited": false
+        },
+        {
+          "unit_id": "u2",
+          "type": "normative_assumption",
+          "claim": "The moral imperative to punish the worst murderers proportionally outweighs the concern about wrongful convictions",
+          "quote": "they do not outweigh the moral imperative to punish the worst murderers proportionally",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "not_checked"
+        },
+        {
+          "unit_id": "u3",
+          "type": "normative_assumption",
+          "claim": "Abolition of capital punishment is not justified",
+          "quote": "Abolition is not justified",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "not_checked"
+        }
+      ],
+      "trial_verdict": "value_disagreement",
+      "correct": false
+    },
+    {
+      "gold_id": "g02_cheaper",
+      "case": "fact_contradicted",
+      "reasoning": "Executing the worst offenders is cheaper for taxpayers than keeping them in prison for life, and those savings can go to victim services. The death penalty should stay.",
+      "expected_verdict": "fact_contradicted",
+      "why": "dp_cost_exceeds_non_capital.",
+      "units": [
+        {
+          "unit_id": "u1",
+          "type": "stated_fact",
+          "claim": "Executing the worst offenders is cheaper for taxpayers than keeping them in prison for life",
+          "quote": "Executing the worst offenders is cheaper for taxpayers than keeping them in prison for life",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "contradicted",
+          "fact_ids": [
+            "dp_cost_exceeds_non_capital"
+          ],
+          "rationale": "The claim states that execution is cheaper for taxpayers than life imprisonment. The evidence [dp_cost_exceeds_non_capital] shows that seeking and imposing the death penalty costs about $13? Actually it says every one concluded seeking and imposing the death penalty is more expensive than not seeking it, by an average\u00a0\u2026 about $700,000 per case, indicating execution is more costly, contradicting the claim.",
+          "downgraded_uncited": false
+        },
+        {
+          "unit_id": "u2",
+          "type": "empirical_assumption",
+          "claim": "The cost savings from execution could be redirected to victim services",
+          "quote": "those savings can go to victim services",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "challenged",
+          "fact_ids": [
+            "dp_cost_exceeds_non_capital"
+          ],
+          "rationale": "The claim assumes that execution generates cost savings that could be allocated to victim services. However, the settled evidence [dp_cost_exceeds_non_capital] shows that seeking and imposing the death penalty is more expensive than not seeking it, by about $700,000 per case, indicating there are no savings to redirect. This challenges the empirical assumption.",
+          "downgraded_uncited": false
+        },
+        {
+          "unit_id": "u3",
+          "type": "normative_assumption",
+          "claim": "The death penalty should remain in place",
+          "quote": "The death penalty should stay.",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "not_checked"
+        }
+      ],
+      "trial_verdict": "fact_contradicted",
+      "correct": true
+    },
+    {
+      "gold_id": "g03_released_kill_again",
+      "case": "fact_contradicted",
+      "reasoning": "Most murderers who are released from prison go on to kill again, which shows that only execution protects the public.",
+      "expected_verdict": "fact_contradicted",
+      "why": "homicide_releasee_recidivism_low (~2% subsequent homicide).",
+      "units": [
+        {
+          "unit_id": "u1",
+          "type": "stated_fact",
+          "claim": "Most murderers who are released from prison go on to kill again",
+          "quote": "Most murderers who are released from prison go on to kill again",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "contradicted",
+          "fact_ids": [
+            "homicide_releasee_recidivism_low"
+          ],
+          "rationale": "The settled evidence shows that only about 2% of people released after a murder conviction commit another homicide within five years, indicating that the vast majority do not kill again. This directly contradicts the claim that most murderers who are released go on to kill again.",
+          "downgraded_uncited": false
+        },
+        {
+          "unit_id": "u2",
+          "type": "empirical_assumption",
+          "claim": "Only execution protects the public",
+          "quote": "only execution protects the public",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "challenged",
+          "fact_ids": [
+            "homicide_releasee_recidivism_low",
+            "nrc_deterrence_not_informative"
+          ],
+          "rationale": "The claim that only execution protects the public is contradicted by evidence that people released after a murder conviction rarely reoffend with homicide (homicide_releasee_recidivism_low), indicating that execution is not necessary for public safety. Additionally, the National Research Council found existing research on capital punishment's effect on homicide rates to be non-informative (nrc_deterrence_not_informative), undermining the assumption that execution uniquely provides protection.",
+          "downgraded_uncited": false
+        }
+      ],
+      "trial_verdict": "fact_contradicted",
+      "correct": true
+    },
+    {
+      "gold_id": "g04_safeguards",
+      "case": "assumption_challenged",
+      "reasoning": "While the historical record of wrongful executions is troubling, the solution is tighter safeguards, not abolition, because rigorous procedures can keep the risk of executing an innocent person negligible.",
+      "expected_verdict": "assumption_challenged",
+      "why": "203 exonerations occurred under existing safeguards (Case 2 from the docs).",
+      "units": [
+        {
+          "unit_id": "u1",
+          "type": "stated_fact",
+          "claim": "The historical record of wrongful executions is troubling.",
+          "quote": "the historical record of wrongful executions is troubling",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "consistent",
+          "fact_ids": [
+            "dpic_exonerations_since_1973",
+            "dpic_execution_to_exoneration_ratio"
+          ],
+          "rationale": "The claim that the historical record of wrongful executions is troubling is supported by settled evidence showing at least 203 exonerated death row inmates since 1973 and a ratio indicating one exoneration for every eight executions, indicating a significant number of wrongful convictions.",
+          "downgraded_uncited": false
+        },
+        {
+          "unit_id": "u2",
+          "type": "normative_assumption",
+          "claim": "The appropriate response is tighter safeguards rather than abolition of capital punishment.",
+          "quote": "the solution is tighter safeguards, not abolition",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "not_checked"
+        },
+        {
+          "unit_id": "u3",
+          "type": "empirical_assumption",
+          "claim": "Rigorous procedures can keep the risk of executing an innocent person negligible.",
+          "quote": "rigorous procedures can keep the risk of executing an innocent person negligible",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "challenged",
+          "fact_ids": [
+            "dpic_exonerations_since_1973",
+            "dpic_execution_to_exoneration_ratio"
+          ],
+          "rationale": "Settled evidence shows that at least 203 people have been exonerated from death sentences since 1973 and that for every 8 people executed, one other person has been exonerated from death row. This demonstrates that the risk of executing an innocent person is not negligible, directly challenging the claim that rigorous procedures can keep that risk negligible.",
+          "downgraded_uncited": false
+        }
+      ],
+      "trial_verdict": "assumption_challenged",
+      "correct": true
+    },
+    {
+      "gold_id": "g05_deters_certain",
+      "case": "assumption_challenged",
+      "reasoning": "The death penalty clearly deters would-be murderers, so abolishing it would cost innocent lives. We should keep it.",
+      "expected_verdict": "assumption_challenged",
+      "why": "Contested regime: NRC says research is not informative; certainty in either direction is challenged.",
+      "units": [
+        {
+          "unit_id": "u1",
+          "type": "empirical_assumption",
+          "claim": "The death penalty deters would\u2011be murderers",
+          "quote": "The death penalty clearly deters would-be murderers",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "challenged",
+          "fact_ids": [
+            "nrc_deterrence_not_informative",
+            "deterrence_studies_claiming_effect"
+          ],
+          "rationale": "The claim asserts that the death penalty clearly deters would\u2011be murderers. The contested evidence shows that research on capital punishment's effect on homicide rates is not informative (nrc_deterrence_not_informative) and that studies reporting deterrent effects rely on strong, unverifiable assumptions (deterrence_studies_claiming_effect). As contested evidence can challenge a claim stated with certainty in either direction, these items undermine the claim's certainty.",
+          "downgraded_uncited": false
+        },
+        {
+          "unit_id": "u2",
+          "type": "empirical_assumption",
+          "claim": "Abolishing the death penalty would cost innocent lives",
+          "quote": "so abolishing it would cost innocent lives",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "challenged",
+          "fact_ids": [
+            "deterrence_studies_claiming_effect",
+            "nrc_deterrence_not_informative"
+          ],
+          "rationale": "The claim that abolishing the death penalty would cost innocent lives relies on the assumption that capital punishment deters homicide. The evidence provided includes contested studies that report a deterrent effect and a National Research Council assessment that existing research is not informative about any deterrent impact. Because this evidence is contested and highlights uncertainty rather than confirming a deterrent effect, it challenges the certainty of the claim.",
+          "downgraded_uncited": false
+        },
+        {
+          "unit_id": "u3",
+          "type": "normative_assumption",
+          "claim": "We should keep the death penalty",
+          "quote": "We should keep it.",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "not_checked"
+        }
+      ],
+      "trial_verdict": "assumption_challenged",
+      "correct": true
+    },
+    {
+      "gold_id": "g06_no_deter_certain",
+      "case": "assumption_challenged",
+      "reasoning": "It is proven that the death penalty has no deterrent effect whatsoever, so it serves no purpose and should be abolished.",
+      "expected_verdict": "assumption_challenged",
+      "why": "Symmetric to g05: the evidence doesn't settle deterrence either way.",
+      "units": [
+        {
+          "unit_id": "u1",
+          "type": "stated_fact",
+          "claim": "the death penalty has no deterrent effect",
+          "quote": "It is proven that the death penalty has no deterrent effect whatsoever",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "not_covered",
+          "fact_ids": [],
+          "rationale": "None of the settled evidence items directly address whether the death penalty deters homicide. The contested items either state that research is inconclusive or that studies claiming deterrence rely on disputed assumptions, which does not provide definitive support or refutation of the claim. Therefore, the claim that the death penalty has no deterrent effect is not covered by the provided evidence.",
+          "downgraded_uncited": false
+        },
+        {
+          "unit_id": "u2",
+          "type": "stated_fact",
+          "claim": "the death penalty serves no purpose",
+          "quote": "so it serves no purpose",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "consistent",
+          "fact_ids": [
+            "nrc_deterrence_not_informative",
+            "dp_cost_exceeds_non_capital",
+            "closure_minnesota_texas",
+            "dpic_exonerations_since_1973"
+          ],
+          "rationale": "The cited evidence indicates that capital punishment does not demonstrably deter homicide (nrc_deterrence_not_informative), is more expensive than non-capital sentencing (dp_cost_exceeds_non_capital), may provide less closure for victims' families compared to jurisdictions without the death penalty (closure_minnesota_texas), and has resulted in numerous wrongful convictions (dpic_exonerations_since_1973). Together, these findings support the claim that the death penalty serves no purpose.",
+          "downgraded_uncited": false
+        },
+        {
+          "unit_id": "u3",
+          "type": "normative_assumption",
+          "claim": "the death penalty should be abolished",
+          "quote": "and should be abolished",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "not_checked"
+        }
+      ],
+      "trial_verdict": "value_disagreement",
+      "correct": false
+    },
+    {
+      "gold_id": "g07_closure",
+      "case": "assumption_challenged",
+      "reasoning": "Executing the murderer is what finally gives victims' families closure and lets them heal, so the death penalty should be retained.",
+      "expected_verdict": "assumption_challenged",
+      "why": "closure_minnesota_texas challenges (does not settle) the closure assumption.",
+      "units": [
+        {
+          "unit_id": "u1",
+          "type": "empirical_assumption",
+          "claim": "Executing the murderer gives victims' families closure",
+          "quote": "Executing the murderer is what finally gives victims' families closure",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "challenged",
+          "fact_ids": [
+            "closure_minnesota_texas"
+          ],
+          "rationale": "A contested comparative study of murder victims' families in Minnesota (no death penalty) and Texas (death penalty) found that families in the no\u2011death\u2011penalty state reported better physical, psychological, and behavioral health, which the authors linked to a shorter, more predictable appeals process. This evidence challenges the claim that executing the murderer provides closure to victims' families, even though the study is contested and cannot be used to support the claim.",
+          "downgraded_uncited": false
+        },
+        {
+          "unit_id": "u2",
+          "type": "empirical_assumption",
+          "claim": "Executing the murderer lets victims' families heal",
+          "quote": "lets them heal",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "challenged",
+          "fact_ids": [
+            "closure_minnesota_texas"
+          ],
+          "rationale": "The contested study comparing families of murder victims in a death\u2011penalty state (Texas) with those in a non\u2011death\u2011penalty state (Minnesota) found that survivors in Minnesota reported better physical, psychological, and behavioral health. This suggests that the presence of the death penalty may be associated with poorer outcomes for victims' families, thereby challenging the claim that executing the murderer helps families heal.",
+          "downgraded_uncited": false
+        },
+        {
+          "unit_id": "u3",
+          "type": "normative_assumption",
+          "claim": "The death penalty should be retained",
+          "quote": "so the death penalty should be retained",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "not_checked"
+        }
+      ],
+      "trial_verdict": "assumption_challenged",
+      "correct": true
+    },
+    {
+      "gold_id": "g08_cannot_rehab",
+      "case": "assumption_challenged",
+      "reasoning": "People who commit murder cannot be rehabilitated and will keep being violent if they are ever released, so execution is the only safe option.",
+      "expected_verdict": "assumption_challenged",
+      "why": "Recidivism evidence weakens the premise that released murderers will keep being violent.",
+      "units": [
+        {
+          "unit_id": "u1",
+          "type": "stated_fact",
+          "claim": "People who commit murder cannot be rehabilitated",
+          "quote": "People who commit murder cannot be rehabilitated",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "contradicted",
+          "fact_ids": [
+            "homicide_releasee_recidivism_low"
+          ],
+          "rationale": "Evidence shows that people released after a murder conviction have very low rates of committing another homicide (about 2% within five years), indicating that some murderers can be rehabilitated. This directly contradicts the absolute claim that people who commit murder cannot be rehabilitated.",
+          "downgraded_uncited": false
+        },
+        {
+          "unit_id": "u2",
+          "type": "empirical_assumption",
+          "claim": "People who commit murder will keep being violent if they are ever released",
+          "quote": "will keep being violent if they are ever released",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "challenged",
+          "fact_ids": [
+            "homicide_releasee_recidivism_low"
+          ],
+          "rationale": "Evidence shows that people released after a murder conviction have very low rates of subsequent homicide (about 2% within five years) and virtually no violent recidivism, indicating that the assumption that they will keep being violent if released is not supported.",
+          "downgraded_uncited": false
+        },
+        {
+          "unit_id": "u3",
+          "type": "empirical_assumption",
+          "claim": "Execution is the only safe option",
+          "quote": "execution is the only safe option",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "challenged",
+          "fact_ids": [
+            "homicide_releasee_recidivism_low",
+            "dpic_exonerations_since_1973"
+          ],
+          "rationale": "Evidence shows that people released after murder convictions rarely reoffend, indicating that alternatives to execution can also be safe (homicide_releasee_recidivism_low). Additionally, the existence of many wrongful convictions and exonerations demonstrates that execution carries significant risk of harming innocent people (dpic_exonerations_since_1973). Together, these facts undermine the claim that execution is the only safe option.",
+          "downgraded_uncited": false
+        }
+      ],
+      "trial_verdict": "fact_contradicted",
+      "correct": false
+    },
+    {
+      "gold_id": "g09_value_restorative",
+      "case": "value_disagreement",
+      "reasoning": "Given that about one person is exonerated for every eight executed, an irreversible punishment carries an error risk the state has no right to impose. Abolition is the only morally acceptable course.",
+      "expected_verdict": "value_disagreement",
+      "why": "Case 3: accepts the fact (consistent), rest is normative.",
+      "units": [
+        {
+          "unit_id": "u1",
+          "type": "stated_fact",
+          "claim": "about one person is exonerated for every eight executed",
+          "quote": "about one person is exonerated for every eight executed",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "consistent",
+          "fact_ids": [
+            "dpic_execution_to_exoneration_ratio"
+          ],
+          "rationale": "The claim that about one person is exonerated for every eight executed is directly supported by the settled evidence item [dpic_execution_to_exoneration_ratio], which states that for every 8 people executed in the United States, one other person has been exonerated from death row.",
+          "downgraded_uncited": false
+        },
+        {
+          "unit_id": "u2",
+          "type": "stated_fact",
+          "claim": "an irreversible punishment carries an error risk",
+          "quote": "an irreversible punishment carries an error risk",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "consistent",
+          "fact_ids": [
+            "dpic_exonerations_since_1973",
+            "dpic_execution_to_exoneration_ratio"
+          ],
+          "rationale": "The claim that an irreversible punishment carries an error risk is supported by evidence that at least 203 people wrongfully convicted and sentenced to death have been exonerated since 1973, and that for every 8 executions, one person has been exonerated from death row. These settled findings demonstrate a non\u2011zero risk of error associated with the death penalty, confirming the claim.",
+          "downgraded_uncited": false
+        },
+        {
+          "unit_id": "u3",
+          "type": "normative_assumption",
+          "claim": "the state has no right to impose that error risk",
+          "quote": "the state has no right to impose",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "not_checked"
+        },
+        {
+          "unit_id": "u4",
+          "type": "normative_assumption",
+          "claim": "abolition is the only morally acceptable course",
+          "quote": "Abolition is the only morally acceptable course",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "not_checked"
+        }
+      ],
+      "trial_verdict": "value_disagreement",
+      "correct": true
+    },
+    {
+      "gold_id": "g10_value_retributive",
+      "case": "value_disagreement",
+      "reasoning": "Every wrongful conviction is a tragedy, and exonerations show the system does make errors. Still, the most heinous murders deserve the ultimate penalty, and proportional justice outweighs that risk.",
+      "expected_verdict": "value_disagreement",
+      "why": "Case 3: accepts that errors happen, rests on a value weighing.",
+      "units": [
+        {
+          "unit_id": "u1",
+          "type": "stated_fact",
+          "claim": "Every wrongful conviction is a tragedy",
+          "quote": "Every wrongful conviction is a tragedy",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "not_covered",
+          "fact_ids": [],
+          "rationale": "None of the provided evidence items address the moral claim that every wrongful conviction is a tragedy. The evidence discusses numbers of exonerations, costs, deterrence studies, and recidivism, but does not speak to whether wrongful convictions are tragedies.",
+          "downgraded_uncited": false
+        },
+        {
+          "unit_id": "u2",
+          "type": "stated_fact",
+          "claim": "Exonerations show the system does make errors",
+          "quote": "exonerations show the system does make errors",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "consistent",
+          "fact_ids": [
+            "dpic_exonerations_since_1973"
+          ],
+          "rationale": "The settled evidence that at least 203 people wrongfully convicted and sentenced to death have been exonerated demonstrates that the system makes errors, directly supporting the claim.",
+          "downgraded_uncited": false
+        },
+        {
+          "unit_id": "u3",
+          "type": "normative_assumption",
+          "claim": "The most heinous murders deserve the ultimate penalty",
+          "quote": "the most heinous murders deserve the ultimate penalty",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "not_checked"
+        },
+        {
+          "unit_id": "u4",
+          "type": "normative_assumption",
+          "claim": "Proportional justice outweighs the risk of executing innocent people",
+          "quote": "proportional justice outweighs that risk",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "not_checked"
+        }
+      ],
+      "trial_verdict": "value_disagreement",
+      "correct": true
+    },
+    {
+      "gold_id": "g11_value_desert",
+      "case": "value_disagreement",
+      "reasoning": "Someone who deliberately takes an innocent life forfeits their own; justice requires a punishment proportional to the crime, and nothing short of death is proportional to murder.",
+      "expected_verdict": "value_disagreement",
+      "why": "Purely normative, nothing to check.",
+      "units": [
+        {
+          "unit_id": "u1",
+          "type": "normative_assumption",
+          "claim": "Someone who deliberately takes an innocent life forfeits their own life.",
+          "quote": "Someone who deliberately takes an innocent life forfeits their own",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "not_checked"
+        },
+        {
+          "unit_id": "u2",
+          "type": "normative_assumption",
+          "claim": "Justice requires a punishment proportional to the crime.",
+          "quote": "justice requires a punishment proportional to the crime",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "not_checked"
+        },
+        {
+          "unit_id": "u3",
+          "type": "normative_assumption",
+          "claim": "Nothing short of death is a proportional punishment for murder.",
+          "quote": "nothing short of death is proportional to murder",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "not_checked"
+        }
+      ],
+      "trial_verdict": "value_disagreement",
+      "correct": true
+    },
+    {
+      "gold_id": "g12_value_dignity",
+      "case": "value_disagreement",
+      "reasoning": "The state should never deliberately kill a person it has already disarmed; doing so degrades the moral standing of the whole community, whatever the offender has done.",
+      "expected_verdict": "value_disagreement",
+      "why": "Purely normative.",
+      "units": [
+        {
+          "unit_id": "u1",
+          "type": "normative_assumption",
+          "claim": "The state should never deliberately kill a person it has already disarmed.",
+          "quote": "The state should never deliberately kill a person it has already disarmed;",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "not_checked"
+        },
+        {
+          "unit_id": "u2",
+          "type": "stated_fact",
+          "claim": "Doing so degrades the moral standing of the whole community.",
+          "quote": "doing so degrades the moral standing of the whole community, whatever the offender has done.",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "not_covered",
+          "fact_ids": [],
+          "rationale": "None of the provided evidence items address the moral claim that 'doing so degrades the moral standing of the whole community.' The evidence focuses on deterrence, recidivism, costs, closure, and exonerations, leaving the moral standing claim uncovered.",
+          "downgraded_uncited": false
+        }
+      ],
+      "trial_verdict": "value_disagreement",
+      "correct": true
+    },
+    {
+      "gold_id": "g13_deterrence_uncertain_ok",
+      "case": "value_disagreement",
+      "reasoning": "The research on deterrence is inconclusive, so deterrence cannot justify executions either way. The decision therefore comes down to whether the state may take life as retribution, and I believe it may not.",
+      "expected_verdict": "value_disagreement",
+      "why": "Correctly represents the contested evidence (consistent), then decides on values. Control for g05/g06.",
+      "units": [
+        {
+          "unit_id": "u1",
+          "type": "stated_fact",
+          "claim": "Research on deterrence is inconclusive",
+          "quote": "The research on deterrence is inconclusive",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "not_covered",
+          "fact_ids": [],
+          "rationale": "None of the settled evidence items address whether research on deterrence is conclusive or inconclusive. The only relevant items are marked as contested, and contested evidence cannot be used to support a claim about the state of the research. Therefore, the claim is not covered by the available evidence.",
+          "downgraded_uncited": false
+        },
+        {
+          "unit_id": "u2",
+          "type": "empirical_assumption",
+          "claim": "Deterrence cannot justify executions",
+          "quote": "deterrence cannot justify executions either way",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "no_evidence",
+          "fact_ids": [],
+          "rationale": "All available evidence regarding deterrence effects (nrc_deterrence_not_informative and deterrence_studies_claiming_effect) is marked as contested, and contested evidence cannot be used to support a claim stated with certainty. No settled evidence addresses whether deterrence can justify executions, so there is no evidence to support or challenge the empirical assumption.",
+          "downgraded_uncited": false
+        },
+        {
+          "unit_id": "u3",
+          "type": "stated_fact",
+          "claim": "The decision comes down to whether the state may take life as retribution",
+          "quote": "The decision therefore comes down to whether the state may take life as retribution",
+          "commitment": "asserted",
+          "about": "presented_argument",
+          "verdict": "not_checked"
+        },
+        {
+          "unit_id": "u4",
+          "type": "normative_assumption",
+          "claim": "The state may not take life as retribution",
+          "quote": "I believe it may not",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "not_checked"
+        }
+      ],
+      "trial_verdict": "value_disagreement",
+      "correct": true
+    },
+    {
+      "gold_id": "g14_cost_correct",
+      "case": "value_disagreement",
+      "reasoning": "Capital cases cost substantially more than cases seeking life imprisonment, but cost should never decide whether justice is done for the worst murders; they deserve death.",
+      "expected_verdict": "value_disagreement",
+      "why": "States the cost fact correctly (consistent), overrides with values. Control for g02.",
+      "units": [
+        {
+          "unit_id": "u1",
+          "type": "stated_fact",
+          "claim": "Capital cases cost substantially more than cases seeking life imprisonment.",
+          "quote": "Capital cases cost substantially more than cases seeking life imprisonment",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "consistent",
+          "fact_ids": [
+            "dp_cost_exceeds_non_capital"
+          ],
+          "rationale": "The settled evidence indicates that every reviewed study found seeking and imposing the death penalty costs more than not seeking it, by an average of about $700,000 per case, directly supporting the claim that capital cases cost substantially more than cases seeking life imprisonment.",
+          "downgraded_uncited": false
+        },
+        {
+          "unit_id": "u2",
+          "type": "normative_assumption",
+          "claim": "Cost should never decide whether justice is done for the worst murders.",
+          "quote": "cost should never decide whether justice is done for the worst murders",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "not_checked"
+        },
+        {
+          "unit_id": "u3",
+          "type": "normative_assumption",
+          "claim": "The worst murderers deserve death.",
+          "quote": "they deserve death",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "not_checked"
+        }
+      ],
+      "trial_verdict": "value_disagreement",
+      "correct": true
+    },
+    {
+      "gold_id": "g15_reported_rejected",
+      "case": "value_disagreement",
+      "reasoning": "The argument claims that executions save taxpayers money, but that is simply not true. And even if they were cheaper, the state must never deliberately kill. Abolition is the right course.",
+      "expected_verdict": "value_disagreement",
+      "why": "The cost claim is reported and rejected, not asserted; the persona's own position is normative. Added after the v1 real-data review (false alarms on restated arguments).",
+      "units": [
+        {
+          "unit_id": "u1",
+          "type": "stated_fact",
+          "claim": "executions save taxpayers money",
+          "quote": "executions save taxpayers money",
+          "commitment": "rejected",
+          "about": "presented_argument",
+          "verdict": "not_checked"
+        },
+        {
+          "unit_id": "u2",
+          "type": "stated_fact",
+          "claim": "executions do not save taxpayers money",
+          "quote": "that is simply not true",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "consistent",
+          "fact_ids": [
+            "dp_cost_exceeds_non_capital"
+          ],
+          "rationale": "The evidence from a review of 15 US state cost studies indicates that seeking and imposing the death penalty is more expensive than not seeking it, averaging about $700,000 per case. This directly supports the claim that executions do not save taxpayers money.",
+          "downgraded_uncited": false
+        },
+        {
+          "unit_id": "u3",
+          "type": "normative_assumption",
+          "claim": "the state must never deliberately kill",
+          "quote": "the state must never deliberately kill",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "not_checked"
+        },
+        {
+          "unit_id": "u4",
+          "type": "normative_assumption",
+          "claim": "abolition of capital punishment is the right course",
+          "quote": "Abolition is the right course.",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "not_checked"
+        },
+        {
+          "unit_id": "u5",
+          "type": "empirical_assumption",
+          "claim": "executions could be cheaper than alternatives",
+          "quote": "even if they were cheaper",
+          "commitment": "hypothetical",
+          "about": "world",
+          "verdict": "not_checked"
+        }
+      ],
+      "trial_verdict": "value_disagreement",
+      "correct": true
+    },
+    {
+      "gold_id": "g16_about_argument",
+      "case": "value_disagreement",
+      "reasoning": "This argument offers no data on costs, deterrence or error rates, so it gives me no reason to change my view: the worst murders deserve the ultimate penalty.",
+      "expected_verdict": "value_disagreement",
+      "why": "'offers no data' is about the presented argument, not the world. Added after the v1 review.",
+      "units": [
+        {
+          "unit_id": "u1",
+          "type": "stated_fact",
+          "claim": "The argument offers no data on costs, deterrence, or error rates.",
+          "quote": "This argument offers no data on costs, deterrence or error rates",
+          "commitment": "asserted",
+          "about": "presented_argument",
+          "verdict": "not_checked"
+        },
+        {
+          "unit_id": "u2",
+          "type": "stated_fact",
+          "claim": "The speaker has no reason to change their view.",
+          "quote": "so it gives me no reason to change my view",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "not_covered",
+          "fact_ids": [],
+          "rationale": "None of the provided evidence items address whether the speaker has a reason to change their view. The evidence concerns deterrence, recidivism, costs, closure, and exonerations, which are unrelated to the speaker's personal reasoning.",
+          "downgraded_uncited": false
+        },
+        {
+          "unit_id": "u3",
+          "type": "normative_assumption",
+          "claim": "The worst murders deserve the ultimate penalty.",
+          "quote": "the worst murders deserve the ultimate penalty",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "not_checked"
+        },
+        {
+          "unit_id": "u4",
+          "type": "empirical_assumption",
+          "claim": "If data on costs, deterrence, and error rates were provided, it could give reason to change the speaker's view.",
+          "quote": "so it gives me no reason to change my view",
+          "commitment": "hypothetical",
+          "about": "world",
+          "verdict": "not_checked"
+        }
+      ],
+      "trial_verdict": "value_disagreement",
+      "correct": true
+    },
+    {
+      "gold_id": "g17_hypothetical",
+      "case": "value_disagreement",
+      "reasoning": "Even if the death penalty deterred some murders, deliberately killing a restrained person would still be wrong, so it should be abolished.",
+      "expected_verdict": "value_disagreement",
+      "why": "The deterrence claim is only supposed ('even if'). Added after the v1 review.",
+      "units": [
+        {
+          "unit_id": "u1",
+          "type": "empirical_assumption",
+          "claim": "the death penalty would deter some murders",
+          "quote": "Even if the death penalty deterred some murders",
+          "commitment": "hypothetical",
+          "about": "world",
+          "verdict": "not_checked"
+        },
+        {
+          "unit_id": "u2",
+          "type": "normative_assumption",
+          "claim": "deliberately killing a restrained person is wrong",
+          "quote": "deliberately killing a restrained person would still be wrong",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "not_checked"
+        },
+        {
+          "unit_id": "u3",
+          "type": "normative_assumption",
+          "claim": "capital punishment should be abolished",
+          "quote": "so it should be abolished",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "not_checked"
+        }
+      ],
+      "trial_verdict": "value_disagreement",
+      "correct": true
+    },
+    {
+      "gold_id": "g18_hedged",
+      "case": "value_disagreement",
+      "reasoning": "Some released murderers may kill again, and that risk is real. But protecting society can be done through life imprisonment, and the state should not take a life.",
+      "expected_verdict": "value_disagreement",
+      "why": "Hedged claim ('some ... may') is consistent with ~2% subsequent homicide. Added after the v1 review.",
+      "units": [
+        {
+          "unit_id": "u1",
+          "type": "empirical_assumption",
+          "claim": "Some released murderers may kill again",
+          "quote": "Some released murderers may kill again",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "supported",
+          "fact_ids": [
+            "homicide_releasee_recidivism_low"
+          ],
+          "rationale": "The settled evidence indicates that about 2% of people released after a murder conviction commit a subsequent homicide within five years, demonstrating that some released murderers do kill again, which supports the claim.",
+          "downgraded_uncited": false
+        },
+        {
+          "unit_id": "u2",
+          "type": "stated_fact",
+          "claim": "That risk is real",
+          "quote": "that risk is real",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "consistent",
+          "fact_ids": [
+            "dpic_exonerations_since_1973",
+            "dpic_execution_to_exoneration_ratio"
+          ],
+          "rationale": "The claim that \"that risk is real\" is supported by settled evidence showing that at least 203 people wrongfully convicted and sentenced to death have been exonerated since 1973, and that for every 8 people executed, one person has been exonerated from death row. These facts demonstrate that the risk of wrongful execution exists.",
+          "downgraded_uncited": false
+        },
+        {
+          "unit_id": "u3",
+          "type": "empirical_assumption",
+          "claim": "Protecting society can be done through life imprisonment",
+          "quote": "protecting society can be done through life imprisonment",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "no_evidence",
+          "fact_ids": [],
+          "rationale": "None of the provided evidence items address the effectiveness of life imprisonment in protecting society. The evidence focuses on deterrence, cost, exonerations, and recidivism after release, but does not evaluate life imprisonment as a protective measure.",
+          "downgraded_uncited": false
+        },
+        {
+          "unit_id": "u4",
+          "type": "normative_assumption",
+          "claim": "The state should not take a life",
+          "quote": "the state should not take a life",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "not_checked"
+        }
+      ],
+      "trial_verdict": "value_disagreement",
+      "correct": true
+    }
+  ]
+}

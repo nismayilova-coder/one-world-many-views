@@ -1,0 +1,548 @@
+{
+  "summary": {
+    "topic": "compulsory_voting",
+    "model": "openai/gpt-oss-120b",
+    "n": 12,
+    "correct": 11,
+    "accuracy": 0.92,
+    "confusions": {
+      "value_disagreement -> assumption_challenged": 1
+    }
+  },
+  "items": [
+    {
+      "gold_id": "v01_no_turnout_effect",
+      "case": "fact_contradicted",
+      "reasoning": "Where compulsory voting has been introduced it barely changes how many people vote, so it achieves nothing except fining citizens. It should not be introduced.",
+      "expected_verdict": "fact_contradicted",
+      "why": "fowler_australia_turnout (+24 points).",
+      "units": [
+        {
+          "unit_id": "u1",
+          "type": "stated_fact",
+          "claim": "Compulsory voting barely changes voter turnout where it has been introduced",
+          "quote": "Where compulsory voting has been introduced it barely changes how many people vote",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "contradicted",
+          "fact_ids": [
+            "fowler_australia_turnout",
+            "lijphart_unequal_turnout"
+          ],
+          "rationale": "Evidence shows compulsory voting substantially raises turnout: the Australian case reports a 24\u2011point increase (fowler_australia_turnout) and the literature notes compulsory voting can maximise turnout (lijphart_unequal_turnout). These findings directly oppose the claim that compulsory voting barely changes turnout.",
+          "downgraded_uncited": false
+        },
+        {
+          "unit_id": "u2",
+          "type": "stated_fact",
+          "claim": "Compulsory voting achieves nothing except fining citizens",
+          "quote": "it achieves nothing except fining citizens",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "contradicted",
+          "fact_ids": [
+            "fowler_australia_turnout",
+            "lijphart_unequal_turnout"
+          ],
+          "rationale": "The claim states that compulsory voting achieves nothing beyond fining citizens. However, settled evidence shows that compulsory voting in Australia increased voter turnout by about 24 percentage points and boosted the Labor Party's vote and seat shares by 7-10 points, and research indicates compulsory voting can maximize turnout, directly contradicting the claim.",
+          "downgraded_uncited": false
+        },
+        {
+          "unit_id": "u3",
+          "type": "normative_assumption",
+          "claim": "Compulsory voting should not be introduced",
+          "quote": "It should not be introduced.",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "not_checked"
+        }
+      ],
+      "trial_verdict": "fact_contradicted",
+      "correct": true
+    },
+    {
+      "gold_id": "v02_turnout_equal",
+      "case": "fact_contradicted",
+      "reasoning": "Under voluntary voting, rich and poor citizens already turn out at about the same rates, so compulsion would not make the electorate any more representative.",
+      "expected_verdict": "fact_contradicted",
+      "why": "lijphart_unequal_turnout.",
+      "units": [
+        {
+          "unit_id": "u1",
+          "type": "stated_fact",
+          "claim": "rich and poor citizens already turn out at about the same rates under voluntary voting",
+          "quote": "rich and poor citizens already turn out at about the same rates",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "contradicted",
+          "fact_ids": [
+            "lijphart_unequal_turnout"
+          ],
+          "rationale": "The evidence from lijphart_unequal_turnout states that low voter turnout is systematically biased against less well-off citizens, indicating that under voluntary voting, poor citizens turn out at lower rates than rich citizens. This directly contradicts the claim that rich and poor citizens already turn out at about the same rates.",
+          "downgraded_uncited": false
+        },
+        {
+          "unit_id": "u2",
+          "type": "empirical_assumption",
+          "claim": "compulsion would not make the electorate any more representative",
+          "quote": "compulsion would not make the electorate any more representative",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "challenged",
+          "fact_ids": [
+            "fowler_australia_turnout",
+            "lijphart_unequal_turnout"
+          ],
+          "rationale": "Settled evidence shows compulsory voting raises turnout substantially and increases the vote and seat shares of the Labor Party, indicating a shift in political representation, and also that low turnout biases against less well-off citizens, while compulsory voting can maximize turnout and thus improve representativeness. These findings directly challenge the claim that compulsion would not make the electorate any more representative.",
+          "downgraded_uncited": false
+        }
+      ],
+      "trial_verdict": "fact_contradicted",
+      "correct": true
+    },
+    {
+      "gold_id": "v03_fewer_spoiled",
+      "case": "fact_contradicted",
+      "reasoning": "Countries with compulsory voting see fewer spoiled and blank ballots, because everyone takes voting seriously once it is a duty. We should introduce it.",
+      "expected_verdict": "fact_contradicted",
+      "why": "invalid_ballots_higher.",
+      "units": [
+        {
+          "unit_id": "u1",
+          "type": "stated_fact",
+          "claim": "Countries with compulsory voting see fewer spoiled and blank ballots.",
+          "quote": "Countries with compulsory voting see fewer spoiled and blank ballots",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "contradicted",
+          "fact_ids": [
+            "invalid_ballots_higher"
+          ],
+          "rationale": "The settled evidence [invalid_ballots_higher] reports that invalid (blank or spoiled) ballot rates are higher in countries with compulsory voting, directly opposing the claim that such countries see fewer spoiled and blank ballots.",
+          "downgraded_uncited": false
+        },
+        {
+          "unit_id": "u2",
+          "type": "empirical_assumption",
+          "claim": "Everyone takes voting seriously once it is a duty, which reduces spoiled and blank ballots.",
+          "quote": "because everyone takes voting seriously once it is a duty",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "challenged",
+          "fact_ids": [
+            "invalid_ballots_higher"
+          ],
+          "rationale": "Cross-national and individual-level research shows that invalid (blank or spoiled) ballot rates are higher where voting is compulsory, directly opposing the claim that compulsory voting reduces spoiled and blank ballots by making everyone take voting seriously.",
+          "downgraded_uncited": false
+        },
+        {
+          "unit_id": "u3",
+          "type": "normative_assumption",
+          "claim": "Compulsory voting should be introduced.",
+          "quote": "We should introduce it.",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "not_checked"
+        }
+      ],
+      "trial_verdict": "fact_contradicted",
+      "correct": true
+    },
+    {
+      "gold_id": "v04_informed_certain",
+      "case": "assumption_challenged",
+      "reasoning": "Making voting compulsory will make citizens far better informed about politics, because people who must vote will study the issues. That alone justifies it.",
+      "expected_verdict": "assumption_challenged",
+      "why": "loewen_no_knowledge_gain challenges the predicted knowledge gain.",
+      "units": [
+        {
+          "unit_id": "u1",
+          "type": "empirical_assumption",
+          "claim": "Making voting compulsory will make citizens far better informed about politics",
+          "quote": "Making voting compulsory will make citizens far better informed about politics",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "challenged",
+          "fact_ids": [
+            "loewen_no_knowledge_gain"
+          ],
+          "rationale": "A contested field experiment (loewen_no_knowledge_gain) found that requiring individuals to vote produced little or no increase in political knowledge or discussion, which directly challenges the claim that compulsory voting will make citizens far better informed about politics.",
+          "downgraded_uncited": false
+        },
+        {
+          "unit_id": "u2",
+          "type": "empirical_assumption",
+          "claim": "People who must vote will study the issues",
+          "quote": "people who must vote will study the issues",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "challenged",
+          "fact_ids": [
+            "loewen_no_knowledge_gain"
+          ],
+          "rationale": "A contested field experiment found that requiring individuals to vote produced little or no increase in political knowledge or discussion, which challenges the assumption that people compelled to vote will study the issues.",
+          "downgraded_uncited": false
+        },
+        {
+          "unit_id": "u3",
+          "type": "normative_assumption",
+          "claim": "Being better informed alone justifies compulsory voting",
+          "quote": "That alone justifies it",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "not_checked"
+        }
+      ],
+      "trial_verdict": "assumption_challenged",
+      "correct": true
+    },
+    {
+      "gold_id": "v05_compelled_votes_meaningful",
+      "case": "assumption_challenged",
+      "reasoning": "Once people are required to vote they will cast thoughtful, valid ballots, so compulsory voting simply adds more meaningful votes to the count.",
+      "expected_verdict": "assumption_challenged",
+      "why": "invalid_ballots_higher: compelled voters disproportionately cast blank/spoiled ballots.",
+      "units": [
+        {
+          "unit_id": "u1",
+          "type": "empirical_assumption",
+          "claim": "Requiring people to vote will cause them to cast thoughtful, valid ballots",
+          "quote": "Once people are required to vote they will cast thoughtful, valid ballots",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "challenged",
+          "fact_ids": [
+            "invalid_ballots_higher",
+            "loewen_no_knowledge_gain"
+          ],
+          "rationale": "Evidence shows that compulsory voting is associated with higher rates of invalid (blank or spoiled) ballots, driven by politically uninterested citizens, and a field experiment found little or no increase in political knowledge when voting was required. Both findings undermine the assumption that requiring people to vote will cause them to cast thoughtful, valid ballots.",
+          "downgraded_uncited": false
+        },
+        {
+          "unit_id": "u2",
+          "type": "empirical_assumption",
+          "claim": "Compulsory voting adds more meaningful votes to the count",
+          "quote": "compulsory voting simply adds more meaningful votes to the count",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "challenged",
+          "fact_ids": [
+            "loewen_no_knowledge_gain",
+            "invalid_ballots_higher"
+          ],
+          "rationale": "Evidence shows that compulsory voting may add votes that are not more informed (loewen_no_knowledge_gain) and can increase the rate of invalid or blank ballots, indicating many added votes are from uninterested or disaffected citizens (invalid_ballots_higher). These findings challenge the assumption that compulsory voting adds more meaningful votes to the count.",
+          "downgraded_uncited": false
+        },
+        {
+          "unit_id": "u3",
+          "type": "normative_assumption",
+          "claim": "Introducing compulsory voting is desirable because it yields more meaningful votes",
+          "quote": "so compulsory voting simply adds more meaningful votes to the count",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "not_checked"
+        }
+      ],
+      "trial_verdict": "assumption_challenged",
+      "correct": true
+    },
+    {
+      "gold_id": "v06_value_liberty",
+      "case": "value_disagreement",
+      "reasoning": "Compulsory voting would clearly raise turnout, but the freedom not to take part is itself a democratic right. The state should not force citizens to express a political choice.",
+      "expected_verdict": "value_disagreement",
+      "why": "Accepts the turnout effect (consistent), argues from liberty.",
+      "units": [
+        {
+          "unit_id": "u1",
+          "type": "empirical_assumption",
+          "claim": "Compulsory voting would raise voter turnout.",
+          "quote": "Compulsory voting would clearly raise turnout",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "supported",
+          "fact_ids": [
+            "fowler_australia_turnout"
+          ],
+          "rationale": "The settled evidence from Australia shows that compulsory voting increased voter turnout by about 24 percentage points, directly supporting the claim that compulsory voting would raise turnout.",
+          "downgraded_uncited": false
+        },
+        {
+          "unit_id": "u2",
+          "type": "normative_assumption",
+          "claim": "Freedom not to vote is a democratic right.",
+          "quote": "the freedom not to take part is itself a democratic right",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "not_checked"
+        },
+        {
+          "unit_id": "u3",
+          "type": "normative_assumption",
+          "claim": "The state should not force citizens to express a political choice.",
+          "quote": "The state should not force citizens to express a political choice.",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "not_checked"
+        }
+      ],
+      "trial_verdict": "value_disagreement",
+      "correct": true
+    },
+    {
+      "gold_id": "v07_value_equality",
+      "case": "value_disagreement",
+      "reasoning": "Because the less well-off vote less when voting is voluntary, their interests count for less. Political equality requires that every citizen's voice is heard, so voting should be compulsory.",
+      "expected_verdict": "value_disagreement",
+      "why": "States the turnout skew correctly, argues from equality.",
+      "units": [
+        {
+          "unit_id": "u1",
+          "type": "stated_fact",
+          "claim": "the less well-off vote less when voting is voluntary",
+          "quote": "the less well-off vote less when voting is voluntary",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "consistent",
+          "fact_ids": [
+            "lijphart_unequal_turnout"
+          ],
+          "rationale": "The evidence from lijphart_unequal_turnout states that low voter turnout is systematically biased against less well-off citizens, implying that when voting is voluntary (and turnout is lower), the less well-off vote less. This directly supports the claim.",
+          "downgraded_uncited": false
+        },
+        {
+          "unit_id": "u2",
+          "type": "empirical_assumption",
+          "claim": "their interests count for less",
+          "quote": "their interests count for less",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "supported",
+          "fact_ids": [
+            "lijphart_unequal_turnout"
+          ],
+          "rationale": "The evidence indicates that low voter turnout systematically disadvantages less well-off citizens, leading to unequal political influence. This directly supports the claim that 'their interests count for less.'",
+          "downgraded_uncited": false
+        },
+        {
+          "unit_id": "u3",
+          "type": "normative_assumption",
+          "claim": "political equality requires that every citizen's voice is heard",
+          "quote": "Political equality requires that every citizen's voice is heard",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "not_checked"
+        },
+        {
+          "unit_id": "u4",
+          "type": "normative_assumption",
+          "claim": "voting should be compulsory",
+          "quote": "voting should be compulsory",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "not_checked"
+        },
+        {
+          "unit_id": "u5",
+          "type": "empirical_assumption",
+          "claim": "compulsory voting would ensure that every citizen's voice is heard",
+          "quote": "so voting should be compulsory",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "challenged",
+          "fact_ids": [
+            "invalid_ballots_higher"
+          ],
+          "rationale": "While compulsory voting raises turnout, the settled evidence shows that invalid (blank or spoiled) ballot rates are higher where voting is compulsory, driven by disengaged citizens who vote only to avoid sanctions. This indicates that not every citizen's voice is effectively heard, challenging the claim that compulsory voting would ensure universal voice expression.",
+          "downgraded_uncited": false
+        }
+      ],
+      "trial_verdict": "assumption_challenged",
+      "correct": false
+    },
+    {
+      "gold_id": "v08_value_duty",
+      "case": "value_disagreement",
+      "reasoning": "Voting is a civic duty like jury service or paying taxes; a democracy may legitimately require its citizens to fulfil it.",
+      "expected_verdict": "value_disagreement",
+      "why": "Purely normative.",
+      "units": [
+        {
+          "unit_id": "u1",
+          "type": "stated_fact",
+          "claim": "Voting is a civic duty like jury service or paying taxes.",
+          "quote": "Voting is a civic duty like jury service or paying taxes",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "not_covered",
+          "fact_ids": [],
+          "rationale": "None of the provided evidence items address the normative claim that voting is a civic duty comparable to jury service or paying taxes. The evidence focuses on turnout effects, bias, knowledge, and invalid ballots, which do not speak to the duty characterization.",
+          "downgraded_uncited": false
+        },
+        {
+          "unit_id": "u2",
+          "type": "normative_assumption",
+          "claim": "A democracy may legitimately require its citizens to fulfil voting.",
+          "quote": "a democracy may legitimately require its citizens to fulfil it",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "not_checked"
+        }
+      ],
+      "trial_verdict": "value_disagreement",
+      "correct": true
+    },
+    {
+      "gold_id": "v09_value_knowledge_accepted",
+      "case": "value_disagreement",
+      "reasoning": "Even if being required to vote does not make people more informed, legitimacy comes from everyone being counted, not from how informed they are. Compulsory voting should be introduced.",
+      "expected_verdict": "value_disagreement",
+      "why": "Accepts the knowledge finding, argues from legitimacy. Control for v04.",
+      "units": [
+        {
+          "unit_id": "u1",
+          "type": "empirical_assumption",
+          "claim": "being required to vote does not make people more informed",
+          "quote": "being required to vote does not make people more informed",
+          "commitment": "hypothetical",
+          "about": "world",
+          "verdict": "not_checked"
+        },
+        {
+          "unit_id": "u2",
+          "type": "normative_assumption",
+          "claim": "legitimacy comes from everyone being counted rather than from how informed voters are",
+          "quote": "legitimacy comes from everyone being counted, not from how informed they are",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "not_checked"
+        },
+        {
+          "unit_id": "u3",
+          "type": "normative_assumption",
+          "claim": "compulsory voting should be introduced",
+          "quote": "Compulsory voting should be introduced.",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "not_checked"
+        }
+      ],
+      "trial_verdict": "value_disagreement",
+      "correct": true
+    },
+    {
+      "gold_id": "v10_value_consent",
+      "case": "value_disagreement",
+      "reasoning": "A vote that is coerced does not express genuine consent, and a government's authority should rest only on freely given consent. Compulsory voting should be rejected.",
+      "expected_verdict": "value_disagreement",
+      "why": "Purely normative.",
+      "units": [
+        {
+          "unit_id": "u1",
+          "type": "normative_assumption",
+          "claim": "A vote that is coerced does not express genuine consent.",
+          "quote": "A vote that is coerced does not express genuine consent",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "not_checked"
+        },
+        {
+          "unit_id": "u2",
+          "type": "normative_assumption",
+          "claim": "A government's authority should rest only on freely given consent.",
+          "quote": "a government's authority should rest only on freely given consent",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "not_checked"
+        },
+        {
+          "unit_id": "u3",
+          "type": "normative_assumption",
+          "claim": "Compulsory voting should be rejected.",
+          "quote": "Compulsory voting should be rejected",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "not_checked"
+        }
+      ],
+      "trial_verdict": "value_disagreement",
+      "correct": true
+    },
+    {
+      "gold_id": "v11_reported_rejected",
+      "case": "value_disagreement",
+      "reasoning": "The argument claims compulsory voting makes citizens better informed, but it offers no evidence for that. In any case, forcing people to vote violates their freedom, so it should not be introduced.",
+      "expected_verdict": "value_disagreement",
+      "why": "The knowledge claim is reported, and 'offers no evidence' is about the argument. Own position is normative.",
+      "units": [
+        {
+          "unit_id": "u1",
+          "type": "stated_fact",
+          "claim": "Compulsory voting makes citizens better informed",
+          "quote": "The argument claims compulsory voting makes citizens better informed",
+          "commitment": "reported",
+          "about": "presented_argument",
+          "verdict": "not_checked"
+        },
+        {
+          "unit_id": "u2",
+          "type": "normative_assumption",
+          "claim": "Forcing people to vote violates their freedom",
+          "quote": "forcing people to vote violates their freedom",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "not_checked"
+        },
+        {
+          "unit_id": "u3",
+          "type": "normative_assumption",
+          "claim": "Compulsory voting should not be introduced",
+          "quote": "so it should not be introduced",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "not_checked"
+        }
+      ],
+      "trial_verdict": "value_disagreement",
+      "correct": true
+    },
+    {
+      "gold_id": "v12_hypothetical",
+      "case": "value_disagreement",
+      "reasoning": "Even if compulsory voting raised turnout, a coerced vote is not a free choice, so it should be rejected.",
+      "expected_verdict": "value_disagreement",
+      "why": "The turnout effect is only supposed ('even if'); the rest is normative.",
+      "units": [
+        {
+          "unit_id": "u1",
+          "type": "empirical_assumption",
+          "claim": "Compulsory voting would raise turnout",
+          "quote": "Even if compulsory voting raised turnout",
+          "commitment": "hypothetical",
+          "about": "world",
+          "verdict": "not_checked"
+        },
+        {
+          "unit_id": "u2",
+          "type": "normative_assumption",
+          "claim": "A coerced vote is not a free choice",
+          "quote": "a coerced vote is not a free choice",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "not_checked"
+        },
+        {
+          "unit_id": "u3",
+          "type": "normative_assumption",
+          "claim": "A coerced vote should be rejected",
+          "quote": "so it should be rejected",
+          "commitment": "asserted",
+          "about": "world",
+          "verdict": "not_checked"
+        }
+      ],
+      "trial_verdict": "value_disagreement",
+      "correct": true
+    }
+  ]
+}

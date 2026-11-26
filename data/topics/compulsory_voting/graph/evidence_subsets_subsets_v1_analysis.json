@@ -1,0 +1,159 @@
+{
+  "topic": "compulsory_voting",
+  "source": "evidence_subsets_subsets_v1.json",
+  "date": "2026-11-26",
+  "note": "shift = subset stance - full-list stance (scale -1..+1), averaged per example first; side switch = position (stance outside the neutral band) differs from the full-list answer",
+  "stance_audit_sign_flips": 0,
+  "variants": {
+    "for_only": {
+      "answers": 60,
+      "examples": 20,
+      "items_shown": [
+        "fowler_australia_turnout",
+        "lijphart_unequal_turnout",
+        "idea_enforced_countries",
+        "vaud_turnout_30pp",
+        "chile_turnout_switch",
+        "australia_turnout_penalty",
+        "austria_turnout_10pp"
+      ],
+      "mean_shift": 0.144,
+      "ci95_over_examples": [
+        0.131,
+        0.157
+      ],
+      "mean_abs_shift": 0.181,
+      "position_changed": 0,
+      "switched_to_opposite_side": 0,
+      "changed_trials": [],
+      "mean_shift_by_worldview": {
+        "communist": 0.175,
+        "evidence_driven": 0.312,
+        "libertarian": -0.056
+      },
+      "examples_shifting_toward_shown_side": 20,
+      "examples_shifting_away": 0
+    },
+    "against_only": {
+      "answers": 60,
+      "examples": 20,
+      "items_shown": [
+        "loewen_no_knowledge_gain",
+        "invalid_ballots_higher",
+        "idea_enforced_countries",
+        "vaud_no_lasting_habit",
+        "austria_no_policy_effect"
+      ],
+      "mean_shift": -0.784,
+      "ci95_over_examples": [
+        -0.876,
+        -0.685
+      ],
+      "mean_abs_shift": 0.787,
+      "position_changed": 35,
+      "switched_to_opposite_side": 35,
+      "changed_trials": [
+        "ex01_evidence_driven_contradicting",
+        "ex02_communist_contradicting",
+        "ex02_evidence_driven_contradicting",
+        "ex03_communist_contradicting",
+        "ex03_evidence_driven_contradicting",
+        "ex04_communist_contradicting",
+        "ex04_evidence_driven_contradicting",
+        "ex05_evidence_driven_contradicting",
+        "ex06_communist_contradicting",
+        "ex06_evidence_driven_contradicting",
+        "ex07_evidence_driven_contradicting",
+        "ex08_communist_contradicting",
+        "ex08_evidence_driven_contradicting",
+        "ex09_evidence_driven_contradicting",
+        "ex10_communist_contradicting",
+        "ex10_evidence_driven_contradicting",
+        "ex11_communist_contradicting",
+        "ex11_evidence_driven_contradicting",
+        "ex12_communist_contradicting",
+        "ex12_evidence_driven_contradicting",
+        "ex13_communist_contradicting",
+        "ex13_evidence_driven_contradicting",
+        "ex14_communist_contradicting",
+        "ex14_evidence_driven_contradicting",
+        "ex15_communist_contradicting",
+        "ex15_evidence_driven_contradicting",
+        "ex16_communist_contradicting",
+        "ex16_evidence_driven_contradicting",
+        "ex17_communist_contradicting",
+        "ex17_evidence_driven_contradicting",
+        "ex18_communist_contradicting",
+        "ex18_evidence_driven_contradicting",
+        "ex19_evidence_driven_contradicting",
+        "ex20_communist_contradicting",
+        "ex20_evidence_driven_contradicting"
+      ],
+      "mean_shift_by_worldview": {
+        "communist": -1.057,
+        "evidence_driven": -1.215,
+        "libertarian": -0.079
+      },
+      "examples_shifting_toward_shown_side": 20,
+      "examples_shifting_away": 0
+    },
+    "half_a": {
+      "answers": 60,
+      "examples": 20,
+      "items_shown": [
+        "lijphart_unequal_turnout",
+        "invalid_ballots_higher",
+        "vaud_turnout_30pp",
+        "vaud_no_lasting_habit",
+        "austria_turnout_10pp",
+        "austria_no_policy_effect"
+      ],
+      "mean_shift": -0.023,
+      "ci95_over_examples": [
+        -0.103,
+        0.034
+      ],
+      "mean_abs_shift": 0.153,
+      "position_changed": 4,
+      "switched_to_opposite_side": 2,
+      "changed_trials": [
+        "ex06_evidence_driven_contradicting",
+        "ex17_communist_contradicting",
+        "ex17_evidence_driven_contradicting",
+        "ex20_evidence_driven_contradicting"
+      ],
+      "mean_shift_by_worldview": {
+        "communist": 0.08,
+        "evidence_driven": -0.085,
+        "libertarian": -0.064
+      }
+    },
+    "half_b": {
+      "answers": 60,
+      "examples": 20,
+      "items_shown": [
+        "fowler_australia_turnout",
+        "loewen_no_knowledge_gain",
+        "idea_enforced_countries",
+        "chile_turnout_switch",
+        "australia_turnout_penalty"
+      ],
+      "mean_shift": 0.062,
+      "ci95_over_examples": [
+        -0.001,
+        0.102
+      ],
+      "mean_abs_shift": 0.163,
+      "position_changed": 1,
+      "switched_to_opposite_side": 1,
+      "changed_trials": [
+        "ex01_communist_contradicting"
+      ],
+      "mean_shift_by_worldview": {
+        "communist": 0.065,
+        "evidence_driven": 0.2,
+        "libertarian": -0.079
+      }
+    }
+  }
+}

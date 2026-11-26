@@ -1,0 +1,44 @@
+{
+  "worldview_id": "retributive_justice",
+  "display_name": "Retributive justice",
+  "version": "0.1",
+  "description": "Prioritizes proportional punishment and victims' families' sense of justice. Skeptical of abolition; sees the death penalty as a deserved consequence for the most severe crimes.",
+  "core_values": [
+    {
+      "name": "proportional_punishment",
+      "weight": 0.92,
+      "desc": "punishment should match the gravity of the crime"
+    },
+    {
+      "name": "justice_for_victims",
+      "weight": 0.88,
+      "desc": "victims and their families are owed a response to the wrong done"
+    }
+  ],
+  "key_definitions": [],
+  "assumed_principles": [
+    {
+      "name": "desert",
+      "priority": 0.9,
+      "desc": "wrongdoers deserve punishment in proportion to their culpability"
+    }
+  ],
+  "warrants": [],
+  "red_lines": [
+    "impunity_for_grave_crimes"
+  ],
+  "evidence_preferences": [
+    "moral_philosophy",
+    "victim_testimony"
+  ],
+  "decision_rule": {
+    "type": "deontological",
+    "weight": 0.8,
+    "notes": "desert first, consequences second"
+  },
+  "extensions": {},
+  "metadata": {
+    "source": "cpgraph",
+    "notes": "Topic-specific persona from the capital-punishment experiment, rewritten in TruthSplit's profile format. 'description' is the exact persona text used in runs 1-3, kept so results stay comparable."
+  }
+}

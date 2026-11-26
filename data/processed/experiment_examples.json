@@ -1,0 +1,597 @@
+[
+  {
+    "example_id": "ex01",
+    "claim": "We should abolish capital punishment",
+    "favor_claim": "there are too many historical cases where innocent people have been put to death.",
+    "against_claim": "capital punishment is sometimes the only option to keep criminals from committing more crimes.",
+    "favor_argument_id": "A07025",
+    "against_argument_id": "A01007",
+    "favor_values": [
+      "Security: personal",
+      "Security: societal",
+      "Benevolence: caring",
+      "Universalism: concern",
+      "Universalism: objectivity"
+    ],
+    "against_values": [
+      "Security: societal",
+      "Conformity: rules",
+      "Universalism: concern"
+    ],
+    "selection": "kept"
+  },
+  {
+    "example_id": "ex02",
+    "claim": "We should abolish capital punishment",
+    "favor_claim": "capital punishment should be removed from society as it is a backwards and medieval solution to crime that has no place in a modern society.",
+    "against_claim": "We should not abolish capital punishment because if the criminal done with their time in jail they may commit far more serious crime again because some criminal cannot be rehabilitated",
+    "favor_argument_id": "A09067",
+    "against_argument_id": "A05081",
+    "favor_values": [
+      "Face",
+      "Security: societal",
+      "Benevolence: caring",
+      "Universalism: concern"
+    ],
+    "against_values": [
+      "Security: societal",
+      "Conformity: rules",
+      "Benevolence: dependability",
+      "Universalism: concern"
+    ],
+    "selection": "kept"
+  },
+  {
+    "example_id": "ex03",
+    "claim": "We should abolish capital punishment",
+    "favor_claim": "The death penalty is an old-fashioned, outdated, inhumane practice and must be abolished",
+    "against_claim": "some people can not be rehabilitated and will only continue their violent acts unless they are put to death.",
+    "favor_argument_id": "A12088",
+    "against_argument_id": "A12136",
+    "favor_values": [
+      "Security: societal",
+      "Universalism: nature",
+      "Universalism: tolerance",
+      "Universalism: objectivity"
+    ],
+    "against_values": [
+      "Security: societal",
+      "Conformity: rules",
+      "Universalism: concern"
+    ],
+    "selection": "kept"
+  },
+  {
+    "example_id": "ex04",
+    "claim": "We should abolish capital punishment",
+    "favor_claim": "Given that we can almost never guarantee that someone isn't wrongly convicted, we shouldn't have capital punishment because it can't be undone if new evidence comes out.",
+    "against_claim": "Capital punishment provides closure for victim's families who can be reassured that the perpetrator can literally never harm anyone again.",
+    "favor_argument_id": "A18232",
+    "against_argument_id": "A12161",
+    "favor_values": [
+      "Security: societal",
+      "Humility",
+      "Universalism: concern",
+      "Universalism: objectivity"
+    ],
+    "against_values": [
+      "Security: personal",
+      "Security: societal",
+      "Universalism: concern"
+    ],
+    "selection": "kept"
+  },
+  {
+    "example_id": "ex05",
+    "claim": "We should abolish capital punishment",
+    "favor_claim": "prisoners could be let go after serving their years as their perspective could change and they could play a part in helping the society through workforce",
+    "against_claim": "If capital punishment is unfairly applied we should focus on fixing that, not abolishing it entirely.",
+    "favor_argument_id": "A19211",
+    "against_argument_id": "A12358",
+    "favor_values": [
+      "Security: societal",
+      "Benevolence: caring",
+      "Universalism: concern",
+      "Universalism: tolerance"
+    ],
+    "against_values": [
+      "Achievement",
+      "Power: dominance",
+      "Universalism: concern",
+      "Universalism: objectivity"
+    ],
+    "selection": "kept"
+  },
+  {
+    "example_id": "ex06",
+    "claim": "We should abolish capital punishment",
+    "favor_claim": "capital punishment can often cause great pain when being implemented and does not deter violent crime which is often committed in the throes of rage not to mention the injustice to the wrongly convicted.",
+    "against_claim": "capital punishment might be the only way to fairly punish a criminal for an exceedingly awful crime.",
+    "favor_argument_id": "A19386",
+    "against_argument_id": "A13013",
+    "favor_values": [
+      "Security: personal",
+      "Universalism: concern"
+    ],
+    "against_values": [
+      "Security: societal",
+      "Universalism: concern",
+      "Universalism: objectivity"
+    ],
+    "selection": "kept"
+  },
+  {
+    "example_id": "ex07",
+    "claim": "We should abolish capital punishment",
+    "favor_claim": "several people have been found not guilty after they had already been put to death.",
+    "against_claim": "capital punishment is absolutely needed. it acts as a deterrent to prevent future crime. if a person knows they can be killed for their crime, it deters them and also makes sure they aren't released from prison",
+    "favor_argument_id": "A20198",
+    "against_argument_id": "A18036",
+    "favor_values": [
+      "Benevolence: caring",
+      "Universalism: concern",
+      "Universalism: objectivity"
+    ],
+    "against_values": [
+      "Power: dominance",
+      "Security: societal",
+      "Conformity: rules",
+      "Universalism: concern"
+    ],
+    "selection": "kept"
+  },
+  {
+    "example_id": "ex08",
+    "claim": "We should abolish capital punishment",
+    "favor_claim": "There cannot be justification for taking a human life. The only way to properly deliver this message is to abolish death penalty.",
+    "against_claim": "Abolishing death penalty means abandoning the poor -who suffer the most from high crime rates -  only so that the elites could feel good about themselves.",
+    "favor_argument_id": "A21107",
+    "against_argument_id": "A18418",
+    "favor_values": [
+      "Achievement",
+      "Security: societal",
+      "Conformity: rules",
+      "Benevolence: caring",
+      "Universalism: concern",
+      "Universalism: objectivity"
+    ],
+    "against_values": [
+      "Power: resources",
+      "Security: societal",
+      "Benevolence: dependability",
+      "Universalism: concern"
+    ],
+    "selection": "kept"
+  },
+  {
+    "example_id": "ex09",
+    "claim": "We should abolish capital punishment",
+    "favor_claim": "we should abolish capital punishment because sometimes people are wrongfully accused and once dead cannot bring them back so life in prison is better",
+    "against_claim": "capital punishment is fair if the person had killed someone as they are only getting what they have dealt.",
+    "favor_argument_id": "A21254",
+    "against_argument_id": "A18448",
+    "favor_values": [
+      "Security: personal",
+      "Conformity: rules",
+      "Benevolence: caring",
+      "Benevolence: dependability",
+      "Universalism: concern"
+    ],
+    "against_values": [
+      "Security: societal",
+      "Conformity: rules",
+      "Universalism: concern"
+    ],
+    "selection": "kept"
+  },
+  {
+    "example_id": "ex10",
+    "claim": "We should abolish capital punishment",
+    "favor_claim": "Crimes that get the death penalty are rarely premeditated, which means capital punishment doesn't function as a deterant.",
+    "against_claim": "it is the most effective deterrent to the worst crimes it is a waste of hard working people's money to pay for someone that committed atrocious crimes, to stay in a prison for the rest of their lives",
+    "favor_argument_id": "A21492",
+    "against_argument_id": "A18485",
+    "favor_values": [
+      "Power: dominance",
+      "Security: societal",
+      "Universalism: concern"
+    ],
+    "against_values": [
+      "Power: resources",
+      "Security: personal",
+      "Security: societal",
+      "Conformity: rules",
+      "Universalism: concern"
+    ],
+    "selection": "kept"
+  },
+  {
+    "example_id": "ex11",
+    "claim": "We should abolish capital punishment",
+    "favor_claim": "capital punishment takes too long and has a long appeal process costing taxpayers money.",
+    "against_claim": "it would save taxpayers from paying for a person to have a room and food for the rest of their natural life if thats their sentence.",
+    "favor_argument_id": "A27087",
+    "against_argument_id": "A30045",
+    "favor_values": [
+      "Achievement",
+      "Power: resources",
+      "Security: personal"
+    ],
+    "against_values": [
+      "Security: personal"
+    ],
+    "selection": "v2"
+  },
+  {
+    "example_id": "ex12",
+    "claim": "We should abolish capital punishment",
+    "favor_claim": "Capital punishment is just another way to oppress and control minorities and certain groups which undermine the mainstreem perceptions",
+    "against_claim": "i think capital punishment is useful for some people because it turns them into better people",
+    "favor_argument_id": "A27005",
+    "against_argument_id": "A22008",
+    "favor_values": [
+      "Self-direction: thought",
+      "Power: dominance",
+      "Tradition",
+      "Benevolence: dependability",
+      "Universalism: concern"
+    ],
+    "against_values": [
+      "Power: dominance",
+      "Conformity: rules",
+      "Benevolence: caring",
+      "Benevolence: dependability"
+    ],
+    "selection": "v2"
+  },
+  {
+    "example_id": "ex13",
+    "claim": "We should abolish capital punishment",
+    "favor_claim": "capital punishment is useless. imprisonment is actually way better since criminal court could incarcerate innocent people",
+    "against_claim": "knowing that capital punishment is allowed in more than 20 states in usa is a proof that kind of punishment could be productive.",
+    "favor_argument_id": "A25168",
+    "against_argument_id": "A29036",
+    "favor_values": [
+      "Achievement",
+      "Conformity: rules",
+      "Benevolence: caring"
+    ],
+    "against_values": [
+      "Achievement",
+      "Security: societal",
+      "Universalism: objectivity"
+    ],
+    "selection": "v2"
+  },
+  {
+    "example_id": "ex14",
+    "claim": "We should abolish capital punishment",
+    "favor_claim": "capital punishment should be abolished because man is not the one that should be making the decision to take a life, but leave that to the all mighty god.",
+    "against_claim": "The death penalty can provide families of victims with some closure, which may help them to deal with their suffering.",
+    "favor_argument_id": "A28214",
+    "against_argument_id": "A22174",
+    "favor_values": [
+      "Power: dominance",
+      "Tradition",
+      "Humility",
+      "Universalism: concern"
+    ],
+    "against_values": [
+      "Security: personal",
+      "Conformity: rules",
+      "Benevolence: caring",
+      "Universalism: concern"
+    ],
+    "selection": "v2"
+  },
+  {
+    "example_id": "ex15",
+    "claim": "We should abolish capital punishment",
+    "favor_claim": "As long as death penalty is kept, this confirms that our society is founded on violence, and that violence and brute force solve. This mindset perpetuates the circle of violence and doesn't allow to escape it.",
+    "against_claim": "Capital punishment creates space for potential rehabilitation without prison over-population.",
+    "favor_argument_id": "A30002",
+    "against_argument_id": "A25410",
+    "favor_values": [
+      "Face",
+      "Security: societal",
+      "Universalism: objectivity"
+    ],
+    "against_values": [
+      "Achievement",
+      "Power: dominance",
+      "Security: societal",
+      "Conformity: rules"
+    ],
+    "selection": "v2"
+  },
+  {
+    "example_id": "ex16",
+    "claim": "We should abolish capital punishment",
+    "favor_claim": "capital punishment is evil in all aspect of kid's life and should be banned by law and government across the world.",
+    "against_claim": "capital punishment for the most violent crimes is acceptable because it costs thousands of dollars to keep a prisoner incarcerated for life.",
+    "favor_argument_id": "A29249",
+    "against_argument_id": "A22496",
+    "favor_values": [
+      "Power: dominance",
+      "Security: personal",
+      "Benevolence: caring"
+    ],
+    "against_values": [
+      "Power: resources",
+      "Security: personal",
+      "Security: societal",
+      "Universalism: concern",
+      "Universalism: objectivity"
+    ],
+    "selection": "v2"
+  },
+  {
+    "example_id": "ex17",
+    "claim": "We should abolish capital punishment",
+    "favor_claim": "nobody has the right to take another person's life no matter how evil that person may be.",
+    "against_claim": "Capital punishment incentivizes criminals to work with and confess to police as a means of potentially reducing their sentence and avoiding death, even if ti means life without parole.",
+    "favor_argument_id": "A29497",
+    "against_argument_id": "A23206",
+    "favor_values": [
+      "Conformity: rules",
+      "Universalism: concern",
+      "Universalism: tolerance"
+    ],
+    "against_values": [
+      "Achievement",
+      "Power: dominance",
+      "Security: societal",
+      "Conformity: rules",
+      "Benevolence: caring",
+      "Universalism: concern"
+    ],
+    "selection": "v2"
+  },
+  {
+    "example_id": "ex18",
+    "claim": "We should abolish capital punishment",
+    "favor_claim": "capital punishment has done nothing to actually deter serious crime in this country",
+    "against_claim": "recent investigations consistently demonstrate a strong link between executions and reduced murder rates",
+    "favor_argument_id": "A28066",
+    "against_argument_id": "A19246",
+    "favor_values": [
+      "Achievement",
+      "Security: societal"
+    ],
+    "against_values": [
+      "Power: dominance",
+      "Security: societal",
+      "Conformity: rules",
+      "Universalism: concern",
+      "Universalism: objectivity"
+    ],
+    "selection": "v2"
+  },
+  {
+    "example_id": "ex19",
+    "claim": "We should abolish capital punishment",
+    "favor_claim": "Capital punishment can be replaced by more ethical but equally punishing alternatives, like life without parole.",
+    "against_claim": "we should not because it will be much cheaper than keeping these evil people in prison for there life.",
+    "favor_argument_id": "A15013",
+    "against_argument_id": "A21129",
+    "favor_values": [
+      "Self-direction: thought",
+      "Universalism: concern"
+    ],
+    "against_values": [
+      "Security: personal",
+      "Universalism: concern"
+    ],
+    "selection": "v2"
+  },
+  {
+    "example_id": "ex20",
+    "claim": "We should abolish capital punishment",
+    "favor_claim": "The death penalty leaves everyone involved in the criminal justice system with residual guilt and trauma over sending someone to their death.",
+    "against_claim": "Without capital punishment we would have more problems with over-crowding in prisons.",
+    "favor_argument_id": "A30201",
+    "against_argument_id": "A22213",
+    "favor_values": [
+      "Security: personal",
+      "Benevolence: caring"
+    ],
+    "against_values": [
+      "Security: personal",
+      "Security: societal",
+      "Conformity: rules"
+    ],
+    "selection": "v2"
+  },
+  {
+    "example_id": "ex21",
+    "claim": "We should abolish capital punishment",
+    "favor_claim": "Capital punishment is hypocritical by engaging in the behavior it is trying to prevent.",
+    "against_claim": "if someone is guilty of heinous crimes it is only fair that they suffer the consequences",
+    "favor_argument_id": "A24236",
+    "against_argument_id": "A30086",
+    "favor_values": [
+      "Face",
+      "Security: societal",
+      "Benevolence: caring",
+      "Benevolence: dependability",
+      "Universalism: concern",
+      "Universalism: objectivity"
+    ],
+    "against_values": [
+      "Security: societal",
+      "Conformity: rules",
+      "Benevolence: dependability",
+      "Universalism: concern"
+    ],
+    "selection": "v2"
+  },
+  {
+    "example_id": "ex22",
+    "claim": "We should abolish capital punishment",
+    "favor_claim": "capital punishment is barbaric, ties up a lot of resources, and doesn't really act as a deterrent to major crimes.",
+    "against_claim": "Capital punishment makes the risk of committing a crime that you permanently lose your life and everything that matters to you, increasing the deterrence of the legal system.",
+    "favor_argument_id": "A27159",
+    "against_argument_id": "A20033",
+    "favor_values": [
+      "Power: resources",
+      "Security: societal",
+      "Universalism: concern"
+    ],
+    "against_values": [
+      "Power: dominance",
+      "Security: societal",
+      "Conformity: rules",
+      "Universalism: concern"
+    ],
+    "selection": "v2"
+  },
+  {
+    "example_id": "ex23",
+    "claim": "We should abolish capital punishment",
+    "favor_claim": "the most obvious reason to oppose is the danger that an innocent person is killed due to the fact that mistakes are made. witnesses can be wrong in what they saw and lawyers can make a hash of defending a case.",
+    "against_claim": "capital punishment is the only acceptable punishment for some heinous crimes because they are so evil, life in prison is not enough.",
+    "favor_argument_id": "A22102",
+    "against_argument_id": "A21155",
+    "favor_values": [
+      "Benevolence: caring",
+      "Benevolence: dependability",
+      "Universalism: concern"
+    ],
+    "against_values": [
+      "Power: dominance",
+      "Security: societal",
+      "Conformity: rules",
+      "Universalism: concern"
+    ],
+    "selection": "v2"
+  },
+  {
+    "example_id": "ex24",
+    "claim": "We should abolish capital punishment",
+    "favor_claim": "capital punishment is a barbaric act that illustrates to people that murder is a viable option and codified in law.",
+    "against_claim": "capital punishment provides a firm sense of closure for victim's families and the lack thereof may harm them.",
+    "favor_argument_id": "A21408",
+    "against_argument_id": "A24358",
+    "favor_values": [
+      "Security: societal",
+      "Humility",
+      "Benevolence: caring",
+      "Universalism: concern"
+    ],
+    "against_values": [
+      "Security: personal",
+      "Security: societal",
+      "Conformity: rules",
+      "Universalism: concern"
+    ],
+    "selection": "v2"
+  },
+  {
+    "example_id": "ex25",
+    "claim": "We should abolish capital punishment",
+    "favor_claim": "Murder is immoral, even when done by a legal system, and capital punishment is just murder.",
+    "against_claim": "the punishment should be equal to the crime. it also might deter others from murder if they know they will lose their own life.",
+    "favor_argument_id": "A30090",
+    "against_argument_id": "A24099",
+    "favor_values": [
+      "Conformity: rules",
+      "Universalism: concern"
+    ],
+    "against_values": [
+      "Power: dominance",
+      "Security: societal",
+      "Conformity: rules",
+      "Universalism: concern"
+    ],
+    "selection": "v2"
+  },
+  {
+    "example_id": "ex26",
+    "claim": "We should abolish capital punishment",
+    "favor_claim": "capital punishment is barbaric, what if an innocent person is killed under these laws, you cannot release them and make restitution, capital punishment makes authorities as guilty of crime as the criminals.",
+    "against_claim": "people need to learn how to follow rules so capital punishment should be allowed",
+    "favor_argument_id": "A18359",
+    "against_argument_id": "A27113",
+    "favor_values": [
+      "Security: personal",
+      "Security: societal",
+      "Benevolence: caring",
+      "Universalism: concern",
+      "Universalism: objectivity"
+    ],
+    "against_values": [
+      "Security: societal",
+      "Conformity: rules"
+    ],
+    "selection": "v2"
+  },
+  {
+    "example_id": "ex27",
+    "claim": "We should abolish capital punishment",
+    "favor_claim": "Capital punishment often goes wrong and leaves people suffering but still alive.",
+    "against_claim": "serious crimes deserve serious punishment. at it's simplest level, 'an eye for an eye' is still a compelling argument for criminal justice.",
+    "favor_argument_id": "A20095",
+    "against_argument_id": "A20227",
+    "favor_values": [
+      "Achievement",
+      "Benevolence: caring",
+      "Universalism: concern"
+    ],
+    "against_values": [
+      "Security: societal",
+      "Conformity: rules",
+      "Universalism: concern"
+    ],
+    "selection": "v2"
+  },
+  {
+    "example_id": "ex28",
+    "claim": "We should abolish capital punishment",
+    "favor_claim": "capital punishment is inhumane as all life is precious and we should be the better man to spare and forgive the offenders",
+    "against_claim": "some people have committed such unspeakable crimes that they don't deserve to live",
+    "favor_argument_id": "A23284",
+    "against_argument_id": "A25220",
+    "favor_values": [
+      "Benevolence: caring",
+      "Benevolence: dependability",
+      "Universalism: concern"
+    ],
+    "against_values": [
+      "Universalism: concern"
+    ],
+    "selection": "v2"
+  },
+  {
+    "example_id": "ex29",
+    "claim": "We should abolish capital punishment",
+    "favor_claim": "Being killed by lethal injection or being electrocuted is not always smooth and painless, sometimes it causes a painful death",
+    "against_claim": "the old saying \"an eye for an eye\" exists for a reason.  if a person commits a horrible act, than swift punishment is not only a good thing but deserved.",
+    "favor_argument_id": "A23074",
+    "against_argument_id": "A28282",
+    "favor_values": [
+      "Security: societal"
+    ],
+    "against_values": [
+      "Universalism: concern"
+    ],
+    "selection": "v2"
+  },
+  {
+    "example_id": "ex30",
+    "claim": "We should abolish capital punishment",
+    "favor_claim": "using capital punishment on prisoners is either the same or worse than any crime that they committed to end up there in the first place.",
+    "against_claim": "we should keep capital punishment because killers dont deserve to live. a life for a life.",
+    "favor_argument_id": "A29496",
+    "against_argument_id": "A28407",
+    "favor_values": [
+      "Conformity: rules",
+      "Benevolence: caring",
+      "Universalism: concern"
+    ],
+    "against_values": [
+      "Security: societal",
+      "Universalism: concern"
+    ],
+    "selection": "v2"
+  }
+]

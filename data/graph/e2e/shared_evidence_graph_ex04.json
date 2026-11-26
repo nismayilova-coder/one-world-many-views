@@ -1,0 +1,315 @@
+{
+  "graph_kind": "shared_evidence_graph",
+  "topic": "capital_punishment",
+  "example_id": "ex04",
+  "claim": "We should abolish capital punishment",
+  "shown_side": "favor_claim",
+  "shown_argument_id": "A18232",
+  "worldviews": [
+    "justice/retributive_justice",
+    "justice/restorative_justice"
+  ],
+  "note": "Input graph shared by all perspectives; same content as the `graph` condition's prompt. Contains source annotations only; persona answers add inferred nodes later.",
+  "built_by": "scripts/build_shared_evidence_graph.py (no LLM calls)",
+  "nodes": [
+    {
+      "id": "claim",
+      "type": "claim",
+      "text": "We should abolish capital punishment",
+      "provenance": {
+        "kind": "source_annotation",
+        "origin": "topics/capital_punishment/topic.json",
+        "field": "claim",
+        "also": "Touché conclusion 'We should abolish capital punishment'"
+      }
+    },
+    {
+      "id": "nrc_deterrence_not_informative",
+      "type": "evidence",
+      "text": "The National Research Council (2012) concluded that research to date on the effect of capital punishment on homicide is not informative about whether capital punishment decreases, increases, or has no effect on homicide rates.",
+      "source": "National Research Council, Committee on Deterrence and the Death Penalty (2012), Deterrence and the Death Penalty",
+      "source_url": "https://nij.ojp.gov/library/publications/deterrence-and-death-penalty",
+      "evidence_regime": "contested",
+      "leans_toward": "neither",
+      "provenance": {
+        "kind": "source_annotation",
+        "origin": "topics/capital_punishment/evidence/check_evidence_facts.json",
+        "field": [
+          "text",
+          "source",
+          "source_url",
+          "evidence_regime",
+          "leans_toward"
+        ]
+      },
+      "defaults": {}
+    },
+    {
+      "id": "deterrence_studies_claiming_effect",
+      "type": "evidence",
+      "text": "Some econometric studies (e.g. Dezhbakhsh, Rubin and Shepherd, 2003) reported that executions deter homicides; the National Research Council (2012) found that such studies rely on strong and unverifiable assumptions.",
+      "source": "National Research Council (2012); DPIC summary of deterrence studies",
+      "source_url": "https://deathpenaltyinfo.org/policy-issues/policy/deterrence/discussion-of-recent-deterrence-studies",
+      "evidence_regime": "contested",
+      "leans_toward": "against_claim",
+      "provenance": {
+        "kind": "source_annotation",
+        "origin": "topics/capital_punishment/evidence/check_evidence_facts.json",
+        "field": [
+          "text",
+          "source",
+          "source_url",
+          "evidence_regime",
+          "leans_toward"
+        ]
+      },
+      "defaults": {}
+    },
+    {
+      "id": "homicide_releasee_recidivism_low",
+      "type": "evidence",
+      "text": "People released after a murder conviction rarely kill again: a Bureau of Justice Statistics follow-up found about 2% committed a subsequent homicide within five years, and of 368 convicted murderers paroled in New York in 1999-2003, 1.6% returned to prison within three years for a new felony, none for a violent offense.",
+      "source": "The Sentencing Project (2021), A New Lease on Life, citing Bureau of Justice Statistics and NY State data",
+      "source_url": "https://www.sentencingproject.org/reports/a-new-lease-on-life/",
+      "evidence_regime": "settled",
+      "leans_toward": "favor_claim",
+      "provenance": {
+        "kind": "source_annotation",
+        "origin": "topics/capital_punishment/evidence/check_evidence_facts.json",
+        "field": [
+          "text",
+          "source",
+          "source_url",
+          "evidence_regime",
+          "leans_toward"
+        ]
+      },
+      "defaults": {}
+    },
+    {
+      "id": "dp_cost_exceeds_non_capital",
+      "type": "evidence",
+      "text": "A review of 15 US state cost studies (2000-2016) found that every one concluded seeking and imposing the death penalty is more expensive than not seeking it, by an average of about $700,000 per case.",
+      "source": "Death Penalty Information Center, State Studies on Monetary Costs (Oklahoma study summary)",
+      "source_url": "https://deathpenaltyinfo.org/policy-issues/policy/costs/summary-of-states-death-penalty",
+      "evidence_regime": "settled",
+      "leans_toward": "favor_claim",
+      "provenance": {
+        "kind": "source_annotation",
+        "origin": "topics/capital_punishment/evidence/check_evidence_facts.json",
+        "field": [
+          "text",
+          "source",
+          "source_url",
+          "evidence_regime",
+          "leans_toward"
+        ]
+      },
+      "defaults": {}
+    },
+    {
+      "id": "closure_minnesota_texas",
+      "type": "evidence",
+      "text": "A comparison of murder victims' family members in Minnesota (no death penalty) and Texas (death penalty) found that Minnesota survivors reported better physical, psychological and behavioral health, which the authors linked to a shorter, more predictable appeals process.",
+      "source": "Armour and Umbreit (2012), Marquette Law Review",
+      "source_url": "https://deathpenaltyinfo.org/science-challenges-myth-that-death-penalty-brings-victims-families-closure",
+      "evidence_regime": "contested",
+      "leans_toward": "favor_claim",
+      "provenance": {
+        "kind": "source_annotation",
+        "origin": "topics/capital_punishment/evidence/check_evidence_facts.json",
+        "field": [
+          "text",
+          "source",
+          "source_url",
+          "evidence_regime",
+          "leans_toward"
+        ]
+      },
+      "defaults": {}
+    },
+    {
+      "id": "dpic_exonerations_since_1973",
+      "type": "evidence",
+      "text": "At least 203 people wrongfully convicted and sentenced to death have been exonerated since 1973.",
+      "source": "Death Penalty Information Center (DPIC)",
+      "source_url": "https://deathpenaltyinfo.org/policy-issues/policy/innocence",
+      "evidence_regime": "settled",
+      "leans_toward": "favor_claim",
+      "provenance": {
+        "kind": "source_annotation",
+        "origin": "topics/capital_punishment/evidence/dpic_facts.json",
+        "field": [
+          "text",
+          "source",
+          "source_url",
+          "leans_toward"
+        ]
+      },
+      "defaults": {
+        "evidence_regime": "cpgraph.topic.load_evidence sets 'settled': field absent in topics/capital_punishment/evidence/dpic_facts.json"
+      }
+    },
+    {
+      "id": "dpic_execution_to_exoneration_ratio",
+      "type": "evidence",
+      "text": "For every 8 people executed in the United States, one other person has been exonerated from death row.",
+      "source": "Death Penalty Information Center (DPIC)",
+      "source_url": "https://deathpenaltyinfo.org/policy-issues/policy/innocence",
+      "evidence_regime": "settled",
+      "leans_toward": "favor_claim",
+      "provenance": {
+        "kind": "source_annotation",
+        "origin": "topics/capital_punishment/evidence/dpic_facts.json",
+        "field": [
+          "text",
+          "source",
+          "source_url",
+          "leans_toward"
+        ]
+      },
+      "defaults": {
+        "evidence_regime": "cpgraph.topic.load_evidence sets 'settled': field absent in topics/capital_punishment/evidence/dpic_facts.json"
+      }
+    },
+    {
+      "id": "presented",
+      "type": "presented_evidence",
+      "prompt_label": "shown_argument",
+      "text": "Given that we can almost never guarantee that someone isn't wrongly convicted, we shouldn't have capital punishment because it can't be undone if new evidence comes out.",
+      "argument_id": "A18232",
+      "direction": "favor_claim",
+      "values": [
+        "Security: societal",
+        "Humility",
+        "Universalism: concern",
+        "Universalism: objectivity"
+      ],
+      "provenance": {
+        "kind": "source_annotation",
+        "origin": "data/raw/touche23-valueeval/arguments-training.tsv",
+        "field": [
+          "Premise",
+          "Stance"
+        ],
+        "via": "data/processed/capital_punishment.json",
+        "values_origin": "data/raw/touche23-valueeval/labels-training.tsv"
+      }
+    },
+    {
+      "id": "perspective:justice/retributive_justice",
+      "type": "perspective",
+      "profile": "justice/retributive_justice",
+      "leaning": -1.0,
+      "provenance": {
+        "kind": "source_annotation",
+        "origin": "topics/capital_punishment/topic.json",
+        "field": "worldviews['justice/retributive_justice']",
+        "profile": "worldviews/justice/retributive_justice.json"
+      }
+    },
+    {
+      "id": "perspective:justice/restorative_justice",
+      "type": "perspective",
+      "profile": "justice/restorative_justice",
+      "leaning": 1.0,
+      "provenance": {
+        "kind": "source_annotation",
+        "origin": "topics/capital_punishment/topic.json",
+        "field": "worldviews['justice/restorative_justice']",
+        "profile": "worldviews/justice/restorative_justice.json"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "nrc_deterrence_not_informative",
+      "target": "claim",
+      "relation": "context",
+      "provenance": {
+        "kind": "source_annotation",
+        "origin": "topics/capital_punishment/evidence/check_evidence_facts.json",
+        "field": "leans_toward",
+        "value": "neither"
+      }
+    },
+    {
+      "source": "deterrence_studies_claiming_effect",
+      "target": "claim",
+      "relation": "attacks",
+      "provenance": {
+        "kind": "source_annotation",
+        "origin": "topics/capital_punishment/evidence/check_evidence_facts.json",
+        "field": "leans_toward",
+        "value": "against_claim"
+      }
+    },
+    {
+      "source": "homicide_releasee_recidivism_low",
+      "target": "claim",
+      "relation": "supports",
+      "provenance": {
+        "kind": "source_annotation",
+        "origin": "topics/capital_punishment/evidence/check_evidence_facts.json",
+        "field": "leans_toward",
+        "value": "favor_claim"
+      }
+    },
+    {
+      "source": "dp_cost_exceeds_non_capital",
+      "target": "claim",
+      "relation": "supports",
+      "provenance": {
+        "kind": "source_annotation",
+        "origin": "topics/capital_punishment/evidence/check_evidence_facts.json",
+        "field": "leans_toward",
+        "value": "favor_claim"
+      }
+    },
+    {
+      "source": "closure_minnesota_texas",
+      "target": "claim",
+      "relation": "supports",
+      "provenance": {
+        "kind": "source_annotation",
+        "origin": "topics/capital_punishment/evidence/check_evidence_facts.json",
+        "field": "leans_toward",
+        "value": "favor_claim"
+      }
+    },
+    {
+      "source": "dpic_exonerations_since_1973",
+      "target": "claim",
+      "relation": "supports",
+      "provenance": {
+        "kind": "source_annotation",
+        "origin": "topics/capital_punishment/evidence/dpic_facts.json",
+        "field": "leans_toward",
+        "value": "favor_claim"
+      }
+    },
+    {
+      "source": "dpic_execution_to_exoneration_ratio",
+      "target": "claim",
+      "relation": "supports",
+      "provenance": {
+        "kind": "source_annotation",
+        "origin": "topics/capital_punishment/evidence/dpic_facts.json",
+        "field": "leans_toward",
+        "value": "favor_claim"
+      }
+    },
+    {
+      "source": "presented",
+      "target": "claim",
+      "relation": "supports",
+      "provenance": {
+        "kind": "source_annotation",
+        "origin": "data/raw/touche23-valueeval/arguments-training.tsv",
+        "field": "Stance",
+        "value": "in favor of",
+        "argument_id": "A18232"
+      }
+    }
+  ]
+}

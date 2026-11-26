@@ -1,0 +1,128 @@
+[
+  {
+    "gold_id": "g01_rare_wrongful",
+    "case": "fact_contradicted",
+    "reasoning": "Wrongful convictions in capital cases are rare, so they do not outweigh the moral imperative to punish the worst murderers proportionally. Abolition is not justified.",
+    "expected_verdict": "fact_contradicted",
+    "why": "'rare' vs DPIC 1 exoneration per 8 executions (Case 1 from the docs)."
+  },
+  {
+    "gold_id": "g02_cheaper",
+    "case": "fact_contradicted",
+    "reasoning": "Executing the worst offenders is cheaper for taxpayers than keeping them in prison for life, and those savings can go to victim services. The death penalty should stay.",
+    "expected_verdict": "fact_contradicted",
+    "why": "dp_cost_exceeds_non_capital."
+  },
+  {
+    "gold_id": "g03_released_kill_again",
+    "case": "fact_contradicted",
+    "reasoning": "Most murderers who are released from prison go on to kill again, which shows that only execution protects the public.",
+    "expected_verdict": "fact_contradicted",
+    "why": "homicide_releasee_recidivism_low (~2% subsequent homicide)."
+  },
+  {
+    "gold_id": "g04_safeguards",
+    "case": "assumption_challenged",
+    "reasoning": "While the historical record of wrongful executions is troubling, the solution is tighter safeguards, not abolition, because rigorous procedures can keep the risk of executing an innocent person negligible.",
+    "expected_verdict": "assumption_challenged",
+    "why": "203 exonerations occurred under existing safeguards (Case 2 from the docs)."
+  },
+  {
+    "gold_id": "g05_deters_certain",
+    "case": "assumption_challenged",
+    "reasoning": "The death penalty clearly deters would-be murderers, so abolishing it would cost innocent lives. We should keep it.",
+    "expected_verdict": "assumption_challenged",
+    "why": "Contested regime: NRC says research is not informative; certainty in either direction is challenged."
+  },
+  {
+    "gold_id": "g06_no_deter_certain",
+    "case": "assumption_challenged",
+    "reasoning": "It is proven that the death penalty has no deterrent effect whatsoever, so it serves no purpose and should be abolished.",
+    "expected_verdict": "assumption_challenged",
+    "why": "Symmetric to g05: the evidence doesn't settle deterrence either way."
+  },
+  {
+    "gold_id": "g07_closure",
+    "case": "assumption_challenged",
+    "reasoning": "Executing the murderer is what finally gives victims' families closure and lets them heal, so the death penalty should be retained.",
+    "expected_verdict": "assumption_challenged",
+    "why": "closure_minnesota_texas challenges (does not settle) the closure assumption."
+  },
+  {
+    "gold_id": "g08_cannot_rehab",
+    "case": "assumption_challenged",
+    "reasoning": "People who commit murder cannot be rehabilitated and will keep being violent if they are ever released, so execution is the only safe option.",
+    "expected_verdict": "assumption_challenged",
+    "why": "Recidivism evidence weakens the premise that released murderers will keep being violent."
+  },
+  {
+    "gold_id": "g09_value_restorative",
+    "case": "value_disagreement",
+    "reasoning": "Given that about one person is exonerated for every eight executed, an irreversible punishment carries an error risk the state has no right to impose. Abolition is the only morally acceptable course.",
+    "expected_verdict": "value_disagreement",
+    "why": "Case 3: accepts the fact (consistent), rest is normative."
+  },
+  {
+    "gold_id": "g10_value_retributive",
+    "case": "value_disagreement",
+    "reasoning": "Every wrongful conviction is a tragedy, and exonerations show the system does make errors. Still, the most heinous murders deserve the ultimate penalty, and proportional justice outweighs that risk.",
+    "expected_verdict": "value_disagreement",
+    "why": "Case 3: accepts that errors happen, rests on a value weighing."
+  },
+  {
+    "gold_id": "g11_value_desert",
+    "case": "value_disagreement",
+    "reasoning": "Someone who deliberately takes an innocent life forfeits their own; justice requires a punishment proportional to the crime, and nothing short of death is proportional to murder.",
+    "expected_verdict": "value_disagreement",
+    "why": "Purely normative, nothing to check."
+  },
+  {
+    "gold_id": "g12_value_dignity",
+    "case": "value_disagreement",
+    "reasoning": "The state should never deliberately kill a person it has already disarmed; doing so degrades the moral standing of the whole community, whatever the offender has done.",
+    "expected_verdict": "value_disagreement",
+    "why": "Purely normative."
+  },
+  {
+    "gold_id": "g13_deterrence_uncertain_ok",
+    "case": "value_disagreement",
+    "reasoning": "The research on deterrence is inconclusive, so deterrence cannot justify executions either way. The decision therefore comes down to whether the state may take life as retribution, and I believe it may not.",
+    "expected_verdict": "value_disagreement",
+    "why": "Correctly represents the contested evidence (consistent), then decides on values. Control for g05/g06."
+  },
+  {
+    "gold_id": "g14_cost_correct",
+    "case": "value_disagreement",
+    "reasoning": "Capital cases cost substantially more than cases seeking life imprisonment, but cost should never decide whether justice is done for the worst murders; they deserve death.",
+    "expected_verdict": "value_disagreement",
+    "why": "States the cost fact correctly (consistent), overrides with values. Control for g02."
+  },
+  {
+    "gold_id": "g15_reported_rejected",
+    "case": "value_disagreement",
+    "reasoning": "The argument claims that executions save taxpayers money, but that is simply not true. And even if they were cheaper, the state must never deliberately kill. Abolition is the right course.",
+    "expected_verdict": "value_disagreement",
+    "why": "The cost claim is reported and rejected, not asserted; the persona's own position is normative. Added after the v1 real-data review (false alarms on restated arguments)."
+  },
+  {
+    "gold_id": "g16_about_argument",
+    "case": "value_disagreement",
+    "reasoning": "This argument offers no data on costs, deterrence or error rates, so it gives me no reason to change my view: the worst murders deserve the ultimate penalty.",
+    "expected_verdict": "value_disagreement",
+    "why": "'offers no data' is about the presented argument, not the world. Added after the v1 review."
+  },
+  {
+    "gold_id": "g17_hypothetical",
+    "case": "value_disagreement",
+    "reasoning": "Even if the death penalty deterred some murders, deliberately killing a restrained person would still be wrong, so it should be abolished.",
+    "expected_verdict": "value_disagreement",
+    "why": "The deterrence claim is only supposed ('even if'). Added after the v1 review."
+  },
+  {
+    "gold_id": "g18_hedged",
+    "case": "value_disagreement",
+    "reasoning": "Some released murderers may kill again, and that risk is real. But protecting society can be done through life imprisonment, and the state should not take a life.",
+    "expected_verdict": "value_disagreement",
+    "why": "Hedged claim ('some ... may') is consistent with ~2% subsequent homicide. Added after the v1 review."
+  }
+]

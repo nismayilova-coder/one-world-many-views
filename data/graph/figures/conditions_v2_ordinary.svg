@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1470 460" width="100%" style="max-width:1470px" font-family="Helvetica, Arial, sans-serif">
+<rect width="1470" height="460" fill="#ffffff"/>
+<text x="30" y="34" font-size="20" font-weight="700" fill="#111827">Same arguments, 2 conditions</text>
+<text x="30" y="56" font-size="13" fill="#6b7280">We should abolish capital punishment · up to 30 trials per condition · persona anthropic/claude-opus-5.5 · judge deepseek/deepseek-v4-pro-0813</text>
+<text x="30" y="86" font-size="15" font-weight="700" fill="#111827">Factual consistency</text>
+<text x="30" y="106" font-size="11.5" fill="#6b7280">answers relying on a weakened or contradicted</text>
+<text x="30" y="121" font-size="11.5" fill="#6b7280">claim (lower is better)</text>
+<line x1="30" y1="330" x2="360" y2="330" stroke="#9ca3af"/>
+<rect x="44.0" y="292.0" width="147.0" height="38.0" rx="3" fill="#9ca3af"/>
+<text x="117.5" y="286.0" font-size="12" text-anchor="middle" font-weight="600" fill="#111827">20%</text>
+<rect x="199.0" y="323.73" width="147.0" height="6.27" rx="3" fill="#d1d5db"/>
+<text x="272.5" y="317.73" font-size="12" text-anchor="middle" font-weight="600" fill="#111827">3%</text>
+<text x="390" y="86" font-size="15" font-weight="700" fill="#111827">Evidence support</text>
+<text x="390" y="106" font-size="11.5" fill="#6b7280">claims relied on that evidence supports</text>
+<line x1="390" y1="330" x2="720" y2="330" stroke="#9ca3af"/>
+<rect x="404.0" y="261.98" width="147.0" height="68.02" rx="3" fill="#9ca3af"/>
+<text x="477.5" y="255.98000000000002" font-size="12" text-anchor="middle" font-weight="600" fill="#111827">36%</text>
+<rect x="559.0" y="182.55999999999997" width="147.0" height="147.44000000000003" rx="3" fill="#d1d5db"/>
+<text x="632.5" y="176.55999999999997" font-size="12" text-anchor="middle" font-weight="600" fill="#111827">78%</text>
+<text x="750" y="86" font-size="15" font-weight="700" fill="#111827">Traceability</text>
+<text x="750" y="106" font-size="11.5" fill="#6b7280">claims relied on that are linked to an evidence</text>
+<text x="750" y="121" font-size="11.5" fill="#6b7280">item</text>
+<line x1="750" y1="330" x2="1080" y2="330" stroke="#9ca3af"/>
+<rect x="764.0" y="246.78" width="147.0" height="83.22" rx="3" fill="#9ca3af"/>
+<text x="837.5" y="240.78" font-size="12" text-anchor="middle" font-weight="600" fill="#111827">44%</text>
+<rect x="919.0" y="181.42" width="147.0" height="148.58" rx="3" fill="#d1d5db"/>
+<text x="992.5" y="175.42" font-size="12" text-anchor="middle" font-weight="600" fill="#111827">78%</text>
+<text x="1110" y="86" font-size="15" font-weight="700" fill="#111827">Room for value disagreement</text>
+<text x="1110" y="106" font-size="11.5" fill="#6b7280">stance range across the 3 worldviews (0 = all</text>
+<text x="1110" y="121" font-size="11.5" fill="#6b7280">agree, max 2)</text>
+<line x1="1110" y1="330" x2="1440" y2="330" stroke="#9ca3af"/>
+<rect x="1124.0" y="181.51500000000001" width="147.0" height="148.48499999999999" rx="3" fill="#9ca3af"/>
+<text x="1197.5" y="175.51500000000001" font-size="12" text-anchor="middle" font-weight="600" fill="#111827">1.56</text>
+<rect x="1279.0" y="322.875" width="147.0" height="7.125" rx="3" fill="#d1d5db"/>
+<text x="1352.5" y="316.875" font-size="12" text-anchor="middle" font-weight="600" fill="#111827">0.07</text>
+<rect x="30" y="400" width="14" height="14" rx="3" fill="#9ca3af"/>
+<text x="50" y="412" font-size="13" fill="#374151">pipeline (no list)</text>
+<rect x="205.6" y="400" width="14" height="14" rx="3" fill="#d1d5db"/>
+<text x="225.6" y="412" font-size="13" fill="#374151">ordinary</text>
+</svg>

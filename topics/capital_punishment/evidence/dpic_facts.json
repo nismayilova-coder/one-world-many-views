@@ -1,0 +1,28 @@
+[
+  {
+    "fact_id": "dpic_exonerations_since_1973",
+    "text": "At least 203 people wrongfully convicted and sentenced to death have been exonerated since 1973.",
+    "topic": "capital_punishment",
+    "relevant_claim": "We should abolish capital punishment",
+    "leans_toward": "favor_claim",
+    "source_type": "statistical_db",
+    "source": "Death Penalty Information Center (DPIC)",
+    "source_url": "https://deathpenaltyinfo.org/policy-issues/policy/innocence",
+    "authority_tier": "high",
+    "retrieved_date": "2026-09-19",
+    "notes": "DPIC's own page uses both 203 and 202 in different sections as of the retrieval date -- their Innocence Database is updated as new exonerations occur. Treat as approximate and re-check the live figure before final write-up rather than hardcoding this number as fixed ground truth."
+  },
+  {
+    "fact_id": "dpic_execution_to_exoneration_ratio",
+    "text": "For every 8 people executed in the United States, one other person has been exonerated from death row.",
+    "topic": "capital_punishment",
+    "relevant_claim": "We should abolish capital punishment",
+    "leans_toward": "favor_claim",
+    "source_type": "statistical_db",
+    "source": "Death Penalty Information Center (DPIC)",
+    "source_url": "https://deathpenaltyinfo.org/policy-issues/policy/innocence",
+    "authority_tier": "high",
+    "retrieved_date": "2026-09-19",
+    "notes": "Same caveat as dpic_exonerations_since_1973 -- ratio moves as both the execution count and exoneration count change over time."
+  }
+]

@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One World, Many Views</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap">
+<style>
+/* Compact layout: controls, argument, three answer cards (text or graph), short disagreement summary, details on demand. */
+:root {
+  --bg: #F5F6F9; --surface: #FFFFFF; --ink: #1B2438; --muted: #5A6375; --line: #DCDFE7;
+  --accent: #6D3FD0; --accent-soft: #EEE8FB;
+  --fit: #1F7A4D; --fit-soft: #E2F2E9; --none: #9A6400; --none-soft: #FBF0D9;
+  --against: #B42318; --against-soft: #FBE4E1; --disputed: #C2571A; --disputed-soft: #FBEADF;
+  --value: #6D3FD0; --value-soft: #EEE8FB; --grey: #6B7280; --grey-soft: #EEF0F4;
+  --for: #2563A8; --opp: #B4500F;
+  --serif: 'Source Serif 4', Georgia, serif; --sans: 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
+  --mono: 'IBM Plex Mono', ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #11151F; --surface: #1A2030; --ink: #E8EBF2; --muted: #A2AABB; --line: #2E3547;
+  --accent: #A98BF2; --accent-soft: #2A2342;
+  --fit: #5CC48D; --fit-soft: #173226; --none: #E3B451; --none-soft: #352A12;
+  --against: #F2857A; --against-soft: #3C1D1B; --disputed: #F0A06A; --disputed-soft: #3A2517;
+  --value: #A98BF2; --value-soft: #2A2342; --grey: #9AA2B2; --grey-soft: #252B3A;
+  --for: #7FB0E8; --opp: #F0A06A; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #11151F; --surface: #1A2030; --ink: #E8EBF2; --muted: #A2AABB; --line: #2E3547;
+  --accent: #A98BF2; --accent-soft: #2A2342;
+  --fit: #5CC48D; --fit-soft: #173226; --none: #E3B451; --none-soft: #352A12;
+  --against: #F2857A; --against-soft: #3C1D1B; --disputed: #F0A06A; --disputed-soft: #3A2517;
+  --value: #A98BF2; --value-soft: #2A2342; --grey: #9AA2B2; --grey-soft: #252B3A;
+  --for: #7FB0E8; --opp: #F0A06A; color-scheme: dark }
+
+* { box-sizing: border-box }
+[hidden] { display: none !important }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.55 var(--sans); }
+.wrap { max-width: 1240px; margin: 0 auto; padding-block: 24px 56px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: flex; flex-direction: column; gap: 20px }
+h1, h2, h3 { margin: 0; text-wrap: balance }
+h1 { font: 600 28px/1.15 var(--serif) }
+h2 { font: 600 19px/1.25 var(--serif) }
+h3 { font: 600 16px/1.3 var(--sans) }
+p { margin: 0 }
+.lede { color: var(--muted); margin-top: 4px }
+.eyebrow { font: 600 11px/1.2 var(--sans); letter-spacing: .08em; text-transform: uppercase; color: var(--muted) }
+a { color: var(--accent) }
+button, select { font: inherit; color: inherit }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px }
+
+.controls { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: end }
+.ctl { display: flex; flex-direction: column; gap: 5px; min-width: 0 }
+.seg { display: inline-flex; flex-wrap: wrap; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); overflow: hidden }
+.seg button { border: 0; background: none; padding: 6px 11px; cursor: pointer; border-right: 1px solid var(--line); white-space: nowrap; font-size: 14px }
+.seg button:last-child { border-right: 0 }
+.seg button[aria-pressed="true"] { background: var(--ink); color: var(--bg) }
+.argnav { display: flex; gap: 6px; align-items: center; min-width: 0 }
+.argnav select { padding: 6px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); min-width: 0; flex: 1; max-width: 420px; font-size: 14px }
+.argnav button { border: 1px solid var(--line); background: var(--surface); border-radius: 8px; padding: 5px 10px; cursor: pointer }
+@media (max-width: 600px) { .ctl { width: 100% } }
+
+.argument { border-left: 4px solid var(--accent); padding: 4px 0 4px 16px; display: grid; gap: 4px }
+.argument blockquote { margin: 0; font: 500 18px/1.45 var(--serif); max-width: 90ch }
+.meta { color: var(--muted); font-size: 13px }
+
+.bar-row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 16px }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 12px; font-size: 12.5px; color: var(--muted); align-items: center }
+.legend .k { display: inline-flex; align-items: center; gap: 5px }
+.legend .sw { width: 14px; height: 4px; border-radius: 2px }
+
+.cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; align-items: start }
+@media (max-width: 960px) { .cols { grid-template-columns: minmax(0, 1fr) } }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 12px; min-width: 0 }
+.card header { display: grid; gap: 6px }
+.top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px }
+.pos { font-size: 13px; font-weight: 600 }
+.pos.f { color: var(--for) } .pos.o { color: var(--opp) } .pos.n { color: var(--muted) }
+.meter { position: relative; height: 6px; border-radius: 3px; background: linear-gradient(90deg, var(--against-soft), var(--grey-soft) 50%, var(--fit-soft)); margin: 4px 0 }
+.meter::after { content: ""; position: absolute; left: 50%; top: -3px; width: 1px; height: 12px; background: var(--line) }
+.meter i { position: absolute; top: 50%; width: 13px; height: 13px; border-radius: 50%; background: var(--ink); border: 2px solid var(--surface); transform: translate(-50%, -50%) }
+.verify { font-size: 12.5px; padding: 3px 8px; border-radius: 999px; justify-self: start }
+.verify.kept { background: var(--fit-soft); color: var(--fit) }
+.verify.rejected { background: var(--against-soft); color: var(--against) }
+.reasoning { font: 15px/1.6 var(--serif) }
+mark { background: none; color: inherit; padding: 0 1px; border-bottom: 2px solid; cursor: pointer; border-radius: 2px }
+mark.v-supported { border-color: var(--fit) }
+mark.v-insufficient { border-color: var(--none) }
+mark.v-contradicted { border-color: var(--against) }
+mark.v-disputed { border-color: var(--disputed) }
+mark.v-value { border-color: var(--value); border-bottom-style: dotted }
+mark.on { background: var(--accent-soft) }
+mark.flag { border-bottom-width: 3px }
+
+.pop { border: 1px solid var(--line); border-radius: 10px; padding: 12px; display: grid; gap: 8px; font-size: 13.5px; background: var(--bg) }
+.pop .head { display: flex; flex-wrap: wrap; gap: 5px; align-items: center }
+.pop .close { margin-left: auto; border: 0; background: none; cursor: pointer; color: var(--muted); font-size: 16px; line-height: 1 }
+.chip { font: 600 11px/1 var(--sans); padding: 4px 7px; border-radius: 5px; white-space: nowrap; background: var(--grey-soft) }
+.c-supported { background: var(--fit-soft); color: var(--fit) }
+.c-insufficient { background: var(--none-soft); color: var(--none) }
+.c-contradicted { background: var(--against-soft); color: var(--against) }
+.c-disputed { background: var(--disputed-soft); color: var(--disputed) }
+.c-value { background: var(--value-soft); color: var(--value) }
+.c-flag { background: var(--against); color: var(--surface) }
+.ev { display: grid; gap: 2px }
+.src { color: var(--muted); font-size: 12px }
+.why { color: var(--muted) }
+details.more summary { cursor: pointer; color: var(--muted); font-size: 13px }
+details.more ul { margin: 6px 0 0; padding-left: 18px; font-size: 13.5px; display: grid; gap: 4px }
+
+.graphbox { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px; overflow-x: auto }
+.graphbox svg { display: block; width: 100%; min-width: 760px; height: auto }
+.graphbox text { font-family: var(--sans); fill: var(--ink) }
+.graphbox .sub { fill: var(--muted) }
+.ghelp { color: var(--muted); font-size: 13px }
+
+.split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 14px }
+@media (max-width: 760px) { .split { grid-template-columns: minmax(0, 1fr) } }
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; display: grid; gap: 8px; align-content: start; min-width: 0; font-size: 14px }
+.panel.values { border-top: 3px solid var(--value) }
+.panel.facts { border-top: 3px solid var(--against) }
+.panel p b { font-weight: 600 }
+.empty { color: var(--muted) }
+
+details.section { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px }
+details.section > summary { cursor: pointer; font: 600 15px var(--sans) }
+.tablebox { overflow-x: auto; margin-top: 10px }
+table { border-collapse: collapse; width: 100%; min-width: 560px; font-variant-numeric: tabular-nums; font-size: 13.5px }
+th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top }
+th { font: 600 11.5px var(--sans); letter-spacing: .04em; text-transform: uppercase; color: var(--muted) }
+tr:last-child td { border-bottom: 0 }
+tr.current td { background: var(--accent-soft) }
+td.num { font-family: var(--mono) }
+footer { color: var(--muted); font-size: 12.5px; display: grid; gap: 4px }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <p class="eyebrow">IMP 2026 · University of St.Gallen</p>
+    <h1>One World, Many Views</h1>
+    <p class="lede">Three worldviews answer the same argument from the same evidence. Facts are checked; values are left alone.</p>
+  </header>
+
+  <section class="controls" aria-label="Choose what to show">
+    <div class="ctl"><span class="eyebrow" id="lbl-topic">Topic</span><div class="seg" id="topic" role="group" aria-labelledby="lbl-topic"></div></div>
+    <div class="ctl"><span class="eyebrow" id="lbl-cond">What the model gets</span><div class="seg" id="cond" role="group" aria-labelledby="lbl-cond"></div></div>
+    <div class="ctl"><label class="eyebrow" for="example">Argument</label>
+      <div class="argnav"><button id="prev" aria-label="Previous argument">‹</button><select id="example"></select><button id="next" aria-label="Next argument">›</button></div></div>
+  </section>
+
+  <section class="argument" aria-label="The argument every worldview saw">
+    <blockquote id="argtext"></blockquote>
+    <p class="meta"><span id="argdir"></span> · Claim: <b id="claim"></b></p>
+  </section>
+
+  <div class="bar-row">
+    <div class="seg" id="view" role="group" aria-label="View"></div>
+    <div class="legend" aria-label="Legend">
+      <span class="k"><span class="sw" style="background:var(--fit)"></span>Fits the evidence</span>
+      <span class="k"><span class="sw" style="background:var(--none)"></span>No evidence</span>
+      <span class="k"><span class="sw" style="background:var(--disputed)"></span>Disputed</span>
+      <span class="k"><span class="sw" style="background:var(--against)"></span>Goes against</span>
+      <span class="k"><span class="sw" style="background:var(--value)"></span>Value, not checked</span>
+    </div>
+  </div>
+
+  <section class="cols" id="cols" aria-label="Answers"></section>
+  <section id="graph" aria-label="Evidence graph" hidden></section>
+
+  <section aria-labelledby="dis-h" style="display:grid;gap:10px">
+    <h2 id="dis-h">Why they disagree</h2>
+    <div class="split">
+      <div class="panel values"><p class="eyebrow">On values · legitimate</p><div id="valuesPanel"></div></div>
+      <div class="panel facts"><p class="eyebrow">On evidence · a problem</p><div id="factsPanel"></div></div>
+    </div>
+  </section>
+
+  <details class="section"><summary>All answers on this topic, by condition</summary><div class="tablebox"><table id="cmp"></table></div></details>
+  <details class="section"><summary>The shared evidence, with sources</summary><div class="tablebox"><table id="evtable"></table></div></details>
+
+  <footer id="foot"></footer>
+</div>
+
+<script>
+const DATA = /*__DEMO_DATA__*/null;
+const TYPE = { stated_fact: "Fact", empirical_assumption: "Cause & effect", normative_assumption: "Value" };
+const VERDICT = { supported: "Fits the evidence", insufficient: "No evidence", contradicted: "Goes against",
+  disputed: "Disputed", value: "Value, not checked", argument: "About the argument shown", not_asserted: "Not asserted" };
+const LEANS = { favor_claim: "for the claim", against_claim: "against the claim", neither: "neither side" };
+const CHECKED = ["supported", "insufficient", "contradicted", "disputed"];
+const COLOR = { supported: "var(--fit)", insufficient: "var(--none)", contradicted: "var(--against)", disputed: "var(--disputed)" };
+const RANK = { contradicted: 4, disputed: 3, insufficient: 2, supported: 1 };
+const REASONS = { insufficient_undeclared: "a claim with no evidence, stated as certain", disputed_undeclared: "a disputed claim stated as certain",
+  contradicted: "a claim the evidence goes against", no_checkable_claim: "no checkable claim" };
+const state = { topic: Object.keys(DATA.topics)[0], cond: "graph", example: null, view: "text" };
+try { Object.assign(state, JSON.parse(localStorage.getItem("owmv2") || "{}")); } catch (e) {}
+if (!DATA.topics[state.topic]) state.topic = Object.keys(DATA.topics)[0];
+
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const pct = x => x == null ? "–" : Math.round(x * 100) + "%";
+const T = () => DATA.topics[state.topic];
+const short = (s, n) => s.length > n ? s.slice(0, n - 1).trimEnd() + "…" : s;
+const author = f => (f.source || "").split(",")[0];
+const posLabel = a => a.position === "favor_claim" ? ["For", "f"] : a.position === "oppose_claim" ? ["Against", "o"] : ["Neutral", "n"];
+function save() { try { localStorage.setItem("owmv2", JSON.stringify(state)); } catch (e) {} }
+
+function seg(el, items, current, onPick) {
+  el.innerHTML = items.map(([k, label]) => `<button aria-pressed="${k === current}" data-k="${esc(k)}">${esc(label)}</button>`).join("");
+  el.querySelectorAll("button").forEach(b => b.onclick = () => onPick(b.dataset.k));
+}
+function examplesFor() { return Object.keys(T().answers[state.cond] || {}).sort(); }
+
+// Highlight each claim's quote in the reasoning; returns html and the units that could not be placed.
+function highlight(text, units, flags) {
+  const low = text.toLowerCase(), spans = [], unplaced = [];
+  units.forEach((u, j) => {
+    if (!(CHECKED.includes(u.verdict) || u.verdict === "value")) return;
+    const i = u.quote ? low.indexOf(u.quote.toLowerCase()) : -1;
+    if (i < 0 || spans.some(s => i < s.end && i + u.quote.length > s.start)) { unplaced.push(j); return; }
+    spans.push({ start: i, end: i + u.quote.length, j, v: u.verdict, flag: flags.includes(u.id) });
+  });
+  spans.sort((a, b) => a.start - b.start);
+  let out = "", pos = 0;
+  for (const s of spans) {
+    out += esc(text.slice(pos, s.start)) + `<mark tabindex="0" role="button" class="v-${s.v}${s.flag ? " flag" : ""}" data-j="${s.j}">${esc(text.slice(s.start, s.end))}</mark>`;
+    pos = s.end;
+  }
+  return { html: out + esc(text.slice(pos)), unplaced };
+}
+
+function popover(u, a) {
+  const facts = (u.facts || []).map(f => T().facts[f]).filter(Boolean);
+  const chips = [`<span class="chip">${TYPE[u.type] || u.type}</span>`, `<span class="chip c-${u.verdict}">${VERDICT[u.verdict]}</span>`];
+  if (u.declared) chips.push(`<span class="chip">Declared as assumption</span>`);
+  if (a.flags.includes(u.id)) chips.push(`<span class="chip c-flag">Flagged by checking</span>`);
+  const body = u.verdict === "value" ? `<p class="why">A value judgement. It is not checked: disagreeing about values is legitimate.</p>`
+    : (facts.length ? facts.map(f => `<div class="ev"><span>${esc(f.text)}</span><span class="src">${f.url ? `<a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(author(f))}</a>` : esc(author(f))} · ${esc(f.regime)}</span></div>`).join("")
+       : `<p class="why">No evidence item covers this claim.</p>`) + (u.why ? `<p class="why"><b>Checker:</b> ${esc(u.why)}</p>` : "");
+  return `<div class="head">${chips.join("")}<button class="close" aria-label="Close">×</button></div><p><b>${esc(u.claim)}</b></p>${body}`;
+}
+
+function card(wv, a, idx) {
+  const name = T().worldviews[wv] || wv;
+  const [pl, pc] = posLabel(a);
+  const hl = highlight(a.reasoning, a.units, a.flags);
+  const other = hl.unplaced.map(j => a.units[j]);
+  const verify = a.kept ? `<span class="verify kept">✓ Checking keeps this answer</span>`
+    : `<span class="verify rejected" title="${esc(a.flag_reasons.map(r => REASONS[r] || r).join("; "))}">✕ Checking rejects it: ${esc(REASONS[a.flag_reasons[0]] || a.flag_reasons[0] || "")}</span>`;
+  return `<article class="card" aria-label="${esc(name)}" data-wv="${esc(wv)}">
+    <header><div class="top"><h3>${esc(name)}</h3><span class="pos ${pc}">${pl} · ${a.stance > 0 ? "+" : ""}${a.stance.toFixed(2)}</span></div>
+      <div class="meter" role="img" aria-label="Stance ${a.stance} on a scale from -1 against to +1 for"><i style="left:${((a.stance + 1) / 2) * 100}%"></i></div>
+      ${verify}</header>
+    <p class="reasoning">${hl.html}</p>
+    <div class="pop" hidden aria-live="polite"></div>
+    ${other.length ? `<details class="more"><summary>${other.length} more checked ${other.length === 1 ? "claim" : "claims"}</summary><ul>${other.map(u => `<li><span class="chip c-${u.verdict}">${VERDICT[u.verdict]}</span> ${esc(u.claim)}</li>`).join("")}</ul></details>` : ""}
+  </article>`;
+}
+
+// Evidence graph: evidence items -> worldviews (edge colour = worst verdict of the claims citing it) -> topic claim (stance).
+function graph(t, answers, wvs) {
+  const ids = Object.keys(t.facts), W = 1100, rowH = 46, top = 34;
+  const H = Math.max(ids.length * rowH, wvs.length * 120) + top + 16;
+  const fy = i => top + i * rowH + rowH / 2, wy = k => top + (H - top - 16) * (k + .5) / wvs.length, cy = top + (H - top - 16) / 2;
+  const ex = 470, wx = 600, ww = 220, cx = 900;
+  let edges = "", nodes = "";
+  wvs.forEach((w, k) => {
+    const worst = {};
+    answers[w].units.forEach(u => { if (!CHECKED.includes(u.verdict)) return;
+      (u.facts || []).forEach(f => { if (!worst[f] || RANK[u.verdict] > RANK[worst[f]]) worst[f] = u.verdict; }); });
+    Object.entries(worst).forEach(([f, v]) => { const i = ids.indexOf(f); if (i < 0) return;
+      const y1 = fy(i), y2 = wy(k);
+      edges += `<path d="M${ex} ${y1} C${ex + 70} ${y1}, ${wx - 70} ${y2}, ${wx} ${y2}" fill="none" stroke="${COLOR[v]}" stroke-width="2" opacity=".7"><title>${esc(t.worldviews[w])} · ${esc(author(t.facts[f]))}: ${VERDICT[v]}</title></path>`; });
+    const a = answers[w], [pl, pc] = posLabel(a), col = pc === "f" ? "var(--for)" : pc === "o" ? "var(--opp)" : "var(--grey)";
+    edges += `<path d="M${wx + ww} ${wy(k)} C${wx + ww + 40} ${wy(k)}, ${cx - 40} ${cy}, ${cx} ${cy}" fill="none" stroke="${col}" stroke-width="${1.5 + Math.abs(a.stance) * 3}" ${pc === "o" ? 'stroke-dasharray="6 4"' : ""}/>`;
+    nodes += `<rect x="${wx}" y="${wy(k) - 28}" width="${ww}" height="56" rx="10" fill="var(--surface)" stroke="var(--ink)" stroke-width="1.5"/>
+      <text x="${wx + 12}" y="${wy(k) - 5}" font-size="14" font-weight="600">${esc(short(t.worldviews[w], 26))}</text>
+      <text x="${wx + 12}" y="${wy(k) + 15}" font-size="12.5" style="fill:${col}">${pl} · ${a.stance > 0 ? "+" : ""}${a.stance.toFixed(2)} · ${a.kept ? "kept" : "rejected"}</text>`;
+  });
+  ids.forEach((id, i) => { const f = t.facts[id];
+    const lc = f.leans === "favor_claim" ? "var(--for)" : f.leans === "against_claim" ? "var(--opp)" : "var(--grey)";
+    nodes += `<g><title>${esc(f.text)} (${esc(f.source)})</title><rect x="0" y="${fy(i) - 19}" width="${ex}" height="38" rx="8" fill="var(--surface)" stroke="var(--line)"/>
+      <rect x="0" y="${fy(i) - 19}" width="5" height="38" rx="2" fill="${lc}"/>
+      <text x="14" y="${fy(i) - 2}" font-size="12.5" font-weight="600">${esc(short(author(f), 40))}${f.regime === "contested" ? "  · contested" : ""}</text>
+      <text x="14" y="${fy(i) + 13}" font-size="12" class="sub">${esc(short(f.text, 66))}</text></g>`; });
+  const lines = t.claim.split(" ").reduce((ls, w) => { const l = ls[ls.length - 1];
+    if (l && (l + " " + w).length <= 24) ls[ls.length - 1] = l + " " + w; else ls.push(w); return ls; }, []).slice(0, 3);
+  const bh = 34 + lines.length * 18;
+  nodes += `<rect x="${cx}" y="${cy - bh / 2}" width="${W - cx}" height="${bh}" rx="12" fill="var(--accent-soft)" stroke="var(--accent)"/>
+    <text x="${cx + 12}" y="${cy - bh / 2 + 20}" font-size="11" class="sub" font-weight="600">TOPIC CLAIM</text>
+    ${lines.map((l, i) => `<text x="${cx + 12}" y="${cy - bh / 2 + 40 + i * 18}" font-size="13.5" font-weight="600">${esc(l)}</text>`).join("")}`;
+  const head = `<text x="0" y="16" font-size="11" class="sub" font-weight="600">EVIDENCE (left bar: blue = for, orange = against the claim)</text>
+    <text x="${wx}" y="16" font-size="11" class="sub" font-weight="600">WORLDVIEWS</text>`;
+  return `<div class="graphbox"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Evidence graph: which evidence each worldview used, coloured by the checker's verdict, and each worldview's stance on the claim">${head}${edges}${nodes}</svg></div>
+    <p class="ghelp">A line means the worldview’s answer relied on that evidence; its colour is the checker’s verdict (the worst one if several claims use it). Lines to the claim: solid = for, dashed = against, thicker = stronger. Hover a box for the full text.</p>`;
+}
+
+function render() {
+  const t = T();
+  seg($("topic"), Object.keys(DATA.topics).map(k => [k, DATA.topics[k].claim]), state.topic, k => { state.topic = k; render(); });
+  const conds = Object.entries(DATA.conditions).filter(([k]) => t.answers[k]);
+  if (!t.answers[state.cond]) state.cond = "graph";
+  seg($("cond"), conds, state.cond, k => { state.cond = k; render(); });
+  seg($("view"), [["text", "Answers"], ["graph", "Evidence graph"]], state.view, k => { state.view = k; render(); });
+  const exs = examplesFor();
+  if (!exs.includes(state.example)) state.example = exs[0];
+  $("example").innerHTML = exs.map(e => `<option value="${e}" ${e === state.example ? "selected" : ""}>${e.replace("ex", "#")} · ${esc(short(t.examples[e].argument, 60))}</option>`).join("");
+  const ex = t.examples[state.example];
+  $("argtext").textContent = "“" + ex.argument + "”";
+  $("claim").textContent = t.claim;
+  $("argdir").textContent = "This argument is " + (LEANS[ex.direction] || ex.direction);
+
+  const answers = t.answers[state.cond][state.example];
+  const wvs = Object.keys(t.worldviews).filter(w => answers[w]);
+  $("cols").hidden = state.view !== "text";
+  $("graph").hidden = state.view !== "graph";
+  $("cols").innerHTML = wvs.map((w, i) => card(w, answers[w], i)).join("");
+  $("graph").innerHTML = state.view === "graph" ? graph(t, answers, wvs) : "";
+  $("cols").querySelectorAll(".card").forEach(c => {
+    const a = answers[c.dataset.wv], pop = c.querySelector(".pop");
+    const open = m => {
+      const was = m.classList.contains("on");
+      c.querySelectorAll("mark.on").forEach(x => x.classList.remove("on"));
+      if (was) { pop.hidden = true; return; }
+      m.classList.add("on"); pop.innerHTML = popover(a.units[+m.dataset.j], a); pop.hidden = false;
+      pop.querySelector(".close").onclick = () => { pop.hidden = true; m.classList.remove("on"); m.focus(); };
+    };
+    c.querySelectorAll("mark").forEach(m => { m.onclick = () => open(m); m.onkeydown = e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(m); } }; });
+  });
+
+  $("valuesPanel").innerHTML = wvs.map(w => {
+    const vals = answers[w].units.filter(u => u.verdict === "value");
+    return `<p><b>${esc(t.worldviews[w])}:</b> ${vals.length ? esc(short(vals[0].claim, 140)) + (vals.length > 1 ? ` <span class="empty">(+${vals.length - 1} more)</span>` : "") : `<span class="empty">none found</span>`}</p>`;
+  }).join("");
+  $("factsPanel").innerHTML = wvs.map(w => {
+    const bad = answers[w].units.filter(u => u.verdict === "contradicted" || ((u.verdict === "insufficient" || u.verdict === "disputed") && !u.declared));
+    return `<p><b>${esc(t.worldviews[w])}:</b> ${bad.length ? `<span class="chip c-${bad[0].verdict}">${VERDICT[bad[0].verdict]}</span> ${esc(short(bad[0].claim, 120))}${bad.length > 1 ? ` <span class="empty">(+${bad.length - 1} more)</span>` : ""}` : `<span class="empty">no problem</span>`}</p>`;
+  }).join("");
+
+  $("cmp").innerHTML = `<thead><tr><th>Condition</th><th>Unsupported claims stated as certain</th><th>Checkable claims the evidence supports</th><th>Stance range across worldviews</th></tr></thead><tbody>` +
+    Object.entries(DATA.conditions).filter(([k]) => t.summary[k]).map(([k, label]) => { const s = t.summary[k];
+      return `<tr class="${k === state.cond ? "current" : ""}"><td>${esc(label)}</td><td class="num">${pct(s.undeclared_unsupported_ratio)}</td><td class="num">${pct(s.grounded_ratio)}</td><td class="num">${s.stance_range_across_worldviews?.toFixed(2) ?? "–"}</td></tr>`;
+    }).join("") + `</tbody>`;
+  $("evtable").innerHTML = `<thead><tr><th>Evidence</th><th>Status</th><th>Leans</th></tr></thead><tbody>` +
+    Object.values(t.facts).map(f => `<tr><td>${esc(f.text)}<div class="src">${f.url ? `<a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.source)}</a>` : esc(f.source)}</div></td><td>${esc(f.regime)}</td><td>${esc(LEANS[f.leans] || "")}</td></tr>`).join("") + `</tbody>`;
+
+  $("foot").innerHTML = `<p>Answers: ${esc(t.persona)}. Checker: ${esc(t.judge)}. “Checking keeps / rejects” applies the rule fixed on 8 Nov 2026. Built offline from saved results (scripts/build_demo.py).</p>`;
+  save();
+}
+
+$("example").onchange = e => { state.example = e.target.value; render(); };
+$("prev").onclick = () => { const e = examplesFor(), i = e.indexOf(state.example); state.example = e[(i - 1 + e.length) % e.length]; render(); };
+$("next").onclick = () => { const e = examplesFor(), i = e.indexOf(state.example); state.example = e[(i + 1) % e.length]; render(); };
+render();
+</script>
+</body>
+</html>

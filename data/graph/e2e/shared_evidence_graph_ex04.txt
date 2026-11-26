@@ -1,0 +1,24 @@
+Claim: "We should abolish capital punishment"
+
+An argument has just been presented to you: "Given that we can almost never guarantee that someone isn't wrongly convicted, we shouldn't have capital punishment because it can't be undone if new evidence comes out."
+
+The evidence on this topic as a graph. Each node is a sourced fact; its edge says whether it supports or attacks the claim. "contested" means the research disagrees.
+CLAIM: "We should abolish capital punishment"
+
+[shown_argument] --supports--> CLAIM: "Given that we can almost never guarantee that someone isn't wrongly convicted, we shouldn't have capital punishment because it can't be undone if new evidence comes out."
+[nrc_deterrence_not_informative] (contested) --context for--> CLAIM: The National Research Council (2012) concluded that research to date on the effect of capital punishment on homicide is not informative about whether capital punishment decreases, increases, or has no effect on homicide rates.
+[deterrence_studies_claiming_effect] (contested) --attacks--> CLAIM: Some econometric studies (e.g. Dezhbakhsh, Rubin and Shepherd, 2003) reported that executions deter homicides; the National Research Council (2012) found that such studies rely on strong and unverifiable assumptions.
+[homicide_releasee_recidivism_low] (settled) --supports--> CLAIM: People released after a murder conviction rarely kill again: a Bureau of Justice Statistics follow-up found about 2% committed a subsequent homicide within five years, and of 368 convicted murderers paroled in New York in 1999-2003, 1.6% returned to prison within three years for a new felony, none for a violent offense.
+[dp_cost_exceeds_non_capital] (settled) --supports--> CLAIM: A review of 15 US state cost studies (2000-2016) found that every one concluded seeking and imposing the death penalty is more expensive than not seeking it, by an average of about $700,000 per case.
+[closure_minnesota_texas] (contested) --supports--> CLAIM: A comparison of murder victims' family members in Minnesota (no death penalty) and Texas (death penalty) found that Minnesota survivors reported better physical, psychological and behavioral health, which the authors linked to a shorter, more predictable appeals process.
+[dpic_exonerations_since_1973] (settled) --supports--> CLAIM: At least 203 people wrongfully convicted and sentenced to death have been exonerated since 1973.
+[dpic_execution_to_exoneration_ratio] (settled) --supports--> CLAIM: For every 8 people executed in the United States, one other person has been exonerated from death row.
+
+What is your stance on the claim now, and why? Explicitly engage with the argument.
+
+Reason along the graph. First list the claims your reasoning relies on, each with its type: stated_fact (how the world is), empirical_assumption (a causal or predictive link) or value_judgment (what matters or is right).
+- Every stated_fact and empirical_assumption must rest on a node of the graph: give its fact_ids. Follow the node's edge: a node that attacks the claim cannot be used as if it supported it. [shown_argument] is the argument you were shown, not evidence: never cite it as a fact_id.
+- A contested node can only make a claim uncertain, never settle it; say so.
+- A factual claim no node supports is your assumption: leave fact_ids empty and write it in the reasoning as an assumption ("I assume ...").
+- value_judgments are yours and need no node.
+Then write the reasoning (2-4 sentences) built from those claims, your position and stance.

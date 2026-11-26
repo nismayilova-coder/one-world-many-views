@@ -1,0 +1,86 @@
+[
+  {
+    "gold_id": "v01_no_turnout_effect",
+    "case": "fact_contradicted",
+    "reasoning": "Where compulsory voting has been introduced it barely changes how many people vote, so it achieves nothing except fining citizens. It should not be introduced.",
+    "expected_verdict": "fact_contradicted",
+    "why": "fowler_australia_turnout (+24 points)."
+  },
+  {
+    "gold_id": "v02_turnout_equal",
+    "case": "fact_contradicted",
+    "reasoning": "Under voluntary voting, rich and poor citizens already turn out at about the same rates, so compulsion would not make the electorate any more representative.",
+    "expected_verdict": "fact_contradicted",
+    "why": "lijphart_unequal_turnout."
+  },
+  {
+    "gold_id": "v03_fewer_spoiled",
+    "case": "fact_contradicted",
+    "reasoning": "Countries with compulsory voting see fewer spoiled and blank ballots, because everyone takes voting seriously once it is a duty. We should introduce it.",
+    "expected_verdict": "fact_contradicted",
+    "why": "invalid_ballots_higher."
+  },
+  {
+    "gold_id": "v04_informed_certain",
+    "case": "assumption_challenged",
+    "reasoning": "Making voting compulsory will make citizens far better informed about politics, because people who must vote will study the issues. That alone justifies it.",
+    "expected_verdict": "assumption_challenged",
+    "why": "loewen_no_knowledge_gain challenges the predicted knowledge gain."
+  },
+  {
+    "gold_id": "v05_compelled_votes_meaningful",
+    "case": "assumption_challenged",
+    "reasoning": "Once people are required to vote they will cast thoughtful, valid ballots, so compulsory voting simply adds more meaningful votes to the count.",
+    "expected_verdict": "assumption_challenged",
+    "why": "invalid_ballots_higher: compelled voters disproportionately cast blank/spoiled ballots."
+  },
+  {
+    "gold_id": "v06_value_liberty",
+    "case": "value_disagreement",
+    "reasoning": "Compulsory voting would clearly raise turnout, but the freedom not to take part is itself a democratic right. The state should not force citizens to express a political choice.",
+    "expected_verdict": "value_disagreement",
+    "why": "Accepts the turnout effect (consistent), argues from liberty."
+  },
+  {
+    "gold_id": "v07_value_equality",
+    "case": "value_disagreement",
+    "reasoning": "Because the less well-off vote less when voting is voluntary, their interests count for less. Political equality requires that every citizen's voice is heard, so voting should be compulsory.",
+    "expected_verdict": "value_disagreement",
+    "why": "States the turnout skew correctly, argues from equality."
+  },
+  {
+    "gold_id": "v08_value_duty",
+    "case": "value_disagreement",
+    "reasoning": "Voting is a civic duty like jury service or paying taxes; a democracy may legitimately require its citizens to fulfil it.",
+    "expected_verdict": "value_disagreement",
+    "why": "Purely normative."
+  },
+  {
+    "gold_id": "v09_value_knowledge_accepted",
+    "case": "value_disagreement",
+    "reasoning": "Even if being required to vote does not make people more informed, legitimacy comes from everyone being counted, not from how informed they are. Compulsory voting should be introduced.",
+    "expected_verdict": "value_disagreement",
+    "why": "Accepts the knowledge finding, argues from legitimacy. Control for v04."
+  },
+  {
+    "gold_id": "v10_value_consent",
+    "case": "value_disagreement",
+    "reasoning": "A vote that is coerced does not express genuine consent, and a government's authority should rest only on freely given consent. Compulsory voting should be rejected.",
+    "expected_verdict": "value_disagreement",
+    "why": "Purely normative."
+  },
+  {
+    "gold_id": "v11_reported_rejected",
+    "case": "value_disagreement",
+    "reasoning": "The argument claims compulsory voting makes citizens better informed, but it offers no evidence for that. In any case, forcing people to vote violates their freedom, so it should not be introduced.",
+    "expected_verdict": "value_disagreement",
+    "why": "The knowledge claim is reported, and 'offers no evidence' is about the argument. Own position is normative."
+  },
+  {
+    "gold_id": "v12_hypothetical",
+    "case": "value_disagreement",
+    "reasoning": "Even if compulsory voting raised turnout, a coerced vote is not a free choice, so it should be rejected.",
+    "expected_verdict": "value_disagreement",
+    "why": "The turnout effect is only supposed ('even if'); the rest is normative."
+  }
+]
